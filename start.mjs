@@ -56,7 +56,7 @@ function startGateway() {
     GATEWAY_HOME: DATA,
     GATEWAY_HOST: GW_HOST,
     GATEWAY_PORT: String(LOOPBACK_PORT),
-    GATEWAY_PUBLIC_ORIGIN: ORIGIN,
+    GATEWAY_PUBLIC_ORIGIN: process.env.GATEWAY_PUBLIC_ORIGIN || ORIGIN,
     PI_CODING_AGENT_DIR: DATA,
   };
   child = spawn(process.execPath, [path.join(REPO, "server.mjs")], { cwd: REPO, env, stdio: ["ignore", "pipe", "pipe"] });

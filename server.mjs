@@ -358,6 +358,8 @@ function authorized(req, url) {
   const auth = req.headers.authorization || "";
   const key = auth.replace(/^Bearer\s+/i, "").trim();
   if (API_KEY && key === API_KEY) return true;
+  // keys created from the dashboard are persisted in config and work without env
+  if (key && config().keys?.[key]) return true;
   // allow dashboard-issued session token for API calls from the same browser
   const session = req.headers["x-gateway-session"] || "";
   if (session && validSession(session)) return true;
