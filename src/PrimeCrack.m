@@ -135,7 +135,10 @@ static IMP orig_showLoginError = NULL;
 static IMP orig_showUDIDAlert = NULL;
 static IMP orig_overlayHitTest = NULL;
 static IMP orig_statusHitTest = NULL;
-static IMP orig_menuBind = NULL;
+static IMP orig_menuCreateInstance = NULL;
+static IMP orig_menuGetImGuiView = NULL;
+static IMP orig_menuShowOverlay = NULL;
+static IMP orig_settingsBind = NULL;
 
 static void pc_makeKeyAndVisible(id self, SEL _cmd) {
     PCLog(@"blocked -[APIClientOverlayWindow makeKeyAndVisible]");
@@ -172,9 +175,29 @@ static id pc_statusHitTest(id self, SEL _cmd, CGPoint point, id event) {
     return nil;
 }
 
-static void pc_menuBind(id self, SEL _cmd) {
-    PCLog(@"+[MenuLoad bind] called — menu bootstrap reached");
-    if (orig_menuBind) ((void (*)(id, SEL))orig_menuBind)(self, _cmd);
+// The menu host is MenuLoad: +createInstance builds it, -GetImGuiView hands out
+// the ImGui view, -showOverlay puts it on screen. +[MERMenuSettings85 bind] is
+// what fills the menu with the saved control set. There is no +[MenuLoad bind] —
+// that selector belongs to MERMenuSettings85.
+static id pc_menuCreateInstance(id self, SEL _cmd) {
+    PCLog(@"+[MenuLoad createInstance] — menu host built");
+    return orig_menuCreateInstance ? ((id (*)(id, SEL))orig_menuCreateInstance)(self, _cmd) : nil;
+}
+
+static id pc_menuGetImGuiView(id self, SEL _cmd) {
+    id v = orig_menuGetImGuiView ? ((id (*)(id, SEL))orig_menuGetImGuiView)(self, _cmd) : nil;
+    PCLog(@"-[MenuLoad GetImGuiView] -> %p", v);
+    return v;
+}
+
+static void pc_menuShowOverlay(id self, SEL _cmd) {
+    PCLog(@"-[MenuLoad showOverlay] — menu shown");
+    if (orig_menuShowOverlay) ((void (*)(id, SEL))orig_menuShowOverlay)(self, _cmd);
+}
+
+static void pc_settingsBind(id self, SEL _cmd) {
+    PCLog(@"+[MERMenuSettings85 bind] — menu contents bound");
+    if (orig_settingsBind) ((void (*)(id, SEL))orig_settingsBind)(self, _cmd);
 }
 
 static void PCInstallAovnetHooks(void) {
@@ -203,7 +226,15 @@ static void PCInstallAovnetHooks(void) {
     }
 
     if (menuLoad) {
-        orig_menuBind = PCHook(object_getClass(menuLoad), @selector(bind), (IMP)pc_menuBind);
+        orig_menuCreateInstance = PCHook(object_getClass(menuLoad), @selector(createInstance),
+                                         (IMP)pc_menuCreateInstance);
+        orig_menuGetImGuiView = PCHook(menuLoad, @selector(GetImGuiView), (IMP)pc_menuGetImGuiView);
+        orig_menuShowOverlay = PCHook(menuLoad, @selector(showOverlay), (IMP)pc_menuShowOverlay);
+    }
+
+    Class settings = objc_getClass("MERMenuSettings85");
+    if (settings) {
+        orig_settingsBind = PCHook(object_getClass(settings), @selector(bind), (IMP)pc_settingsBind);
     }
 }
 

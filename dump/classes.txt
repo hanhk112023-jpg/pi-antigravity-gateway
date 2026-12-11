@@ -1,0 +1,2367 @@
+# aovnet.framework/aovnet — ObjC class and method table
+# 75 classes, 2109 methods, read from __objc_classlist / __objc_const
+
+## APIClientOverlayViewController   (ro=0x3de50b8, super=0x0)
+   -shouldAutorotate                                   0x1f738bc
+   -supportedInterfaceOrientations                     0x1f97c18
+   -preferredInterfaceOrientationForPresentation       0x1fc1bf0
+
+## APIClientOverlayWindow   (ro=0x3de5148, super=0x0)
+   -initWithFrame:                                     0x1fd288c
+   -dealloc                                            0x1fe9690
+   -layoutSubviews                                     0x1feba34
+   -currentInterfaceOrientation                        0x1fedcd8
+   -updateFrame                                        0x201a978
+   -orientationDidChange:                              0x20272b8
+   -statusBarOrientationDidChange:                     0x202b380
+   -syncOrientation                                    0x202f7fc
+   -keyboardWillShow:                                  0x2038c2c
+   -keyboardWillHide:                                  0x203acb4
+   -hitTest:withEvent:                                 0x203cca8
+   -makeKeyAndVisible                                  0x2043848
+
+## ASBarProgressView   (ro=0x3de5e88, super=0x0)
+   ivars: _progress:f, _lineColor:@"UIColor", _progressRemainingColor:@"UIColor", _progressColor:@"UIColor"
+   props: progress, lineColor, progressRemainingColor, progressColor
+   -init                                               0x270f334
+   -initWithFrame:                                     0x2711090
+   -dealloc                                            0x2716038
+   -drawRect:                                          0x27180dc
+   -registerForKVO                                     0x2729a68
+   -unregisterFromKVO                                  0x2736cb0
+   -observableKeypaths                                 0x2743c04
+   -observeValueForKeyPath:ofObject:change:context:    0x274bed4
+   -progress                                           0x274df80
+   -setProgress:                                       0x274fcc8
+   -lineColor                                          0x2751550
+   -setLineColor:                                      0x2753768
+   -progressRemainingColor                             0x27555e0
+   -setProgressRemainingColor:                         0x2756d1c
+   -progressColor                                      0x2759168
+   -setProgressColor:                                  0x275a804
+   -.cxx_destruct                                      0x275cc40
+
+## ASClientInfo   (ro=0x3de52a8, super=0x0)
+   +sanitize:                                          0x20aa5f8
+   +timezoneOffset                                     0x20b88e0
+   +requestHeaders                                     0x20bf228
+
+## ASDebugSessionManager   (ro=0x3de39f0, super=0x0)
+   ivars: _queue:@"NSObject<OS_dispatch_queue>", _socket:@"ASRealtimeSocket", _device:@"NSString", _pairCode:@"NSString", _lastClipboardCode:@"NSString", _credential:@"NSDictionary", _sessionKey:@"NSData", _queueState:@"NSMutableDictionary", _identifierEvents:@"NSMutableSet", _preSessionEntries:@"NSMutableArray", _preSessionDroppedEntries:Q, _queuePath:@"NSString"
+   props: enabled
+   +sharedManager                                      0x163a048
+   -initPrivate                                        0x1642a70
+   -service                                            0x164dbb4
+   -keychainQuery:                                     0x16554cc
+   -readKeychain:                                      0x1657960
+   -writeKeychain:account:                             0x1660564
+   -deleteKeychain:                                    0x1669124
+   -getDeviceIdentifier                                0x166ecbc
+   -start                                              0x1681314
+   -appBecameActive                                    0x169628c
+   -pasteboardChanged                                  0x1698298
+   -inspectClipboard                                   0x169a440
+   -isValidPairCode:                                   0x16a6054
+   -attemptPairCode:                                   0x16bd1f0
+   -restoreSession                                     0x16c99e0
+   -pathForSession:                                    0x1703fec
+   -loadQueue                                          0x172dff0
+   -saveQueue                                          0x17ab500
+   -openSocket                                         0x17cbf48
+   -sendPair                                           0x17e8a78
+   -sendResume                                         0x17fbad4
+   -sendBatch                                          0x180dcbc
+   -sendOperation:payload:                             0x1854a58
+   -handleAck:requestID:sealed:                        0x187a934
+   -randomKey                                          0x1913188
+   -reconnectForResume                                 0x191cf70
+   -scheduleExpiry                                     0x1938b18
+   -clearSession                                       0x194939c
+   -appendEntry:                                       0x195423c
+   -boundedEntry:                                      0x195badc
+   -storeEntry:sendBatch:                              0x198df4c
+   -adoptPreSessionEntries                             0x19b5cf8
+   -recordKeychainOperation:status:                    0x19d8814
+   -recordEvent:details:                               0x19e9f9c
+   -diagnosticValue:depth:truncated:                   0x19fa030
+   -boundedDiagnosticObject:truncated:                 0x1a84890
+   -recordHTTPRequestURL:method:params:status:duration:error:callStack:plaintextBody: 0x1a99b18
+   -recordIdentifier:kind:                             0x1b082c0
+   -recordIdentifier:kind:cached:mode:                 0x1b0a3e4
+   -recordFatalTitle:                                  0x1b2c978
+   -recordUncaughtException:                           0x1b36a94
+   -finishExit                                         0x1b5754c
+   -finishExitIfDrained                                0x1b59434
+   -beginExitWithStatus:delay:mayFinishWhenDrained:    0x1b71ce8
+   -exitAfterFlushWithStatus:                          0x1b842e0
+   -exitAfterDelayWithStatus:delay:                    0x1b863fc
+   -isEnabled                                          0x1b873d4
+   -setEnabled:                                        0x1b892d0
+   -.cxx_destruct                                      0x1b8b280
+
+## ASHideView   (ro=0x3de6fb8, super=0x0)
+   ivars: _textField:@"UITextField", _clearView:@"UIView"
+   props: textField, clearView
+   -dealloc                                            0x2d874a8
+   -init                                               0x2d8975c
+   -initWithFrame:                                     0x2d8e4f4
+   -initWithCoder:                                     0x2d92e00
+   -layoutSubviews                                     0x2d96e28
+   -setupUI                                            0x2d9bc04
+   -keyboardWillShow:                                  0x2d9dd48
+   -addSubview:                                        0x2da2d74
+   -textField                                          0x2da8c74
+   -clearView                                          0x2daddf4
+   -setTextField:                                      0x2db2938
+   -setClearView:                                      0x2db47f0
+   -.cxx_destruct                                      0x2db6928
+
+## ASIndicator   (ro=0x3de5218, super=0x0)
+   +showNotificationWithTitle:message:                 0x207fc18
+   +showNotificationWithTitle:message:tapHandler:      0x2081a64
+   +showNotificationWithTitle:message:tapHandler:completion: 0x20836b0
+   +showNotificationWithImage:title:message:           0x2085544
+   +showNotificationWithImage:title:message:tapHandler: 0x208749c
+   +showNotificationWithImage:title:message:tapHandler:completion: 0x2089668
+   +showNotificationWithImage:title:message:autoDismiss:tapHandler:completion: 0x208b5f8
+   +dismissNotification                                0x20a817c
+
+## ASNotificationIndicator   (ro=0x3de4ec8, super=0x0)
+   ivars: _isCurrentlyOnScreen:B, _shouldAutoDismiss:B, _backgroundWindow:@"UIWindow", _notificationView:@"ASNotificationIndicatorView", _indicatorStyle:q, _notificationImage:@"UIImage", _notificationTitle:@"NSString", _notificationMessage:@"NSString", _dismissTimer:@"NSTimer", _tapHandler:@?, _completion:@?, _dismissTime:d
+   props: backgroundWindow, notificationView, indicatorStyle, notificationImage, notificationTitle, notificationMessage, dismissTimer, isCurrentlyOnScreen, shouldAutoDismiss, tapHandler, completion, dismissTime
+   +sharedInstance                                     0x1ea5688
+   +setNotificationIndicatorStyle:                     0x1eae2fc
+   +showNotificationWithTitle:message:                 0x1eb0740
+   +showNotificationWithTitle:message:tapHandler:      0x1eb2270
+   +showNotificationWithTitle:message:tapHandler:completion: 0x1eb405c
+   +showNotificationWithImage:title:message:           0x1eb5ff4
+   +showNotificationWithImage:title:message:tapHandler: 0x1eb8014
+   +showNotificationWithImage:title:message:tapHandler:completion: 0x1eb9e18
+   +showNotificationWithImage:title:message:autoDismiss:tapHandler:completion: 0x1ebb788
+   +dismiss                                            0x1ebddd0
+   +setDefaultDismissTime:                             0x1ec0010
+   +defaultDismissTime                                 0x1ec244c
+   -init                                               0x1ec3cf4
+   -backgroundWindow                                   0x1ec7f34
+   -notificationView                                   0x1eced44
+   -onPanGuestureRecognized:                           0x1ed3840
+   -onTapGestureRecognized:                            0x1ede7d4
+   -showNotificationWithImage:title:message:autoDismiss:tapHandler:completion: 0x1ee7aa4
+   -dismiss                                            0x1ef0b78
+   -dismissOnTapped:                                   0x1ef2e7c
+   -adjustIndicatorFrame                               0x1ef5318
+   -onChangeStatusBarOrientationNotification:          0x1ef7be4
+   -startDismissTimer                                  0x1efdc78
+   -stopDismissTimer                                   0x1f014a0
+   -startShowingNotificationView                       0x1f059c4
+   -dismissingNotificationtView                        0x1f0fe4c
+   -dismissingNotificationtViewByTap:                  0x1f11d6c
+   -setBackgroundWindow:                               0x1f1d1ec
+   -setNotificationView:                               0x1f1f248
+   -indicatorStyle                                     0x1f21064
+   -setIndicatorStyle:                                 0x1f23018
+   -notificationImage                                  0x1f250a8
+   -setNotificationImage:                              0x1f26c10
+   -notificationTitle                                  0x1f28a50
+   -setNotificationTitle:                              0x1f2a8e4
+   -notificationMessage                                0x1f2cb94
+   -setNotificationMessage:                            0x1f2e950
+   -dismissTimer                                       0x1f30a88
+   -setDismissTimer:                                   0x1f32df8
+   -isCurrentlyOnScreen                                0x1f350bc
+   -setIsCurrentlyOnScreen:                            0x1f37320
+   -shouldAutoDismiss                                  0x1f39300
+   -setShouldAutoDismiss:                              0x1f3b1b8
+   -tapHandler                                         0x1f3cb38
+   -setTapHandler:                                     0x1f3e6d0
+   -completion                                         0x1f3fbd0
+   -setCompletion:                                     0x1f41bb0
+   -dismissTime                                        0x1f431ec
+   -setDismissTime:                                    0x1f45500
+   -.cxx_destruct                                      0x1f47674
+
+## ASNotificationIndicatorView   (ro=0x3de5028, super=0x0)
+   ivars: _message:@"NSString", _iconImageView:@"UIImageView", _titleLabel:@"UILabel", _messageLabel:@"UILabel"
+   props: message, iconImageView, titleLabel, messageLabel
+   -initWithFrame:                                     0x1f49b28
+   -iconImageView                                      0x1f4e164
+   -titleLabel                                         0x1f533c4
+   -messageLabel                                       0x1f58348
+   -getTextColorWithStyle:                             0x1f5c964
+   -showWithImage:title:message:style:                 0x1f5ecb8
+   -getFrameForNotificationMessageLabelWithImage:message: 0x1f63fb8
+   -getFrameForNotificationViewWithImage:message:      0x1f6678c
+   -message                                            0x1f68068
+   -setMessage:                                        0x1f69dbc
+   -setIconImageView:                                  0x1f6bed0
+   -setTitleLabel:                                     0x1f6e27c
+   -setMessageLabel:                                   0x1f6fc24
+   -.cxx_destruct                                      0x1f717d4
+
+## ASProgressHUD   (ro=0x3de5bc8, super=0x0)
+   ivars: useAnimation:B, methodForExecution::, targetForExecution:@, objectForExecution:@, label:@"UILabel", detailsLabel:@"UILabel", isFinished:B, rotationTransform:{CGAffineTransform="a"d"b"d"c"d"d"d"tx"d"ty"d}, square:B, dimBackground:B, taskInProgress:B, removeFromSuperViewOnHide:B
+   props: indicator, graceTimer, minShowTimer, showStarted, completionBlock, mode, animationType, customView, delegate, labelText, detailsLabelText, opacity
+   +showHUDAddedTo:animated:                           0x24f8e00
+   +hideHUDForView:animated:                           0x24fb0b8
+   +hideAllHUDsForView:animated:                       0x24ffec0
+   +HUDForView:                                        0x250cc68
+   +allHUDsForView:                                    0x251d018
+   -initWithFrame:                                     0x252ccd8
+   -initWithView:                                      0x25319c4
+   -initWithWindow:                                    0x2533a14
+   -dealloc                                            0x2535b38
+   -show:                                              0x25375b0
+   -hide:                                              0x253e004
+   -hide:afterDelay:                                   0x254906c
+   -hideDelayed:                                       0x254b014
+   -handleGraceTimer:                                  0x254ce8c
+   -handleMinShowTimer:                                0x2551bf8
+   -didMoveToSuperview                                 0x25539a4
+   -showUsingAnimation:                                0x2555c00
+   -hideUsingAnimation:                                0x2569894
+   -animationFinished:finished:context:                0x257bdc4
+   -done                                               0x257ded4
+   -showWhileExecuting:onTarget:withObject:animated:   0x258b658
+   -showAnimated:whileExecutingBlock:                  0x258d26c
+   -showAnimated:whileExecutingBlock:completionBlock:  0x258f330
+   -showAnimated:whileExecutingBlock:onQueue:          0x2591488
+   -showAnimated:whileExecutingBlock:onQueue:completionBlock: 0x2592f28
+   -launchExecution                                    0x25999bc
+   -cleanUp                                            0x259b58c
+   -setupLabels                                        0x259da88
+   -updateIndicators                                   0x25a0778
+   -layoutSubviews                                     0x25bcca8
+   -drawRect:                                          0x25ccd38
+   -registerForKVO                                     0x25d9d5c
+   -unregisterFromKVO                                  0x25e7590
+   -observableKeypaths                                 0x25f4504
+   -observeValueForKeyPath:ofObject:change:context:    0x260281c
+   -updateUIForKeypath:                                0x2609344
+   -registerForNotifications                           0x263e3c8
+   -unregisterFromNotifications                        0x2640560
+   -statusBarOrientationDidChange:                     0x26428d4
+   -updateForCurrentOrientationAnimated:               0x26481cc
+   -animationType                                      0x264d544
+   -setAnimationType:                                  0x264f398
+   -delegate                                           0x26514f0
+   -setDelegate:                                       0x26538b8
+   -opacity                                            0x2655938
+   -setOpacity:                                        0x2657afc
+   -color                                              0x2659c54
+   -setColor:                                          0x265be5c
+   -labelFont                                          0x265dc64
+   -setLabelFont:                                      0x265fd10
+   -labelColor                                         0x2661e90
+   -setLabelColor:                                     0x2664018
+   -detailsLabelFont                                   0x2666018
+   -setDetailsLabelFont:                               0x2668124
+   -detailsLabelColor                                  0x266a28c
+   -setDetailsLabelColor:                              0x266c344
+   -indicator                                          0x266e3cc
+   -setIndicator:                                      0x2670604
+   -xOffset                                            0x2671f58
+   -setXOffset:                                        0x2673988
+   -yOffset                                            0x2675874
+   -setYOffset:                                        0x26775c8
+   -minSize                                            0x2679264
+   -setMinSize:                                        0x267b184
+   -isSquare                                           0x267d14c
+   -setSquare:                                         0x267f390
+   -margin                                             0x26816d4
+   -setMargin:                                         0x2682e48
+   -dimBackground                                      0x2685058
+   -setDimBackground:                                  0x268682c
+   -graceTime                                          0x268889c
+   -setGraceTime:                                      0x268a538
+   -minShowTime                                        0x268c344
+   -setMinShowTime:                                    0x268e538
+   -graceTimer                                         0x269072c
+   -setGraceTimer:                                     0x2692874
+   -minShowTimer                                       0x2694894
+   -setMinShowTimer:                                   0x2696dd8
+   -taskInProgress                                     0x2698e0c
+   -setTaskInProgress:                                 0x269b260
+   -removeFromSuperViewOnHide                          0x269d058
+   -setRemoveFromSuperViewOnHide:                      0x269e9d0
+   -customView                                         0x26a0a50
+   -setCustomView:                                     0x26a2d40
+   -showStarted                                        0x26a4ba0
+   -setShowStarted:                                    0x26a62f0
+   -mode                                               0x26a86b8
+   -setMode:                                           0x26aa910
+   -labelText                                          0x26acb20
+   -setLabelText:                                      0x26aeb88
+   -detailsLabelText                                   0x26b0a58
+   -setDetailsLabelText:                               0x26b2998
+   -progress                                           0x26b4848
+   -setProgress:                                       0x26b647c
+   -size                                               0x26b8690
+   -activityIndicatorColor                             0x26ba860
+   -setActivityIndicatorColor:                         0x26bcb24
+   -completionBlock                                    0x26bee28
+   -setCompletionBlock:                                0x26c0ffc
+   -cornerRadius                                       0x26c3314
+   -setCornerRadius:                                   0x26c52d8
+   -.cxx_destruct                                      0x26c7090
+
+## ASRealtimeSocket   (ro=0x3de3660, super=0x0)
+   ivars: _baseURL:@"NSURL", _namespace:@"NSString", _headers:@"NSDictionary", _query:@"NSDictionary", _queue:@"NSObject<OS_dispatch_queue>", _session:@"NSURLSession", _task:@"NSURLSessionWebSocketTask", _watchdog:@"NSObject<OS_dispatch_source>", _retryTimer:@"NSObject<OS_dispatch_source>", _handlers:@"NSMutableDictionary", _ackHandlers:@"NSMutableDictionary", _nextAckID:Q
+   props: connected
+   -initWithBaseURL:headers:query:                     0x1482b64
+   -initWithBaseURL:namespaceName:headers:query:       0x1484d8c
+   -dealloc                                            0x14a27d0
+   -stringPairsFrom:                                   0x14ab994
+   -on:handler:                                        0x14c12f8
+   -onStatusChange:                                    0x14c93a4
+   -connect                                            0x14cd568
+   -disconnect                                         0x14d420c
+   -emit:items:                                        0x14e1ce0
+   -emit:items:ack:                                    0x14e3bcc
+   -openConnection                                     0x1513a50
+   -handshakeURL                                       0x1526498
+   -receiveNextForGeneration:                          0x15393e4
+   -sendRaw:                                           0x15520e4
+   -handleFrame:                                       0x1561430
+   -handleOpenFrame:                                   0x1588bd4
+   -handleEventFrame:                                  0x15aa5b4
+   -handleAckFrame:                                    0x15cbbb0
+   -jsonObjectFrom:                                    0x15e7894
+   -armWatchdog                                        0x15ec610
+   -cancelWatchdog                                     0x15f75a4
+   -invalidateCurrentTask                              0x15fc568
+   -teardownWithReason:reconnect:                      0x15fe8c4
+   -scheduleReconnect                                  0x160d51c
+   -cancelRetryTimer                                   0x161d70c
+   -applicationDidBecomeActive                         0x16221c0
+   -notifyStatus:reason:                               0x162b3ac
+   -isConnected                                        0x1633f00
+   -setConnected:                                      0x163612c
+   -.cxx_destruct                                      0x16381ec
+
+## ASRoundProgressView   (ro=0x3de5d28, super=0x0)
+   ivars: _annular:B, _progress:f, _progressTintColor:@"UIColor", _backgroundTintColor:@"UIColor"
+   props: progress, progressTintColor, backgroundTintColor, annular
+   -init                                               0x26c9508
+   -initWithFrame:                                     0x26cb348
+   -dealloc                                            0x26cebe4
+   -drawRect:                                          0x26d0c44
+   -registerForKVO                                     0x26d88d8
+   -unregisterFromKVO                                  0x26e69c4
+   -observableKeypaths                                 0x26f3b60
+   -observeValueForKeyPath:ofObject:change:context:    0x26fcaa4
+   -progress                                           0x26fe764
+   -setProgress:                                       0x2700598
+   -progressTintColor                                  0x2701ee0
+   -setProgressTintColor:                              0x2703d08
+   -backgroundTintColor                                0x2705ae8
+   -setBackgroundTintColor:                            0x2707558
+   -isAnnular                                          0x270940c
+   -setAnnular:                                        0x270b1f8
+   -.cxx_destruct                                      0x270d40c
+
+## ASSecureChannel   (ro=0x3de12d0, super=0x0)
+   +sealRequest:                                       0x10b324
+   +openResponse:respKey:clientNonce:                  0x1845e8
+   +sealLocalData:key:aad:                             0x1aed60
+   +openLocalData:key:aad:                             0x1bbde0
+
+## ASStatusUDIDAlertView   (ro=0x3de3c20, super=0x0)
+   ivars: _contentView:@"UIView", _titleLabel:@"UILabel", _messageLabel:@"UILabel", _leftButton:@"UIButton", _rightButton:@"UIButton", _leftAction:@?, _rightAction:@?
+   props: leftAction, rightAction
+   -initWithFrame:                                     0x1b8f6c4
+   -setupConstraints                                   0x1b965f0
+   -configureWithTitle:message:leftTitle:rightTitle:   0x1b9a738
+   -leftButtonTapped                                   0x1b9cd4c
+   -rightButtonTapped                                  0x1ba1e18
+   -leftAction                                         0x1ba5fc4
+   -setLeftAction:                                     0x1ba7d40
+   -rightAction                                        0x1baa0f0
+   -setRightAction:                                    0x1bac3e0
+   -.cxx_destruct                                      0x1bae464
+
+## ASStatusView   (ro=0x3de49a0, super=0x0)
+   ivars: _secureMode:B, _isShowing:B, _countdownValue:i, _tapHandler:@?, _onLoginSubmit:@?, _onContactTap:@?, _onExpiredChangeKey:@?, _onExpiredUDIDCopy:@?, _onExpiredKeyCopy:@?, _onErrorButtonTap:@?, _onSuccessButtonTap:@?, _secureField:@"UITextField"
+   props: secureField, containerView, blurView, appIconView, titleLabel, messageLabel, spinner, statusIconView, currentState, isShowing, transitionGeneration, autoDismissTimer
+   -dealloc                                            0x1bb0b2c
+   -initWithFrame:                                     0x1bb2f04
+   -initWithFrame:secureMode:                          0x1bb45c4
+   -layoutSubviews                                     0x1bb89cc
+   -layoutStatusView:centerX:centerY:isLandscape:      0x1bc8d8c
+   -layoutLoginForm:centerX:centerY:isLandscape:       0x1be682c
+   -layoutExpiredForm:centerX:centerY:isLandscape:     0x1bf9040
+   -setupUI                                            0x1bfbdd0
+   -setupLoginForm                                     0x1c06c68
+   -setupExpiredForm                                   0x1c13010
+   -changeKeyButtonTapped                              0x1c17a4c
+   -udidCopyButtonTapped                               0x1c1c458
+   -keyCopyButtonTapped                                0x1c21184
+   -orientationDidChange:                              0x1c2501c
+   -keyboardWillShow:                                  0x1c290c0
+   -keyboardWillShowForLogin:                          0x1c2ff40
+   -keyboardWillHideForLogin:                          0x1c38434
+   -hitTest:withEvent:                                 0x1c3f804
+   -touchesBegan:withEvent:                            0x1c8cf58
+   -touchesEnded:withEvent:                            0x1c8eedc
+   -errorButtonTapped                                  0x1ca40ec
+   -successButtonTapped                                0x1ca8c58
+   -closeTextButtonTapped                              0x1cacf70
+   -buttonTouchDown:                                   0x1cb1d3c
+   -buttonTouchUp:                                     0x1cb610c
+   -textFieldShouldReturn:                             0x1cba3d8
+   -submitButtonTapped                                 0x1cbc118
+   -pasteButtonTapped                                  0x1cc16f0
+   -contactButtonTapped                                0x1cc7480
+   -showWithAnimation                                  0x1ccc3d4
+   -updateContentAnimated                              0x1cd2fac
+   -hideAllForms                                       0x1cdfecc
+   -showLoginForm                                      0x1ce237c
+   -showExpiredForm                                    0x1ce4a38
+   -showLoadingWithTitle:message:                      0x1ce70ac
+   -showSuccessWithTitle:message:                      0x1ce9544
+   -showErrorWithTitle:message:                        0x1cfa46c
+   -showErrorWithTitle:message:buttonTitle:            0x1d048e0
+   -showSuccessWithTitle:message:buttonTitle:          0x1d0e6bc
+   -showLoginFormWithTitle:description:placeholder:submitTitle:contactTitle:countdownFrom: 0x1d1782c
+   -showLoginError:                                    0x1d2ca94
+   -showLoginLoading                                   0x1d3180c
+   -showExpiredWithTitle:message:changeKeyTitle:copyUDIDTitle:copyKeyTitle:countdownFrom: 0x1d33474
+   -dismiss                                            0x1d35dcc
+   -showUDIDAlertWithTitle:message:leftTitle:rightTitle:leftAction:rightAction: 0x1d45768
+   -startAutoDismissTimer:                             0x1d47ed8
+   -cancelAutoDismissTimer                             0x1d4a060
+   -autoDismissTimerFired                              0x1d4ed0c
+   -startCountdownTimer                                0x1d50c5c
+   -cancelCountdownTimer                               0x1d52e4c
+   -countdownTimerFired                                0x1d57a44
+   -updateCountdownLabel                               0x1d5c99c
+   -secureField                                        0x1d63dc4
+   -containerView                                      0x1d693b4
+   -blurView                                           0x1d6e720
+   -appIconView                                        0x1d736b8
+   -titleLabel                                         0x1d7851c
+   -loginDescriptionLabel                              0x1d7d75c
+   -messageLabel                                       0x1d82b4c
+   -spinner                                            0x1d87314
+   -statusIconView                                     0x1d8bf7c
+   -appIcon                                            0x1d90890
+   -checkmarkImage                                     0x1db021c
+   -errorImage                                         0x1db26fc
+   -successImage                                       0x1db4a50
+   -tapHandler                                         0x1db6e00
+   -setTapHandler:                                     0x1db9054
+   -onLoginSubmit                                      0x1dbb0bc
+   -setOnLoginSubmit:                                  0x1dbd340
+   -onContactTap                                       0x1dbee08
+   -setOnContactTap:                                   0x1dc073c
+   -onExpiredChangeKey                                 0x1dc264c
+   -setOnExpiredChangeKey:                             0x1dc49b8
+   -onExpiredUDIDCopy                                  0x1dc67c0
+   -setOnExpiredUDIDCopy:                              0x1dc87a0
+   -onExpiredKeyCopy                                   0x1dca85c
+   -setOnExpiredKeyCopy:                               0x1dcc388
+   -onErrorButtonTap                                   0x1dce5a0
+   -setOnErrorButtonTap:                               0x1dd06f4
+   -onSuccessButtonTap                                 0x1dd20c4
+   -setOnSuccessButtonTap:                             0x1dd40a8
+   -secureMode                                         0x1dd58cc
+   -setSecureMode:                                     0x1dd7b48
+   -setSecureField:                                    0x1dd9e18
+   -setContainerView:                                  0x1ddbf54
+   -setBlurView:                                       0x1dddffc
+   -setAppIconView:                                    0x1ddfd40
+   -setTitleLabel:                                     0x1de1a64
+   -setMessageLabel:                                   0x1de3acc
+   -setSpinner:                                        0x1de5e04
+   -setStatusIconView:                                 0x1de76d0
+   -currentState                                       0x1de9920
+   -setCurrentState:                                   0x1deba34
+   -isShowing                                          0x1dedb3c
+   -setIsShowing:                                      0x1def1bc
+   -transitionGeneration                               0x1df11bc
+   -setTransitionGeneration:                           0x1df32a4
+   -autoDismissTimer                                   0x1df51b0
+   -setAutoDismissTimer:                               0x1df6c18
+   -loginFormView                                      0x1df838c
+   -setLoginFormView:                                  0x1df9ec0
+   -setLoginDescriptionLabel:                          0x1dfbfdc
+   -keyTextField                                       0x1dfdf94
+   -setKeyTextField:                                   0x1e001c4
+   -submitButton                                       0x1e020cc
+   -setSubmitButton:                                   0x1e04018
+   -pasteButton                                        0x1e06158
+   -setPasteButton:                                    0x1e08410
+   -contactButton                                      0x1e09c58
+   -setContactButton:                                  0x1e0bd6c
+   -errorLabel                                         0x1e0da34
+   -setErrorLabel:                                     0x1e0f434
+   -countdownLabel                                     0x1e11648
+   -setCountdownLabel:                                 0x1e13840
+   -loginSpinner                                       0x1e158e0
+   -setLoginSpinner:                                   0x1e17944
+   -countdownTimer                                     0x1e197bc
+   -setCountdownTimer:                                 0x1e1b7b8
+   -countdownValue                                     0x1e1d7d4
+   -setCountdownValue:                                 0x1e1f9f0
+   -expiredFormView                                    0x1e218e4
+   -setExpiredFormView:                                0x1e2378c
+   -expiredMessageLabel                                0x1e256d8
+   -setExpiredMessageLabel:                            0x1e2766c
+   -changeKeyButton                                    0x1e29854
+   -setChangeKeyButton:                                0x1e2ba00
+   -udidCopyButton                                     0x1e2da08
+   -setUdidCopyButton:                                 0x1e2fb24
+   -keyCopyButton                                      0x1e31634
+   -setKeyCopyButton:                                  0x1e33890
+   -expiredCountdownLabel                              0x1e35858
+   -setExpiredCountdownLabel:                          0x1e37a38
+   -errorButton                                        0x1e39a28
+   -setErrorButton:                                    0x1e3badc
+   -successButton                                      0x1e3d1d0
+   -setSuccessButton:                                  0x1e3f154
+   -closeTextButton                                    0x1e4128c
+   -setCloseTextButton:                                0x1e431dc
+   -.cxx_destruct                                      0x1e45490
+
+## BASE64Icon   (ro=0x3de5458, super=0x0)
+   +fc_star                                            0x219b538
+   +fc_heart                                           0x22502a4
+   +fc_close_round                                     0x230ac74
+   +fc_checkmark_round                                 0x23bfc00
+   +fc_alert_round                                     0x2485910
+   +apiserver                                          0x2486fb8
+   +imageWithImage:scaledToSize:                       0x24f7330
+
+## BypassEarlyLoader   (ro=0x3defe28, super=0x0)
+   +load                                               0x312defc
+
+## CleanupOverlayView   (ro=0x3ded930, super=0x0)
+   ivars: _backgroundImageView:@"UIImageView", _blurView:@"UIVisualEffectView", _cardView:@"UIView", _textLabel:@"UILabel", _ringLayer:@"CAShapeLayer", _ringBackgroundLayer:@"CAShapeLayer"
+   -initWithFrame:                                     0x3085ac4
+   -initWithFrame:screenshot:                          0x3085ae0
+   -layoutSubviews                                     0x3086dc0
+   -showWithDuration:completion:                       0x3086e9c
+   -hideWithCompletion:                                0x30870b0
+   -.cxx_destruct                                      0x308730c
+
+## ComboDataLoader   (ro=0x3de90f8, super=0x0)
+   ivars: _killOptions:{vector<ParsedComboEntry, std::allocator<ParsedComboEntry>>="__begin_"^{ParsedComboEntry}"__end_"^{ParsedComboEntry}"__end_cap_"{__compressed_pair<ParsedComboEntry *, std::allocator<ParsedComboEntry>>="__value_"^{ParsedComboEntry}}}, _heroOptions:{vector<ParsedComboEntry, std::allocator<ParsedComboEntry>>="__begin_"^{ParsedComboEntry}"__end_"^{ParsedComboEntry}"__end_cap_"{__compressed_pair<ParsedComboEntry *, std::allocator<ParsedComboEntry>>="__value_"^{ParsedComboEntry}}}, _equipOptions:{vector<ParsedComboEntry, std::allocator<ParsedComboEntry>>="__begin_"^{ParsedComboEntry}"__end_"^{ParsedComboEntry}"__end_cap_"{__compressed_pair<ParsedComboEntry *, std::allocator<ParsedComboEntry>>="__value_"^{ParsedComboEntry}}}, _minionOptions:{vector<ParsedComboEntry, std::allocator<ParsedComboEntry>>="__begin_"^{ParsedComboEntry}"__end_"^{ParsedComboEntry}"__end_cap_"{__compressed_pair<ParsedComboEntry *, std::allocator<ParsedComboEntry>>="__value_"^{ParsedComboEntry}}}, _excludedSkins:{unordered_map<int, std::unordered_set<int>, std::hash<int>, std::equal_to<int>, std::allocator<std::pair<const int, std::unordered_set<int>>>>="__table_"{__hash_table<std::__hash_value_type<int, std::unordered_set<int>>, std::__unordered_map_hasher<int, std::__hash_value_type<int, std::unordered_set<int>>, std::hash<int>, std::equal_to<int>, true>, std::__unordered_map_equal<int, std::__hash_value_type<int, std::unordered_set<int>>, std::equal_to<int>, std::hash<int>, true>, std::allocator<std::__hash_value_type<int, std::unordered_set<int>>>>="__bucket_list_"{unique_ptr<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, std::unordered_set<int>>, void *> *> *[], std::__bucket_list_deallocator<std::allocator<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, std::unordered_set<int>>, void *> *> *>>>="__ptr_"{__compressed_pair<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, std::unordered_set<int>>, void *> *> **, std::__bucket_list_deallocator<std::allocator<, _autoSkinIdByHeroSkin:{unordered_map<int, int, std::hash<int>, std::equal_to<int>, std::allocator<std::pair<const int, int>>>="__table_"{__hash_table<std::__hash_value_type<int, int>, std::__unordered_map_hasher<int, std::__hash_value_type<int, int>, std::hash<int>, std::equal_to<int>, true>, std::__unordered_map_equal<int, std::__hash_value_type<int, int>, std::equal_to<int>, std::hash<int>, true>, std::allocator<std::__hash_value_type<int, int>>>="__bucket_list_"{unique_ptr<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, int>, void *> *> *[], std::__bucket_list_deallocator<std::allocator<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, int>, void *> *> *>>>="__ptr_"{__compressed_pair<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, int>, void *> *> **, std::__bucket_list_deallocator<std::allocator<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, int>, void *> *> *>>>="__value_"^^v"__value_"{__bucket_list_deallocator<std::allocator<std::__hash_node_base<std:, _autoKillModeByHeroSkin:{unordered_map<int, int, std::hash<int>, std::equal_to<int>, std::allocator<std::pair<const int, int>>>="__table_"{__hash_table<std::__hash_value_type<int, int>, std::__unordered_map_hasher<int, std::__hash_value_type<int, int>, std::hash<int>, std::equal_to<int>, true>, std::__unordered_map_equal<int, std::__hash_value_type<int, int>, std::equal_to<int>, std::hash<int>, true>, std::allocator<std::__hash_value_type<int, int>>>="__bucket_list_"{unique_ptr<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, int>, void *> *> *[], std::__bucket_list_deallocator<std::allocator<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, int>, void *> *> *>>>="__ptr_"{__compressed_pair<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, int>, void *> *> **, std::__bucket_list_deallocator<std::allocator<std::__hash_node_base<std::__hash_node<std::__hash_value_type<int, int>, void *> *> *>>>="__value_"^^v"__value_"{__bucket_list_deallocator<std::allocator<std::__hash_node_base<std:, _isLoading:B, _pendingCompletions:@"NSMutableArray", _retryCount:q, _dataLoaded:B
+   props: dataLoaded
+   +sharedInstance                                     0x2fddb44
+   +textureFromImageData:device:                       0x2fde16c
+   +downloadImageFromURL:completion:                   0x2fde5a0
+   -init                                               0x2fddbb4
+   -completeFetchWithSuccess:completion:               0x2fddc4c
+   -fetchComboDataWithDevice:completion:               0x2fded24
+   -performFetchWithDevice:completion:                 0x2fdf1d8
+   -parsedKillOptions                                  0x2fe5558
+   -parsedHeroOptions                                  0x2fe5564
+   -parsedEquipOptions                                 0x2fe5570
+   -parsedMinionOptions                                0x2fe557c
+   -parsedExcludedSkins                                0x2fe5588
+   -parsedKillOptionsRef                               0x2fe5594
+   -parsedHeroOptionsRef                               0x2fe559c
+   -parsedEquipOptionsRef                              0x2fe55a4
+   -parsedMinionOptionsRef                             0x2fe55ac
+   -parsedExcludedSkinsRef                             0x2fe55b4
+   -autoSkinIdByHeroSkinRef                            0x2fe55bc
+   -autoKillModeByHeroSkinRef                          0x2fe55c4
+   -autoSkinIdForHeroId:actualSkin:                    0x2fe55cc
+   -autoKillModeForHeroId:actualSkin:                  0x2fe56bc
+   -handleFetchFailureWithDevice:completion:error:isNetworkError: 0x2fe57ac
+   -dataLoaded                                         0x2fe5b64
+   -setDataLoaded:                                     0x2fe5b6c
+   -.cxx_destruct                                      0x2fe5b74
+   -.cxx_construct                                     0x2fe5e74
+
+## ComplaintAlertView   (ro=0x3deef08, super=0x0)
+   ivars: _onCancel:@?, _onConfirm:@?, _reporterLbl:@"UILabel", _reasonLbl:@"UILabel", _card:@"UIView"
+   props: onCancel, onConfirm, reporterLbl, reasonLbl, card
+   -makeButton:bg:fg:                                  0x3109918
+   -initWithReporter:reason:                           0x3109b0c
+   -updateReporter:reason:                             0x310ad2c
+   -onCancelTap                                        0x310b118
+   -onConfirmTap                                       0x310b184
+   -presentIn:                                         0x310b1f0
+   -dismissAnimated:                                   0x310b45c
+   -onCancel                                           0x310b5b0
+   -setOnCancel:                                       0x310b5c0
+   -onConfirm                                          0x310b5cc
+   -setOnConfirm:                                      0x310b5dc
+   -reporterLbl                                        0x310b5e8
+   -setReporterLbl:                                    0x310b5f8
+   -reasonLbl                                          0x310b60c
+   -setReasonLbl:                                      0x310b61c
+   -card                                               0x310b630
+   -setCard:                                           0x310b640
+   -.cxx_destruct                                      0x310b654
+
+## DeviceInfo   (ro=0x3de3a80, super=0x0)
+   +deviceCode                                         0x1b8d3c8
+
+## FCAlertView   (ro=0x3de3370, super=0x0)
+   ivars: backgroundVisualEffectView:@"UIVisualEffectView", defaultHeight:d, defaultSpacing:d, alertView:@"UIView", alertViewContents:@"UIView", circleLayer:@"CAShapeLayer", alertButtons:@"NSMutableArray", alertTextFields:@"NSMutableArray", alertTextFieldHolder:@"NSMutableArray", alertViewWithVector:q, doneTitle:@"NSString", vectorImage:@"UIImage"
+   props: delegate, title, subTitle, attributedTitle, attributedSubTitle, titleFont, subtitleFont, alertBackground, textField, customHeight, customSpacing, numberOfButtons
+   +getResourcesBundle                                 0x8e85c8
+   -init                                               0x619490
+   -configureAVWidth                                   0x622514
+   -configureAVHeight                                  0x63bfb4
+   -checkCustomizationValid                            0x63e1d8
+   -safetyCloseCheck                                   0x665c94
+   -hasTitle                                           0x6773b0
+   -hasSubTitle                                        0x680b18
+   -touchesBegan:withEvent:                            0x689644
+   -touchesMoved:withEvent:                            0x6a4c64
+   -touchesEnded:withEvent:                            0x6c1178
+   -drawRect:                                          0x6cb7a8
+   -imageWithColor:                                    0x8e6a8c
+   -loadImageFromResourceBundle:                       0x8eeb78
+   -makeAlertTypeWarning                               0x8fa014
+   -makeAlertTypeCaution                               0x9008c8
+   -makeAlertTypeSuccess                               0x907e0c
+   -makeAlertTypeProgress                              0x90e0a8
+   -makeAlertTypeRateHearts:                           0x9148ec
+   -makeAlertTypeRateStars:                            0x916ddc
+   -showAlertInView:withTitle:withSubtitle:withCustomImage:withDoneButtonTitle:andButtons: 0x918e7c
+   -showAlertInWindow:withTitle:withSubtitle:withCustomImage:withDoneButtonTitle:andButtons: 0x927390
+   -showAlertWithTitle:withSubtitle:withCustomImage:withDoneButtonTitle:andButtons: 0x93511c
+   -showAlertWithAttributedTitle:withSubtitle:withCustomImage:withDoneButtonTitle:andButtons: 0x942f68
+   -showAlertWithTitle:withAttributedSubtitle:withCustomImage:withDoneButtonTitle:andButtons: 0x950f04
+   -showAlertWithAttributedTitle:withAttributedSubtitle:withCustomImage:withDoneButtonTitle:andButtons: 0x95ea7c
+   -setAlertViewAttributes:withSubtitle:withCustomImage:withDoneButtonTitle:andButtons: 0x96c268
+   -showAlertView                                      0x97d860
+   -dismissAlertView                                   0x9b1a40
+   -addButton:withActionBlock:                         0xa0bc9c
+   -doneActionBlock:                                   0xa1cde8
+   -handleButton:                                      0xa204fc
+   -btnTouched                                         0xa4a240
+   -donePressed                                        0xa52c10
+   -btnReleased                                        0xa71860
+   -addTextFieldWithPlaceholder:andTextReturnBlock:    0xa7c4b8
+   -addTextFieldWithCustomTextField:andPlaceholder:andTextReturnBlock: 0xa891e8
+   -textFieldDidBeginEditing:                          0xa95fb8
+   -textFieldDidEndEditing:                            0xa999b8
+   -textFieldShouldReturn:                             0xa9de3c
+   -rate1Triggered                                     0xaa509c
+   -rate2Triggered                                     0xab00b4
+   -rate3Triggered                                     0xabaa44
+   -rate4Triggered                                     0xac40b4
+   -rate5Triggered                                     0xacf848
+   -setActiveRating:                                   0xadae70
+   -delegate                                           0xae9ef4
+   -setDelegate:                                       0xaeb784
+   -title                                              0xaed8d4
+   -setTitle:                                          0xaef3f0
+   -subTitle                                           0xaf15dc
+   -setSubTitle:                                       0xaf356c
+   -attributedTitle                                    0xaf572c
+   -setAttributedTitle:                                0xaf79a0
+   -attributedSubTitle                                 0xaf9f4c
+   -setAttributedSubTitle:                             0xafc118
+   -titleFont                                          0xafe044
+   -setTitleFont:                                      0xaffc24
+   -subtitleFont                                       0xb01bd8
+   -setSubtitleFont:                                   0xb03308
+   -alertBackground                                    0xb0569c
+   -setAlertBackground:                                0xb07784
+   -textField                                          0xb0984c
+   -setTextField:                                      0xb0b844
+   -customHeight                                       0xb0da30
+   -setCustomHeight:                                   0xb0f90c
+   -customSpacing                                      0xb11814
+   -setCustomSpacing:                                  0xb1317c
+   -numberOfButtons                                    0xb153b4
+   -setNumberOfButtons:                                0xb1695c
+   -autoHideSeconds                                    0xb18560
+   -setAutoHideSeconds:                                0xb1a49c
+   -cornerRadius                                       0xb1c584
+   -setCornerRadius:                                   0xb1e3b8
+   -dismissOnOutsideTouch                              0xb2019c
+   -setDismissOnOutsideTouch:                          0xb22070
+   -overrideForcedDismiss                              0xb242f0
+   -setOverrideForcedDismiss:                          0xb26408
+   -hideAllButtons                                     0xb281e0
+   -setHideAllButtons:                                 0xb2a5c8
+   -hideDoneButton                                     0xb2c4a4
+   -setHideDoneButton:                                 0xb2e520
+   -avoidCustomImageTint                               0xb30610
+   -setAvoidCustomImageTint:                           0xb32574
+   -blurBackground                                     0xb346f0
+   -setBlurBackground:                                 0xb36934
+   -bounceAnimations                                   0xb38b3c
+   -setBounceAnimations:                               0xb3aa54
+   -darkTheme                                          0xb3cb80
+   -setDarkTheme:                                      0xb3ec78
+   -detachButtons                                      0xb40bf0
+   -setDetachButtons:                                  0xb42a20
+   -fullCircleCustomImage                              0xb44ad8
+   -setFullCircleCustomImage:                          0xb46bf0
+   -hideSeparatorLineView                              0xb48c10
+   -setHideSeparatorLineView:                          0xb4aa5c
+   -customImageScale                                   0xb4c7cc
+   -setCustomImageScale:                               0xb4e4b4
+   -ratingBlock                                        0xb506c4
+   -setRatingBlock:                                    0xb520bc
+   -animateAlertInFromTop                              0xb53f88
+   -setAnimateAlertInFromTop:                          0xb55d24
+   -animateAlertOutToTop                               0xb57938
+   -setAnimateAlertOutToTop:                           0xb59b38
+   -animateAlertInFromRight                            0xb5b0b8
+   -setAnimateAlertInFromRight:                        0xb5d16c
+   -animateAlertOutToRight                             0xb5efd0
+   -setAnimateAlertOutToRight:                         0xb61130
+   -animateAlertInFromBottom                           0xb631e0
+   -setAnimateAlertInFromBottom:                       0xb65410
+   -animateAlertOutToBottom                            0xb673f4
+   -setAnimateAlertOutToBottom:                        0xb69438
+   -animateAlertInFromLeft                             0xb6aa98
+   -setAnimateAlertInFromLeft:                         0xb6cb74
+   -animateAlertOutToLeft                              0xb6eadc
+   -setAnimateAlertOutToLeft:                          0xb709f4
+   -actionBlock                                        0xb72a8c
+   -setActionBlock:                                    0xb74ca0
+   -doneBlock                                          0xb76cf0
+   -setDoneBlock:                                      0xb78470
+   -textReturnBlock                                    0xb7a324
+   -setTextReturnBlock:                                0xb7c404
+   -colorScheme                                        0xb7e55c
+   -setColorScheme:                                    0xb80750
+   -titleColor                                         0xb82684
+   -setTitleColor:                                     0xb8413c
+   -subTitleColor                                      0xb86024
+   -setSubTitleColor:                                  0xb87d20
+   -alertBackgroundColor                               0xb89fc4
+   -setAlertBackgroundColor:                           0xb8bda8
+   -doneButtonTitleColor                               0xb8d7d8
+   -setDoneButtonTitleColor:                           0xb8f818
+   -doneButtonCustomFont                               0xb918e4
+   -setDoneButtonCustomFont:                           0xb93c40
+   -doneButtonHighlightedBackgroundColor               0xb95eec
+   -setDoneButtonHighlightedBackgroundColor:           0xb97fa8
+   -firstButtonTitleColor                              0xb9a294
+   -setFirstButtonTitleColor:                          0xb9c3b4
+   -firstButtonCustomFont                              0xb9e6f4
+   -setFirstButtonCustomFont:                          0xba06a0
+   -firstButtonBackgroundColor                         0xba24dc
+   -setFirstButtonBackgroundColor:                     0xba4310
+   -firstButtonHighlightedBackgroundColor              0xba6750
+   -setFirstButtonHighlightedBackgroundColor:          0xba8578
+   -secondButtonTitleColor                             0xba9ee8
+   -setSecondButtonTitleColor:                         0xbabe2c
+   -secondButtonCustomFont                             0xbadf4c
+   -setSecondButtonCustomFont:                         0xbafc44
+   -secondButtonBackgroundColor                        0xbb1b84
+   -setSecondButtonBackgroundColor:                    0xbb3ce4
+   -secondButtonHighlightedBackgroundColor             0xbb617c
+   -setSecondButtonHighlightedBackgroundColor:         0xbb813c
+   -flatTurquoise                                      0xbba2d0
+   -setFlatTurquoise:                                  0xbbc23c
+   -flatGreen                                          0xbbe39c
+   -setFlatGreen:                                      0xbc0150
+   -flatBlue                                           0xbc1968
+   -setFlatBlue:                                       0xbc3548
+   -flatMidnight                                       0xbc5804
+   -setFlatMidnight:                                   0xbc7488
+   -flatPurple                                         0xbc8adc
+   -setFlatPurple:                                     0xbcaa9c
+   -flatOrange                                         0xbccf78
+   -setFlatOrange:                                     0xbcf000
+   -flatRed                                            0xbd0d74
+   -setFlatRed:                                        0xbd3088
+   -flatSilver                                         0xbd4ea8
+   -setFlatSilver:                                     0xbd7170
+   -flatGray                                           0xbd900c
+   -setFlatGray:                                       0xbdae2c
+   -.cxx_destruct                                      0xbdcab4
+
+## FWEncryptorAES   (ro=0x3de6278, super=0x0)
+   +encrypt:Key:IV:                                    0x2846724
+   +decrypt:Key:IV:                                    0x2848c90
+   +encryptToBase64:Key:IV:                            0x284b150
+   +decryptFromBase64:Key:IV:                          0x284ce60
+   +getKey:                                            0x284f0f8
+   +getIV:                                             0x285579c
+   +convertHexStringFromData:                          0x285be74
+
+## FramebufferDescriptor   (ro=0x3dedbd0, super=0x0)
+   ivars: _sampleCount:Q, _colorPixelFormat:Q, _depthPixelFormat:Q, _stencilPixelFormat:Q
+   props: sampleCount, colorPixelFormat, depthPixelFormat, stencilPixelFormat
+   -initWithRenderPassDescriptor:                      0x30f8a80
+   -copyWithZone:                                      0x30f8d24
+   -hash                                               0x30f8e08
+   -isEqual:                                           0x30f8e3c
+   -sampleCount                                        0x30f8f80
+   -setSampleCount:                                    0x30f8f88
+   -colorPixelFormat                                   0x30f8f90
+   -setColorPixelFormat:                               0x30f8f98
+   -depthPixelFormat                                   0x30f8fa0
+   -setDepthPixelFormat:                               0x30f8fa8
+   -stencilPixelFormat                                 0x30f8fb0
+   -setStencilPixelFormat:                             0x30f8fb8
+
+## ImGuiDrawView   (ro=0x3de8ee8, super=0x0)
+   ivars: _isKeyboardVisible:B, _device:@"<MTLDevice>", _commandQueue:@"<MTLCommandQueue>", _italic:^v, _semibold:^v, _icon131:^v, _bold:^v, _lastFrameTime:d, _frameCounter:q, _comboProgressPill:@"UIVisualEffectView", _comboProgressCircleView:@"UIView", _comboProgressCircleTrack:@"CAShapeLayer"
+   props: device, commandQueue, italic, semibold, icon131, bold, lastFrameTime, frameCounter, comboProgressPill, comboProgressCircleView, comboProgressCircleTrack, comboProgressCircleFill
+   +showChange:                                        0x2f59430
+   +isMenuShowing                                      0x2f59444
+   -initWithNibName:bundle:                            0x2f58e74
+   -mtkView                                            0x2f59450
+   -loadView                                           0x2f5945c
+   -viewDidLoad                                        0x2f597b0
+   -hasText                                            0x2f5b63c
+   -insertText:                                        0x2f5b644
+   -ClearCache                                         0x2f5b744
+   -canBecomeFirstResponder                            0x2f5bef4
+   -createPillRowWithText:                             0x2f5befc
+   -startPulsingProgressLabel                          0x2f5c6c8
+   -stopPulsingProgressLabel                           0x2f5c984
+   -setRowAtIndex:hidden:                              0x2f5cb34
+   -showComboProgressPill                              0x2f5cdb8
+   -dismissComboProgressPill                           0x2f5f830
+   -updateSuccessPillPositionConstraintAnimated:       0x2f5fb68
+   -showSuccessPillWithTitle:changelogs:               0x2f5ffec
+   -dismissSuccessPill                                 0x2f624e4
+   -showSkinUnlockPill                                 0x2f62788
+   -dismissSkinUnlockPill                              0x2f62908
+   -showCleanupSuccessPill                             0x2f62914
+   -handleComboDataLoaderProgress:                     0x2f62a94
+   -handleComboDataLoaderFailed:                       0x2f631e0
+   -handleComboDataLoaderSuccess:                      0x2f638f4
+   -handleComboDataLoaderImageLoaded:                  0x2f63e54
+   -keyboardWillShow:                                  0x2f64438
+   -keyboardWillHide:                                  0x2f64454
+   -dealloc                                            0x2f64470
+   -textField:shouldChangeCharactersInRange:replacementString: 0x2f64524
+   -drawInMTKView:                                     0x2f68ff8
+   -isValidFormat:withPattern:                         0x2f6e848
+   -Menucuatoi                                         0x2f6e990
+   -mtkView:drawableSizeWillChange:                    0x2f83a18
+   -updateIOWithTouchEvent:                            0x2f83a1c
+   -touchesBegan:withEvent:                            0x2f83bf8
+   -touchesMoved:withEvent:                            0x2f83c14
+   -touchesCancelled:withEvent:                        0x2f83c30
+   -touchesEnded:withEvent:                            0x2f83c4c
+   -helper_CreateButton:visBtn:title:selector:tapSelector:colorState: 0x2f84224
+   -helper_CreateTTButton:visBtn:title:selector:tapSelector:colorState: 0x2f847c8
+   -TTButtonTouchDown:                                 0x2f85078
+   -TTButtonTouchUp:                                   0x2f8520c
+   -updateTTLabels                                     0x2f85384
+   -helper_RemoveButton:visBtn:                        0x2f8546c
+   -helper_UpdateTTColor:isActive:                     0x2f854d8
+   -helper_UpdateColor:isActive:                       0x2f85774
+   -helper_HandleDrag:event:pairedVisual:              0x2f85844
+   -showlogv1                                          0x2f85c2c
+   -hidelogv1                                          0x2f85c68
+   -Tap_Log:                                           0x2f85c84
+   -Drag_Log:withEvent:                                0x2f85d50
+   -enableaimbutton                                    0x2f85d70
+   -disableaimbutton                                   0x2f85dac
+   -Tap_Aim:                                           0x2f85dc8
+   -Drag_Aim:withEvent:                                0x2f85ea4
+   -enablebijanbutton                                  0x2f85ec4
+   -disablebijanbutton                                 0x2f86630
+   -Tap_Bijan:                                         0x2f86690
+   -Drag_Bijan:withEvent:                              0x2f8676c
+   -Drag_BijanBar:                                     0x2f8678c
+   -updateBijanPicker:                                 0x2f86ad4
+   -Tap_BijanPick:                                     0x2f87420
+   -updateEdrasButtonsLabels                           0x2f87518
+   -enableEdrasButtons                                 0x2f879a0
+   -disableEdrasButtons                                0x2f88100
+   -updateEdrasPicker                                  0x2f8828c
+   -Tap_EdrasPick:                                     0x2f88940
+   -Tap_EdrasMode:                                     0x2f88a14
+   -Tap_EdrasTarget:                                   0x2f88ae8
+   -Drag_EdrasMode:withEvent:                          0x2f88bb4
+   -Drag_EdrasTarget:withEvent:                        0x2f88bd4
+   -enablettbutton1                                    0x2f88bf4
+   -disablettbutton1                                   0x2f88cac
+   -Tap_TT1:                                           0x2f88cec
+   -Drag_TT1:withEvent:                                0x2f88dc8
+   -enablettbutton2                                    0x2f88de8
+   -disablettbutton2                                   0x2f88ea0
+   -Tap_TT2:                                           0x2f88ee0
+   -Drag_TT2:withEvent:                                0x2f88fbc
+   -enableAutoBanDoButton                              0x2f88fdc
+   -disableAutoBanDoButton                             0x2f89018
+   -Tap_BanDo:                                         0x2f89034
+   -Drag_BanDo:withEvent:                              0x2f89110
+   -hasEquippedShoe                                    0x2f89130
+   -getShoeUIImage                                     0x2f891fc
+   -helper_CreateDoiGKCButton:visBtn:selector:tapSelector: 0x2f8942c
+   -updateDoiGKCButtonImage                            0x2f89b24
+   -DoiGKCButtonTouchDown:                             0x2f89df8
+   -DoiGKCButtonTouchUp:                               0x2f89e98
+   -enableDoiGKCButton                                 0x2f89f28
+   -disableDoiGKCButton                                0x2f89f54
+   -Tap_DoiGKC:                                        0x2f89f8c
+   -Drag_DoiGKC:withEvent:                             0x2f8a044
+   -enableThorneC1                                     0x2f8a064
+   -disableThorneC1                                    0x2f8a09c
+   -Tap_C1:                                            0x2f8a0b8
+   -Drag_C1:withEvent:                                 0x2f8a16c
+   -enableThorneC2                                     0x2f8a18c
+   -disableThorneC2                                    0x2f8a1c4
+   -Tap_C2:                                            0x2f8a1e0
+   -Drag_C2:withEvent:                                 0x2f8a294
+   -enableThorneC3                                     0x2f8a2b4
+   -disableThorneC3                                    0x2f8a2ec
+   -Tap_C3:                                            0x2f8a308
+   -Drag_C3:withEvent:                                 0x2f8a3bc
+   -enableKrikC1                                       0x2f8a3dc
+   -disableKrikC1                                      0x2f8a418
+   -Tap_K1:                                            0x2f8a434
+   -Drag_K1:withEvent:                                 0x2f8a510
+   -enableKrikC2                                       0x2f8a530
+   -disableKrikC2                                      0x2f8a56c
+   -Tap_K2:                                            0x2f8a588
+   -Drag_K2:withEvent:                                 0x2f8a664
+   -isKeyboardVisible                                  0x2f8a684
+   -setIsKeyboardVisible:                              0x2f8a694
+   -device                                             0x2f8a6a4
+   -setDevice:                                         0x2f8a6b4
+   -commandQueue                                       0x2f8a6c8
+   -setCommandQueue:                                   0x2f8a6d8
+   -italic                                             0x2f8a6ec
+   -setItalic:                                         0x2f8a6fc
+   -semibold                                           0x2f8a70c
+   -setSemibold:                                       0x2f8a71c
+   -icon131                                            0x2f8a72c
+   -setIcon131:                                        0x2f8a73c
+   -bold                                               0x2f8a74c
+   -setBold:                                           0x2f8a75c
+   -lastFrameTime                                      0x2f8a76c
+   -setLastFrameTime:                                  0x2f8a77c
+   -frameCounter                                       0x2f8a78c
+   -setFrameCounter:                                   0x2f8a79c
+   -comboProgressPill                                  0x2f8a7ac
+   -setComboProgressPill:                              0x2f8a7bc
+   -comboProgressCircleView                            0x2f8a7d0
+   -setComboProgressCircleView:                        0x2f8a7e0
+   -comboProgressCircleTrack                           0x2f8a7f4
+   -setComboProgressCircleTrack:                       0x2f8a804
+   -comboProgressCircleFill                            0x2f8a818
+   -setComboProgressCircleFill:                        0x2f8a828
+   -comboProgressLabel                                 0x2f8a83c
+   -setComboProgressLabel:                             0x2f8a84c
+   -comboProgressTitleLabel                            0x2f8a860
+   -setComboProgressTitleLabel:                        0x2f8a870
+   -comboProgressPercentLabel                          0x2f8a884
+   -setComboProgressPercentLabel:                      0x2f8a894
+   -comboProgressTrailingConstraint                    0x2f8a8a8
+   -setComboProgressTrailingConstraint:                0x2f8a8b8
+   -comboProgressPillHeightConstraint                  0x2f8a8cc
+   -setComboProgressPillHeightConstraint:              0x2f8a8dc
+   -comboProgressStackViewBottomConstraint             0x2f8a8f0
+   -setComboProgressStackViewBottomConstraint:         0x2f8a900
+   -comboProgressStackView                             0x2f8a914
+   -setComboProgressStackView:                         0x2f8a924
+   -comboProgressSuccessCheckmark                      0x2f8a938
+   -setComboProgressSuccessCheckmark:                  0x2f8a948
+   -comboProgressRows                                  0x2f8a95c
+   -setComboProgressRows:                              0x2f8a96c
+   -successPill                                        0x2f8a980
+   -setSuccessPill:                                    0x2f8a990
+   -successCheckmark                                   0x2f8a9a4
+   -setSuccessCheckmark:                               0x2f8a9b4
+   -successLabel                                       0x2f8a9c8
+   -setSuccessLabel:                                   0x2f8a9d8
+   -successTrailingConstraint                          0x2f8a9ec
+   -setSuccessTrailingConstraint:                      0x2f8a9fc
+   -successTopConstraint                               0x2f8aa10
+   -setSuccessTopConstraint:                           0x2f8aa20
+   -successPillHeightConstraint                        0x2f8aa34
+   -setSuccessPillHeightConstraint:                    0x2f8aa44
+   -successStackViewBottomConstraint                   0x2f8aa58
+   -setSuccessStackViewBottomConstraint:               0x2f8aa68
+   -successStackView                                   0x2f8aa7c
+   -setSuccessStackView:                               0x2f8aa8c
+   -successRows                                        0x2f8aaa0
+   -setSuccessRows:                                    0x2f8aab0
+   -.cxx_destruct                                      0x2f8aac4
+
+## JGProgressHUD   (ro=0x3de6de8, super=0x0)
+   ivars: _transitioning:B, _updateAfterAppear:B, _dismissAfterTransitionFinished:B, _dismissAfterTransitionFinishedWithAnimation:B, _displayTimestamp:d, _displayBlock:@?, _effectiveIndicatorViewNeedsUpdate:B, _blurViewContainer:@"UIView", _shadowView:@"UIView", _shadowMaskLayer:@"CAShapeLayer", _dismissActions:@"NSMutableArray", _automaticStyle:B
+   props: thick, blurView, vibrancyView, effectiveIndicatorView, style, targetView, delegate, HUDView, contentView, textLabel, detailTextLabel, indicatorView
+   +allProgressHUDsInView:                             0x2c386e8
+   +_allProgressHUDsInViewHierarchy:                   0x2c4abd8
+   +allProgressHUDsInViewHierarchy:                    0x2c5fd90
+   +keyboardFrameWillChange:                           0x2a3037c
+   +keyboardFrameDidChange:                            0x2a369cc
+   +keyboardDidHide                                    0x2a38b28
+   +load                                               0x2a3a46c
+   +currentKeyboardFrame                               0x2a3c508
+   +progressHUDWithStyle:                              0x2a489e0
+   +progressHUDWithAutomaticStyle                      0x2a4fe04
+   -init                                               0x2a3e558
+   -initWithFrame:                                     0x2a404a8
+   -initWithStyle:                                     0x2a425fc
+   -initWithAutomaticStyle                             0x2a4abb8
+   -setHUDViewFrameCenterWithSize:insetViewFrame:      0x2a51b84
+   -updateShadowViewMask                               0x2a6acb8
+   -layoutHUD                                          0x2a7c524
+   -insetFrameForView:                                 0x2a90aa0
+   -applyCornerRadius                                  0x2a9a54c
+   -cleanUpAfterPresentation                           0x2a9cb1c
+   -showInView:                                        0x2ab40cc
+   -layoutSubviews                                     0x2ab5ddc
+   -showInView:animated:                               0x2ab8018
+   -showInView:animated:afterDelay:                    0x2acbb0c
+   -cleanUpAfterDismissal                              0x2ad8328
+   -dismiss                                            0x2ae9c88
+   -dismissAnimated:                                   0x2aeb430
+   -dismissAfterDelay:                                 0x2b0a44c
+   -dismissAfterDelay:animated:                        0x2b0c600
+   -dismissAfterDelay:animated:completion:             0x2b0e560
+   -performAfterDismiss:                               0x2b20bec
+   -tapped:                                            0x2b25510
+   -keyboardFrameChanged:                              0x2b2ce7c
+   -updateMotionOnHUDView                              0x2b31780
+   -animationDidFinish:                                0x2b42774
+   -isVisible                                          0x2b448b0
+   -blurView                                           0x2b468b0
+   -vibrancyView                                       0x2b4e400
+   -contentView                                        0x2b5811c
+   -textLabel                                          0x2b6126c
+   -detailTextLabel                                    0x2b6c090
+   -animation                                          0x2b76af8
+   -setStyle:                                          0x2b7b9ac
+   -setCornerRadius:                                   0x2b87470
+   -setShadow:                                         0x2b8b7f8
+   -setAnimation:                                      0x2b95fac
+   -setParallaxMode:                                   0x2b9b958
+   -setPosition:                                       0x2ba083c
+   -setSquare:                                         0x2ba5760
+   -setThick:                                          0x2baa7f4
+   -setVibrancyEnabled:                                0x2bb44a8
+   -setIndicatorView:                                  0x2bbc098
+   -setEffectiveIndicatorView:                         0x2bc60e0
+   -layoutMarginsDidChange                             0x2bd6310
+   -setContentInsets:                                  0x2bd7f1c
+   -setProgress:                                       0x2bdba88
+   -setProgress:animated:                              0x2bdd1d8
+   -traitCollectionDidChange:                          0x2be1758
+   -hitTest:withEvent:                                 0x2be6160
+   -observeValueForKeyPath:ofObject:change:context:    0x2beeb50
+   -dealloc                                            0x2bf8ec4
+   -removeObservers                                    0x2c00c78
+   -HUDView                                            0x2c032b4
+   -indicatorView                                      0x2c04b1c
+   -style                                              0x2c0660c
+   -targetView                                         0x2c08690
+   -delegate                                           0x2c0a73c
+   -setDelegate:                                       0x2c0c75c
+   -shadow                                             0x2c0ec94
+   -position                                           0x2c10ffc
+   -interactionType                                    0x2c13394
+   -setInteractionType:                                0x2c15478
+   -parallaxMode                                       0x2c16d4c
+   -square                                             0x2c18bfc
+   -vibrancyEnabled                                    0x2c1ac1c
+   -cornerRadius                                       0x2c1cd04
+   -contentInsets                                      0x2c1f07c
+   -progress                                           0x2c2097c
+   -minimumDisplayTime                                 0x2c22b24
+   -setMinimumDisplayTime:                             0x2c249a8
+   -voiceOverEnabled                                   0x2c26cf0
+   -setVoiceOverEnabled:                               0x2c28c1c
+   -tapOnHUDViewBlock                                  0x2c2ae94
+   -setTapOnHUDViewBlock:                              0x2c2d01c
+   -tapOutsideBlock                                    0x2c2f1c4
+   -setTapOutsideBlock:                                0x2c30f94
+   -thick                                              0x2c32d98
+   -effectiveIndicatorView                             0x2c35040
+   -.cxx_destruct                                      0x2c36b30
+
+## JGProgressHUDAnimation   (ro=0x3de5fb8, super=0x0)
+   ivars: _presenting:B, _progressHUD:@"JGProgressHUD"
+   props: progressHUD
+   +animation                                          0x278e590
+   -show                                               0x279083c
+   -hide                                               0x27926c8
+   -animationFinished                                  0x2793f84
+   -progressHUD                                        0x27960ac
+   -setProgressHUD:                                    0x2798110
+   -.cxx_destruct                                      0x279a130
+
+## JGProgressHUDErrorIndicatorView   (ro=0x3de61e8, super=0x3df69f0)
+   -initWithContentView:                               0x2835328
+   -init                                               0x283c44c
+   -updateAccessibility                                0x283e578
+
+## JGProgressHUDFadeAnimation   (ro=0x3de6408, super=0x3df72d8)
+   ivars: _duration:d, _animationOptions:Q
+   props: duration, animationOptions
+   -init                                               0x2877764
+   -setAnimationOptions:                               0x287c564
+   -show                                               0x287e4a8
+   -hide                                               0x2884e2c
+   -duration                                           0x288ab2c
+   -setDuration:                                       0x288ca1c
+   -animationOptions                                   0x288eb24
+
+## JGProgressHUDFadeZoomAnimation   (ro=0x3de6578, super=0x3df72d8)
+   ivars: _shrinkAnimationDuaration:d, _expandAnimationDuaration:d, _expandScale:{CGSize="width"d"height"d}
+   props: shrinkAnimationDuaration, expandAnimationDuaration, expandScale
+   -init                                               0x291557c
+   -show                                               0x291a1d0
+   -hide                                               0x2925df8
+   -shrinkAnimationDuaration                           0x293354c
+   -setShrinkAnimationDuaration:                       0x29355fc
+   -expandAnimationDuaration                           0x29373cc
+   -setExpandAnimationDuaration:                       0x2939420
+   -expandScale                                        0x293b6e0
+   -setExpandScale:                                    0x293d928
+
+## JGProgressHUDImageIndicatorView   (ro=0x3de11b0, super=0x3df74e0)
+   ivars: _customizedTintColor:B
+   -initWithImage:                                     0x52f64
+   -setUpForHUDStyle:vibrancyEnabled:                  0x555bc
+   -setTintColor:                                      0x5a058
+
+## JGProgressHUDIndeterminateIndicatorView   (ro=0x3de6308, super=0x3df74e0)
+   -init                                               0x2866ff0
+   -initWithHUDStyle:                                  0x28690e8
+   -setUpForHUDStyle:vibrancyEnabled:                  0x286b104
+   -setColor:                                          0x286d568
+   -updateAccessibility                                0x286f5cc
+
+## JGProgressHUDIndicatorView   (ro=0x3de6698, super=0x0)
+   ivars: _accessibilityUpdateScheduled:B, _progress:f, _contentView:@"UIView"
+   props: progress, contentView
+   +runBlock:                                          0x294f510
+   -initWithFrame:                                     0x293f87c
+   -init                                               0x2941808
+   -initWithContentView:                               0x29435bc
+   -setUpForHUDStyle:vibrancyEnabled:                  0x294e8b4
+   -setNeedsAccessibilityUpdate                        0x2952bdc
+   -updateAccessibilityIfNeeded                        0x29599fc
+   -updateAccessibility                                0x295dee4
+   -setProgress:                                       0x2965008
+   -setProgress:animated:                              0x296716c
+   -progress                                           0x296b7d8
+   -contentView                                        0x296d7e0
+   -.cxx_destruct                                      0x296fa60
+
+## JGProgressHUDPieIndicatorLayer   (ro=0x3de0ff8, super=0x0)
+   props: progress, color, fillColor
+   +needsDisplayForKey:                                0x4580
+   -actionForKey:                                      0x11f14
+   -drawInContext:                                     0x1e464
+
+## JGProgressHUDPieIndicatorView   (ro=0x3de10f8, super=0x3df74e0)
+   ivars: _color:@"UIColor", _fillColor:@"UIColor"
+   props: color, fillColor
+   +layerClass                                         0x4accc
+   -init                                               0x298b0
+   -initWithHUDStyle:                                  0x2df58
+   -initWithContentView:                               0x2fe00
+   -setColor:                                          0x31828
+   -setFillColor:                                      0x369a0
+   -setProgress:animated:                              0x3c52c
+   -setUpForHUDStyle:vibrancyEnabled:                  0x41324
+   -color                                              0x4cca0
+   -fillColor                                          0x4eea8
+   -.cxx_destruct                                      0x50ef4
+
+## JGProgressHUDRingIndicatorLayer   (ro=0x3de4a88, super=0x0)
+   props: progress, ringColor, ringBackgroundColor, roundProgressLine, ringWidth
+   +needsDisplayForKey:                                0x1e482f4
+   -actionForKey:                                      0x1e5ad80
+   -drawInContext:                                     0x1e67104
+
+## JGProgressHUDRingIndicatorView   (ro=0x3de4be8, super=0x3df74e0)
+   ivars: _roundProgressLine:B, _ringBackgroundColor:@"UIColor", _ringColor:@"UIColor", _ringWidth:d
+   props: ringBackgroundColor, ringColor, roundProgressLine, ringWidth
+   +layerClass                                         0x1e98cbc
+   -init                                               0x1e6d8d4
+   -initWithHUDStyle:                                  0x1e72984
+   -initWithContentView:                               0x1e74168
+   -setRoundProgressLine:                              0x1e76194
+   -setRingColor:                                      0x1e7b19c
+   -setRingBackgroundColor:                            0x1e80cb4
+   -setRingWidth:                                      0x1e86c04
+   -setProgress:animated:                              0x1e8ac98
+   -setUpForHUDStyle:vibrancyEnabled:                  0x1e8ef88
+   -ringBackgroundColor                                0x1e9ad70
+   -ringColor                                          0x1e9d024
+   -roundProgressLine                                  0x1e9ee50
+   -ringWidth                                          0x1ea1210
+   -.cxx_destruct                                      0x1ea3594
+
+## JGProgressHUDShadow   (ro=0x3de6118, super=0x0)
+   ivars: _opacity:f, _color:@"UIColor", _radius:d, _offset:{CGSize="width"d"height"d}
+   props: color, offset, radius, opacity
+   +shadowWithColor:offset:radius:opacity:             0x279c1ec
+   -initWithColor:offset:radius:opacity:               0x279df38
+   -color                                              0x27a33c8
+   -offset                                             0x27a5400
+   -radius                                             0x27a7014
+   -opacity                                            0x27a8b98
+   -.cxx_destruct                                      0x27aa01c
+
+## JGProgressHUDSuccessIndicatorView   (ro=0x3de53c8, super=0x3df69f0)
+   -initWithContentView:                               0x2189c50
+   -init                                               0x2190114
+   -updateAccessibility                                0x21922b8
+
+## Language   (ro=0x3de6eb8, super=0x0)
+   ivars: _languageStrings:@"NSDictionary"
+   props: languageStrings
+   +sharedInstance                                     0x2c620ac
+   -loadLanguageData                                   0x2c6a1a0
+   -t:language:                                        0x2d75fac
+   -languageStrings                                    0x2d814d4
+   -setLanguageStrings:                                0x2d8377c
+   -.cxx_destruct                                      0x2d858e4
+
+## MBBackgroundView   (ro=0x3de1e30, super=0x0)
+   ivars: _style:q, _blurEffectStyle:q, _color:@"UIColor", _effectView:@"UIVisualEffectView"
+   props: effectView, style, blurEffectStyle, color
+   -initWithFrame:                                     0x5c946c
+   -intrinsicContentSize                               0x5d8b5c
+   -setStyle:                                          0x5da894
+   -setColor:                                          0x5df168
+   -setBlurEffectStyle:                                0x5e627c
+   -updateForBackgroundStyle                           0x5eab58
+   -updateViewsForColor:                               0x5f2878
+   -style                                              0x5f482c
+   -blurEffectStyle                                    0x5f6974
+   -color                                              0x5f8a50
+   -effectView                                         0x5fa218
+   -setEffectView:                                     0x5fc1dc
+   -.cxx_destruct                                      0x5fdf74
+
+## MBBarProgressView   (ro=0x3de1cd0, super=0x0)
+   ivars: _progress:f, _lineColor:@"UIColor", _progressRemainingColor:@"UIColor", _progressColor:@"UIColor"
+   props: progress, lineColor, progressRemainingColor, progressColor
+   -init                                               0x593088
+   -initWithFrame:                                     0x5951e8
+   -intrinsicContentSize                               0x598e98
+   -setProgress:                                       0x599a18
+   -setProgressColor:                                  0x59d8a4
+   -setProgressRemainingColor:                         0x5a5918
+   -drawRect:                                          0x5ace64
+   -progress                                           0x5bd8e0
+   -lineColor                                          0x5bf654
+   -setLineColor:                                      0x5c1a24
+   -progressRemainingColor                             0x5c397c
+   -progressColor                                      0x5c5978
+   -.cxx_destruct                                      0x5c7af8
+
+## MBProgressHUD   (ro=0x3de1a10, super=0x0)
+   ivars: _removeFromSuperViewOnHide:B, _square:B, _defaultMotionEffectsEnabled:B, _useAnimation:B, _finished:B, _progress:f, _delegate:@"<MBProgressHUDDelegate>", _completionBlock:@?, _graceTime:d, _minShowTime:d, _mode:q, _contentColor:@"UIColor"
+   props: useAnimation, finished, indicator, showStarted, paddingConstraints, bezelConstraints, topSpacer, bottomSpacer, bezelMotionEffects, graceTimer, minShowTimer, hideDelayTimer
+   +showLoading:                                       0x20457c8
+   +showError:message:buttonText:onClick:              0x2047b0c
+   +showSuccess:message:buttonText:onClick:            0x204a4a8
+   +showMessage:message:buttonText:onClick:            0x204cc18
+   +showMessage:message:toView:buttonText:callback:    0x204eadc
+   +showMessage:message:toView:                        0x2053fc8
+   +showAlert:HideTime:                                0x205e764
+   +showText:toView:HideTime:                          0x2060a0c
+   +hideHUD                                            0x2065d00
+   +hideHUDForView:                                    0x2067e18
+   +keyWindow                                          0x206d144
+   +showHUDAddedTo:animated:                           0x347454
+   +hideHUDForView:animated:                           0x3493d8
+   +HUDForView:                                        0x34ed28
+   -commonInit                                         0x3605fc
+   -initWithFrame:                                     0x36b0ec
+   -initWithCoder:                                     0x36fe7c
+   -initWithView:                                      0x374654
+   -dealloc                                            0x376884
+   -showAnimated:                                      0x378adc
+   -hideAnimated:                                      0x37fba4
+   -hideAnimated:afterDelay:                           0x38c4c4
+   -handleGraceTimer:                                  0x38e944
+   -handleMinShowTimer:                                0x3932f4
+   -handleHideTimer:                                   0x3950f4
+   -didMoveToSuperview                                 0x396f78
+   -showUsingAnimation:                                0x398ea8
+   -hideUsingAnimation:                                0x39f93c
+   -animateIn:withType:completion:                     0x3af074
+   -done                                               0x3cc304
+   -setupViews                                         0x3dcad4
+   -updateIndicators                                   0x3eb0f8
+   -updateViewsForColor:                               0x4110f8
+   -updateBezelMotionEffects                           0x43b888
+   -updateConstraints                                  0x44ac58
+   -layoutSubviews                                     0x47baa4
+   -updatePaddingConstraints                           0x481c24
+   -applyPriority:toConstraints:                       0x48f120
+   -setMode:                                           0x49c5c4
+   -setCustomView:                                     0x4a12a8
+   -setOffset:                                         0x4a82f8
+   -setMargin:                                         0x4acf78
+   -setMinSize:                                        0x4b110c
+   -setSquare:                                         0x4b5d20
+   -setProgressObjectDisplayLink:                      0x4ba6b4
+   -setProgressObject:                                 0x4c02bc
+   -setProgress:                                       0x4c5e94
+   -setContentColor:                                   0x4d3200
+   -setDefaultMotionEffectsEnabled:                    0x4dabfc
+   -setNSProgressDisplayLinkEnabled:                   0x4df590
+   -updateProgressFromProgressObject                   0x4e9920
+   -registerForNotifications                           0x4ebf50
+   -unregisterFromNotifications                        0x4ee4e8
+   -statusBarOrientationDidChange:                     0x4f07e8
+   -updateForCurrentOrientationAnimated:               0x4f6460
+   -delegate                                           0x4fb884
+   -setDelegate:                                       0x4fd870
+   -completionBlock                                    0x4ff5c8
+   -setCompletionBlock:                                0x501984
+   -graceTime                                          0x503d48
+   -setGraceTime:                                      0x505c78
+   -minShowTime                                        0x507904
+   -setMinShowTime:                                    0x509a4c
+   -removeFromSuperViewOnHide                          0x50bca8
+   -setRemoveFromSuperViewOnHide:                      0x50dc2c
+   -mode                                               0x51001c
+   -contentColor                                       0x511770
+   -animationType                                      0x51375c
+   -setAnimationType:                                  0x515760
+   -offset                                             0x5172a8
+   -margin                                             0x5191a8
+   -minSize                                            0x51b158
+   -isSquare                                           0x51d264
+   -areDefaultMotionEffectsEnabled                     0x51f278
+   -progress                                           0x51fe60
+   -progressObject                                     0x521f10
+   -bezelView                                          0x523fc4
+   -backgroundView                                     0x525ff4
+   -customView                                         0x527f88
+   -label                                              0x52a2bc
+   -detailsLabel                                       0x52c590
+   -button                                             0x52e4e0
+   -useAnimation                                       0x53040c
+   -setUseAnimation:                                   0x5322e4
+   -hasFinished                                        0x534108
+   -setFinished:                                       0x535e70
+   -indicator                                          0x537bfc
+   -setIndicator:                                      0x539f0c
+   -showStarted                                        0x53bc58
+   -setShowStarted:                                    0x53e110
+   -paddingConstraints                                 0x540138
+   -setPaddingConstraints:                             0x54234c
+   -bezelConstraints                                   0x544644
+   -setBezelConstraints:                               0x546a1c
+   -topSpacer                                          0x548bfc
+   -setTopSpacer:                                      0x54a46c
+   -bottomSpacer                                       0x54c5e8
+   -setBottomSpacer:                                   0x54e7d4
+   -bezelMotionEffects                                 0x550844
+   -setBezelMotionEffects:                             0x552770
+   -graceTimer                                         0x5547a4
+   -setGraceTimer:                                     0x556670
+   -minShowTimer                                       0x558810
+   -setMinShowTimer:                                   0x55a16c
+   -hideDelayTimer                                     0x55c430
+   -setHideDelayTimer:                                 0x55e304
+   -progressObjectDisplayLink                          0x560034
+   -.cxx_destruct                                      0x5622fc
+
+## MBProgressHUDRoundedButton   (ro=0x3de1ec0, super=0x0)
+   -initWithFrame:                                     0x6002f0
+   -layoutSubviews                                     0x605338
+   -intrinsicContentSize                               0x6075cc
+   -setTitleColor:forState:                            0x6101a8
+   -setHighlighted:                                    0x612118
+
+## MBRoundProgressView   (ro=0x3de1b70, super=0x0)
+   ivars: _annular:B, _progress:f, _progressTintColor:@"UIColor", _backgroundTintColor:@"UIColor"
+   props: progress, progressTintColor, backgroundTintColor, annular
+   -init                                               0x564cc8
+   -initWithFrame:                                     0x566f10
+   -intrinsicContentSize                               0x56bc84
+   -setProgress:                                       0x56c70c
+   -setProgressTintColor:                              0x5711a4
+   -setBackgroundTintColor:                            0x577af8
+   -drawRect:                                          0x57f868
+   -progress                                           0x5877d4
+   -progressTintColor                                  0x58994c
+   -backgroundTintColor                                0x58b388
+   -isAnnular                                          0x58d5d8
+   -setAnnular:                                        0x58f54c
+   -.cxx_destruct                                      0x591138
+
+## MERBijanDragRing322   (ro=0x3de9708, super=0x0)
+   ivars: _screen323:{Filter="id"I"x"d"y"d"at"d}, _camera323:{Filter="id"I"x"d"y"d"at"d}, _cameraOwned323:B, _view:@"UIView", _ring:@"CAShapeLayer", _name:@"UILabel"
+   props: cameraOwned323, view, ring, name
+   -previewCamera323                                   0x2fef9a8
+   -update                                             0x2fefde0
+   -cameraOwned323                                     0x2fefe48
+   -setCameraOwned323:                                 0x2fefe50
+   -view                                               0x2fefe58
+   -setView:                                           0x2fefe60
+   -ring                                               0x2fefe6c
+   -setRing:                                           0x2fefe74
+   -name                                               0x2fefe80
+   -setName:                                           0x2fefe88
+   -.cxx_destruct                                      0x2fefe94
+   -.cxx_construct                                     0x2fefecc
+
+## MERBijanLine223   (ro=0x3de9568, super=0x0)
+   ivars: _view:@"UIView", _line:@"CAShapeLayer", _arrow:@"CAShapeLayer"
+   props: view, line, arrow
+   -hide                                               0x2fed5cc
+   -update:enabled:selected:                           0x2fed6d8
+   -view                                               0x2fef934
+   -setView:                                           0x2fef93c
+   -line                                               0x2fef948
+   -setLine:                                           0x2fef950
+   -arrow                                              0x2fef95c
+   -setArrow:                                          0x2fef964
+   -.cxx_destruct                                      0x2fef970
+
+## MERBijanTargetPicker160   (ro=0x3de9438, super=0x0)
+   ivars: _hasSavedCenter:B, _compact240:B, _selectedID:I, _bar:@"UIView", _heading:@"UILabel", _known:@"NSMutableDictionary", _buttons:@"NSMutableArray", _onSelect:@?, _actor:Q, _displayKeys240:@"NSArray", _savedCenter:{CGPoint="x"d"y"d}
+   props: bar, heading, known, buttons, onSelect, selectedID, actor, savedCenter, hasSavedCenter, compact240, displayKeys240
+   -placeInHost:width:                                 0x2fe9afc
+   -drag:                                              0x2fe9e88
+   -init                                               0x2fea3a8
+   -tap:                                               0x2fea61c
+   -paint                                              0x2fea964
+   -update:enabled:selected:riding:actor:              0x2feaefc
+   -bar                                                0x2fed4a8
+   -setBar:                                            0x2fed4b0
+   -heading                                            0x2fed4bc
+   -setHeading:                                        0x2fed4c4
+   -known                                              0x2fed4d0
+   -setKnown:                                          0x2fed4d8
+   -buttons                                            0x2fed4e4
+   -setButtons:                                        0x2fed4ec
+   -onSelect                                           0x2fed4f8
+   -setOnSelect:                                       0x2fed500
+   -selectedID                                         0x2fed508
+   -setSelectedID:                                     0x2fed510
+   -actor                                              0x2fed518
+   -setActor:                                          0x2fed520
+   -savedCenter                                        0x2fed528
+   -setSavedCenter:                                    0x2fed530
+   -hasSavedCenter                                     0x2fed53c
+   -setHasSavedCenter:                                 0x2fed544
+   -compact240                                         0x2fed54c
+   -setCompact240:                                     0x2fed554
+   -displayKeys240                                     0x2fed55c
+   -setDisplayKeys240:                                 0x2fed564
+   -.cxx_destruct                                      0x2fed570
+
+## MEREdrasAuto400   (ro=0x3decae8, super=0x0)
+   ivars: session400:{Gate="owner"{Owner="base"Q"root"Q"actor"Q"form"Q"manager"Q"script"Q}"epoch"Q"since"d}, target400:I, family400:i, pendingType400:i, pendingID400:i, pending400:B, verify400:d, next400:d, rect400:d, last400:d, lastGateAt405:d, nextPicker406:d
+   props: card, toggle, chaseToggle420, flashToggle422, showMode425, mode425, modeButton425, modeCenter425, modePlaced425, label, trace
+   -note:                                              0x304de88
+   -event:                                             0x304e524
+   -modeChanged425:                                    0x30502b0
+   -modeTapped425:                                     0x30503b8
+   -showModeChanged425:                                0x305049c
+   -placeMode425:                                      0x3050534
+   -dragMode425:                                       0x3050890
+   -hud425                                             0x3050d70
+   -enableAll422:                                      0x3051060
+   -flashChanged422:                                   0x30512cc
+   -chaseChanged420:                                   0x30512f0
+   -changed:                                           0x3051364
+   -emitReport400:                                     0x305174c
+   -copy400                                            0x3055bf0
+   -targets406:skills:now:                             0x3055c00
+   -refreshRects412:owner:now:                         0x3059154
+   -release400:now:                                    0x30592cc
+   -flash422:owner:skills:target:distance:gap:now:     0x3059cf8
+   -nativeSelection420:now:                            0x305b358
+   -tick400:                                           0x305b7dc
+   -init                                               0x3061f18
+   -card                                               0x3063810
+   -setCard:                                           0x3063818
+   -toggle                                             0x3063824
+   -setToggle:                                         0x306382c
+   -chaseToggle420                                     0x3063838
+   -setChaseToggle420:                                 0x3063840
+   -flashToggle422                                     0x306384c
+   -setFlashToggle422:                                 0x3063854
+   -showMode425                                        0x3063860
+   -setShowMode425:                                    0x3063868
+   -mode425                                            0x3063874
+   -setMode425:                                        0x306387c
+   -modeButton425                                      0x3063888
+   -setModeButton425:                                  0x3063890
+   -modeCenter425                                      0x306389c
+   -setModeCenter425:                                  0x30638a8
+   -modePlaced425                                      0x30638b4
+   -setModePlaced425:                                  0x30638bc
+   -label                                              0x30638c4
+   -setLabel:                                          0x30638cc
+   -trace                                              0x30638d8
+   -setTrace:                                          0x30638e0
+   -.cxx_destruct                                      0x30638ec
+   -.cxx_construct                                     0x30639b4
+
+## MEREdrasPicker406   (ro=0x3dec228, super=0x0)
+   ivars: _expanded429:B, _hasSaved:B, _hasAnchor:B, _selectedHero432:I, _bar:@"UIView", _fold429:@"UIButton", _selectedPortrait432:@"UIImage", _selectedName432:@"NSString", _status:@"UILabel", _known:@"NSMutableDictionary", _buttons:@"NSMutableArray", _actor:Q
+   props: bar, fold429, expanded429, selectedPortrait432, selectedName432, selectedHero432, status, known, buttons, actor, base, saved
+   -init                                               0x3047ddc
+   -hide                                               0x30480d4
+   -reset                                              0x3048128
+   -place:width:                                       0x30481f0
+   -drag:                                              0x30485bc
+   -foldPicker429                                      0x3048a68
+   -layoutPicker429                                    0x3048aac
+   -tap:                                               0x3049414
+   -update:actor:base:waiting:                         0x3049708
+   -bar                                                0x304bce0
+   -setBar:                                            0x304bce8
+   -fold429                                            0x304bcf4
+   -setFold429:                                        0x304bcfc
+   -expanded429                                        0x304bd08
+   -setExpanded429:                                    0x304bd10
+   -selectedPortrait432                                0x304bd18
+   -setSelectedPortrait432:                            0x304bd20
+   -selectedName432                                    0x304bd2c
+   -setSelectedName432:                                0x304bd34
+   -selectedHero432                                    0x304bd3c
+   -setSelectedHero432:                                0x304bd44
+   -status                                             0x304bd4c
+   -setStatus:                                         0x304bd54
+   -known                                              0x304bd60
+   -setKnown:                                          0x304bd68
+   -buttons                                            0x304bd74
+   -setButtons:                                        0x304bd7c
+   -actor                                              0x304bd88
+   -setActor:                                          0x304bd90
+   -base                                               0x304bd98
+   -setBase:                                           0x304bda0
+   -saved                                              0x304bda8
+   -setSaved:                                          0x304bdb0
+   -hasSaved                                           0x304bdbc
+   -setHasSaved:                                       0x304bdc4
+   -hasAnchor                                          0x304bdcc
+   -setHasAnchor:                                      0x304bdd4
+   -anchorRight                                        0x304bddc
+   -setAnchorRight:                                    0x304bde4
+   -anchorY                                            0x304bdec
+   -setAnchorY:                                        0x304bdf4
+   -onSelect                                           0x304bdfc
+   -setOnSelect:                                       0x304be04
+   -.cxx_destruct                                      0x304be0c
+
+## MEREdrasTouch400   (ro=0x3dec2f8, super=0x0)
+   ivars: _live400:@"NSMutableDictionary"
+   props: live400
+   -init                                               0x304be80
+   -canPreventGestureRecognizer:                       0x304bf88
+   -canBePreventedByGestureRecognizer:                 0x304bf90
+   -touchesBegan:withEvent:                            0x304bf98
+   -touchesEnded:withEvent:                            0x304d860
+   -touchesCancelled:withEvent:                        0x304db7c
+   -live400                                            0x304de50
+   -setLive400:                                        0x304de60
+   -.cxx_destruct                                      0x304de74
+
+## MERFarmControl382   (ro=0x3dea0a8, super=0x0)
+   ivars: _farm382:B, _moving382:B, _farmImage382:@"UIImageView", _heroImage382:@"UIImageView", _drag390:@"UIPanGestureRecognizer"
+   props: farmImage382, heroImage382, drag390, farm382, moving382
+   -initWithFrame:                                     0x2ffa2bc
+   -layoutSubviews                                     0x2ffab48
+   -pointInside:withEvent:                             0x2ffac74
+   -setFarm382:animated:                               0x2ffad24
+   -choose382:                                         0x2ffaee0
+   -tap385:                                            0x2ffaf54
+   -accessibilityIncrement                             0x2ffafdc
+   -accessibilityDecrement                             0x2ffafec
+   -accessibilityActivate                              0x2ffaffc
+   -farmImage382                                       0x2ffb038
+   -setFarmImage382:                                   0x2ffb048
+   -heroImage382                                       0x2ffb05c
+   -setHeroImage382:                                   0x2ffb06c
+   -drag390                                            0x2ffb080
+   -setDrag390:                                        0x2ffb090
+   -farm382                                            0x2ffb0a4
+   -setFarm382:                                        0x2ffb0b8
+   -moving382                                          0x2ffb0c8
+   -setMoving382:                                      0x2ffb0dc
+   -.cxx_destruct                                      0x2ffb0ec
+
+## MERFloHistory253   (ro=0x3de9898, super=0x0)
+   ivars: _hadContext:B, _tail:@"NSMutableArray", _lastCombo:@"NSArray", _working:@"NSMutableArray", _lastTime:d
+   props: tail, lastCombo, working, lastTime, hadContext
+   -init                                               0x2fefeec
+   -observe:                                           0x2feffc8
+   -report                                             0x2ff115c
+   -tail                                               0x2ff12ec
+   -setTail:                                           0x2ff12f4
+   -lastCombo                                          0x2ff1300
+   -setLastCombo:                                      0x2ff1308
+   -working                                            0x2ff1314
+   -setWorking:                                        0x2ff131c
+   -lastTime                                           0x2ff1328
+   -setLastTime:                                       0x2ff1330
+   -hadContext                                         0x2ff1338
+   -setHadContext:                                     0x2ff1344
+   -.cxx_destruct                                      0x2ff134c
+
+## MERFloJoystickTrialController   (ro=0x3ded5d8, super=0x0)
+   ivars: _idle232:{IdleGate="next"d}, _recording:B, _panel:@"UIView", _info:@"UILabel", _logo:@"UIButton", _record:@"UIButton", _samples:@"NSMutableArray", _timer:@"NSTimer", _start:d, _marker:Q, _marks:@"NSMutableArray", _exportNotice:@"NSString"
+   props: panel, info, logo, record, samples, timer, recording, start, marker, marks, exportNotice, exportWindow
+   -button:frame:action:                               0x307ccc0
+   -loadView                                           0x307ce88
+   -wake232                                            0x307d568
+   -floSwitch:                                         0x307d578
+   -padSwitch:                                         0x307d5e8
+   -joystickToggle                                     0x307d658
+   -joystickEdit                                       0x307d65c
+   -joystickAdjust:                                    0x307d660
+   -autoC2                                             0x307d664
+   -tick                                               0x307d96c
+   -panel                                              0x30816ac
+   -setPanel:                                          0x30816bc
+   -info                                               0x30816d0
+   -setInfo:                                           0x30816e0
+   -logo                                               0x30816f4
+   -setLogo:                                           0x3081704
+   -record                                             0x3081718
+   -setRecord:                                         0x3081728
+   -samples                                            0x308173c
+   -setSamples:                                        0x308174c
+   -timer                                              0x3081760
+   -setTimer:                                          0x3081770
+   -recording                                          0x3081784
+   -setRecording:                                      0x3081794
+   -start                                              0x30817a4
+   -setStart:                                          0x30817b4
+   -marker                                             0x30817c4
+   -setMarker:                                         0x30817d4
+   -marks                                              0x30817e4
+   -setMarks:                                          0x30817f4
+   -exportNotice                                       0x3081808
+   -setExportNotice:                                   0x3081818
+   -exportWindow                                       0x3081824
+   -setExportWindow:                                   0x3081834
+   -previousKeyWindow                                  0x3081848
+   -setPreviousKeyWindow:                              0x3081864
+   -.cxx_destruct                                      0x3081878
+   -.cxx_construct                                     0x3081950
+
+## MERFloShortJoystick   (ro=0x3decef8, super=0x0)
+   ivars: _editing:B, _held:B, _gain:d, _actor:Q, _base:Q, _joy:Q, _caption:@"UILabel", _origin:{CGPoint="x"d"y"d}
+   props: editing, held, gain, origin, actor, base, joy, caption
+   -resolve                                            0x307baa4
+   -stop                                               0x307c0d0
+   -touchesBegan:withEvent:                            0x307c268
+   -touchesMoved:withEvent:                            0x307c3d0
+   -touchesEnded:withEvent:                            0x307cb20
+   -touchesCancelled:withEvent:                        0x307cb38
+   -editing                                            0x307cb50
+   -setEditing:                                        0x307cb64
+   -held                                               0x307cb74
+   -setHeld:                                           0x307cb88
+   -gain                                               0x307cb98
+   -setGain:                                           0x307cba8
+   -origin                                             0x307cbb8
+   -setOrigin:                                         0x307cbf0
+   -actor                                              0x307cc28
+   -setActor:                                          0x307cc38
+   -base                                               0x307cc48
+   -setBase:                                           0x307cc58
+   -joy                                                0x307cc68
+   -setJoy:                                            0x307cc78
+   -caption                                            0x307cc88
+   -setCaption:                                        0x307cc98
+   -.cxx_destruct                                      0x307ccac
+
+## MERFloTouch371   (ro=0x3dea178, super=0x0)
+   ivars: _live:@"NSHashTable"
+   props: live
+   -init                                               0x2ffb164
+   -canPreventGestureRecognizer:                       0x2ffb26c
+   -canBePreventedByGestureRecognizer:                 0x2ffb274
+   -touchesBegan:withEvent:                            0x2ffb27c
+   -touchesMoved:withEvent:                            0x2ffbc54
+   -touchesEnded:withEvent:                            0x2ffbc58
+   -touchesCancelled:withEvent:                        0x2ffc000
+   -reset                                              0x2ffc018
+   -live                                               0x2ffc32c
+   -setLive:                                           0x2ffc33c
+   -.cxx_destruct                                      0x2ffc350
+
+## MERFloV2Debug   (ro=0x3deccd8, super=0x0)
+   -tick                                               0x3064c84
+
+## MERFloV2Toggle   (ro=0x3decc48, super=0x0)
+   ivars: _useIconOnly:B, _card:@"UIView", _btn:@"UIButton", _closedTitle:@"NSString"
+   props: card, btn, closedTitle, useIconOnly
+   -tap:                                               0x3064304
+   -drag:                                              0x306450c
+   -dragCard:                                          0x3064868
+   -card                                               0x3064bf4
+   -setCard:                                           0x3064c08
+   -btn                                                0x3064c14
+   -setBtn:                                            0x3064c28
+   -closedTitle                                        0x3064c34
+   -setClosedTitle:                                    0x3064c3c
+   -useIconOnly                                        0x3064c44
+   -setUseIconOnly:                                    0x3064c4c
+   -.cxx_destruct                                      0x3064c54
+
+## MERFlorentinoFlower185   (ro=0x3debe58, super=0x0)
+   ivars: _fight438:{Fight="selected"I"watch"I"blocked"I"changed"d"progress"d"bestDistance"d"blockedUntil"d"holds"I"replacements"I"approachStops"I"reason"*}, _presetRequested438:B, _approachBlocks438:I, _c1Release389:{State="active"B"pairFinished"B"dispatched"B"retiring"B"actor"Q"base"Q"manager"Q"generation"Q"touch"Q"began"d"next"d"aimSince"d"attempts"I"armed"I"cleared"I"yielded"I"movementYields"I"reason"*"drops"{map<std::string, unsigned int, std::less<std::string>, std::allocator<std::pair<const std::string, unsigned int>>>="__tree_"{__tree<std::__value_type<std::string, unsigned int>, std::__map_value_compare<std::string, std::__value_type<std::string, unsigned int>, std::less<std::string>, true>, std::allocator<std::__value_type<std::string, unsigned int>>>="__begin_node_"^v"__pair1_"{__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>, std::allocator<std::__tree_node<std::__value_type<std::string, unsigned int>, void *>>>="__value_"{__tree_end_node<std::__tree_node_base<void *> *>="__left_"^v}}"__pair3_"{__compressed_pair<unsigned long, std::__map_value_compare<std::string, std::__value_type<std::string, unsigned int>, std::less<std::string>, true>>="__value_"Q}}}}, _c1Session389:{Owner="base"Q"root"Q"actor"Q"form"Q"manager"Q"script"Q}, _c1Known389:B, _c1Locked389:B, _c1LockedWaits389:I, _recoveryReach388:d, _basicReachable366:B, _manualPaused357:B, _openingDispatch356:B
+   props: enabled, ultTarget334, picker276, pickerSwitch276, chase, farmEnabled, farmActive, farmFocusRequested380, farmFocusButton380, farmFocusSwitch382, farmDragPoint382, farmFocusNext380
+   -meshReady341:now:                                  0x2ffef5c
+   -held:                                              0x30020e4
+   -releaseMove                                        0x3002158
+   -setPickup:                                         0x3002488
+   -comboChanged:                                      0x30026ac
+   -rayChanged361:                                     0x3002990
+   -aimChanged264:                                     0x3002a84
+   -teamChanged266:                                    0x3007484
+   -flashChanged265:                                   0x30074a8
+   -pauseCombo265                                      0x3007518
+   -continuationChanged271:                            0x30077ec
+   -pauseManual271:at:                                 0x30078e0
+   -prepareTarget267:at:                               0x3007a40
+   -resetChase                                         0x3007e88
+   -chaseChanged:                                      0x3008438
+   -comboModeChanged246:                               0x300864c
+   -farmChanged208:                                    0x3008ae0
+   -placeFarmFocus380:                                 0x3008d08
+   -dragFarmFocus380:                                  0x3009064
+   -farmFocusChanged382:                               0x3009670
+   -farmFocusDisplayChanged382:                        0x30098a8
+   -updateFarmFocus380                                 0x300992c
+   -castSkill:probe:manager:enemy:                     0x300a2a8
+   -flashChase265:enemy:snapshot:                      0x300e858
+   -attack:                                            0x301050c
+   -videoPulse367:                                     0x3012078
+   -cancelPulse246:                                    0x3012828
+   -pickerChanged276:                                  0x3012ee8
+   -tick                                               0x3012f7c
+   -requestRecommended438:                             0x3040ee4
+   -applyRecommended438                                0x3040f18
+   -enableAll286:                                      0x3041a68
+   -copyReport                                         0x3041f64
+   -install:                                           0x3042758
+   -enabled                                            0x30470d0
+   -setEnabled:                                        0x30470dc
+   -ultTarget334                                       0x30470e4
+   -setUltTarget334:                                   0x30470ec
+   -picker276                                          0x30470f4
+   -setPicker276:                                      0x30470fc
+   -pickerSwitch276                                    0x3047108
+   -setPickerSwitch276:                                0x3047110
+   -chase                                              0x304711c
+   -setChase:                                          0x3047128
+   -farmEnabled                                        0x3047130
+   -setFarmEnabled:                                    0x304713c
+   -farmActive                                         0x3047144
+   -setFarmActive:                                     0x3047150
+   -farmFocusRequested380                              0x3047158
+   -setFarmFocusRequested380:                          0x3047164
+   -farmFocusButton380                                 0x304716c
+   -setFarmFocusButton380:                             0x3047174
+   -farmFocusSwitch382                                 0x3047180
+   -setFarmFocusSwitch382:                             0x3047188
+   -farmDragPoint382                                   0x3047194
+   -setFarmDragPoint382:                               0x30471c4
+   -farmFocusNext380                                   0x30471f4
+   -setFarmFocusNext380:                               0x30471fc
+   -farmFocusOwner380                                  0x3047204
+   -setFarmFocusOwner380:                              0x304720c
+   -farmFocusBase380                                   0x3047214
+   -setFarmFocusBase380:                               0x304721c
+   -farmFocusCenter380                                 0x3047224
+   -setFarmFocusCenter380:                             0x3047254
+   -farmFocusPlaced380                                 0x3047284
+   -setFarmFocusPlaced380:                             0x3047290
+   -farmSwitch                                         0x3047298
+   -setFarmSwitch:                                     0x30472a0
+   -aimSwitch264                                       0x30472ac
+   -setAimSwitch264:                                   0x30472b4
+   -raySwitch361                                       0x30472c0
+   -setRaySwitch361:                                   0x30472c8
+   -ray361                                             0x30472d4
+   -setRay361:                                         0x30472dc
+   -flashSwitch265                                     0x30472e8
+   -setFlashSwitch265:                                 0x30472f0
+   -teamSwitch266                                      0x30472fc
+   -setTeamSwitch266:                                  0x3047304
+   -flashEnabled265                                    0x3047310
+   -setFlashEnabled265:                                0x304731c
+   -chaseEligible                                      0x3047324
+   -setChaseEligible:                                  0x3047330
+   -cooldownReduction                                  0x3047338
+   -setCooldownReduction:                              0x3047340
+   -chaseEnemy                                         0x3047348
+   -setChaseEnemy:                                     0x3047350
+   -nextCast                                           0x3047358
+   -setNextCast:                                       0x3047360
+   -castVerifyUntil                                    0x3047368
+   -setCastVerifyUntil:                                0x3047370
+   -c2ChaseSent334                                     0x3047378
+   -setC2ChaseSent334:                                 0x3047380
+   -c2ChaseConfirmed334                                0x3047388
+   -setC2ChaseConfirmed334:                            0x3047390
+   -c2ChaseUnconfirmed334                              0x3047398
+   -setC2ChaseUnconfirmed334:                          0x30473a0
+   -castPending                                        0x30473a8
+   -setCastPending:                                    0x30473b4
+   -castManager                                        0x30473bc
+   -setCastManager:                                    0x30473c4
+   -castSlotType                                       0x30473cc
+   -setCastSlotType:                                   0x30473d4
+   -c3Sent                                             0x30473dc
+   -setC3Sent:                                         0x30473e4
+   -c3Confirmed                                        0x30473ec
+   -setC3Confirmed:                                    0x30473f4
+   -c3Unconfirmed                                      0x30473fc
+   -setC3Unconfirmed:                                  0x3047404
+   -retryAfterUnconfirmed                              0x304740c
+   -setRetryAfterUnconfirmed:                          0x3047418
+   -unconfirmedC1                                      0x3047420
+   -setUnconfirmedC1:                                  0x3047428
+   -retriedC1                                          0x3047430
+   -setRetriedC1:                                      0x3047438
+   -staleAimCancelled                                  0x3047440
+   -setStaleAimCancelled:                              0x3047448
+   -readyChains                                        0x3047450
+   -setReadyChains:                                    0x3047458
+   -c2QueueYielded                                     0x3047460
+   -setC2QueueYielded:                                 0x3047468
+   -ownC2AimTicks                                      0x3047470
+   -setOwnC2AimTicks:                                  0x3047478
+   -targetEscaping                                     0x3047480
+   -setTargetEscaping:                                 0x304748c
+   -forwardFlower                                      0x3047494
+   -setForwardFlower:                                  0x30474a0
+   -flowerEnemyDistance                                0x30474a8
+   -setFlowerEnemyDistance:                            0x30474b0
+   -flowerScanKnown                                    0x30474b8
+   -setFlowerScanKnown:                                0x30474c4
+   -bridgeFlower                                       0x30474cc
+   -setBridgeFlower:                                   0x30474d4
+   -bridgeAfterDistance                                0x30474dc
+   -setBridgeAfterDistance:                            0x30474e4
+   -allSkillsCooling                                   0x30474ec
+   -setAllSkillsCooling:                               0x30474f8
+   -c2Cooldown                                         0x3047500
+   -setC2Cooldown:                                     0x3047508
+   -nearFlower                                         0x3047510
+   -setNearFlower:                                     0x3047518
+   -c1SentAt                                           0x3047520
+   -setC1SentAt:                                       0x3047528
+   -c1FlowersSeen                                      0x3047530
+   -setC1FlowersSeen:                                  0x304753c
+   -c3Range                                            0x3047544
+   -setC3Range:                                        0x304754c
+   -c3Cooldown                                         0x3047554
+   -setC3Cooldown:                                     0x304755c
+   -comboActiveUntil                                   0x3047564
+   -setComboActiveUntil:                               0x304756c
+   -c1Sent                                             0x3047574
+   -setC1Sent:                                         0x304757c
+   -c1Confirmed                                        0x3047584
+   -setC1Confirmed:                                    0x304758c
+   -skippedThirdAttacks                                0x3047594
+   -setSkippedThirdAttacks:                            0x304759c
+   -c1Range                                            0x30475a4
+   -setC1Range:                                        0x30475ac
+   -attackRange                                        0x30475b4
+   -setAttackRange:                                    0x30475bc
+   -c1Cooldown                                         0x30475c4
+   -setC1Cooldown:                                     0x30475cc
+   -liveAttackCooldown                                 0x30475d4
+   -setLiveAttackCooldown:                             0x30475dc
+   -chaseReason                                        0x30475e4
+   -setChaseReason:                                    0x30475ec
+   -pickupSwitch                                       0x30475f4
+   -setPickupSwitch:                                   0x30475fc
+   -comboSwitch                                        0x3047608
+   -setComboSwitch:                                    0x3047610
+   -chaseSwitch                                        0x304761c
+   -setChaseSwitch:                                    0x3047624
+   -combo                                              0x3047630
+   -setCombo:                                          0x304763c
+   -sending                                            0x3047644
+   -setSending:                                        0x3047650
+   -actor                                              0x3047658
+   -setActor:                                          0x3047660
+   -joy                                                0x3047668
+   -setJoy:                                            0x3047670
+   -base                                               0x3047678
+   -setBase:                                           0x3047680
+   -target                                             0x3047688
+   -setTarget:                                         0x3047690
+   -blockedUntil                                       0x3047698
+   -setBlockedUntil:                                   0x30476a0
+   -nextMesh                                           0x30476a8
+   -setNextMesh:                                       0x30476b0
+   -lastProgress                                       0x30476b8
+   -setLastProgress:                                   0x30476c0
+   -bestDistance                                       0x30476c8
+   -setBestDistance:                                   0x30476d0
+   -lastDistance                                       0x30476d8
+   -setLastDistance:                                   0x30476e0
+   -lastSeen                                           0x30476e8
+   -setLastSeen:                                       0x30476f0
+   -command                                            0x30476f8
+   -setCommand:                                        0x3047728
+   -status                                             0x3047758
+   -setStatus:                                         0x3047760
+   -samples                                            0x304776c
+   -setSamples:                                        0x3047774
+   -latest                                             0x3047780
+   -setLatest:                                         0x3047788
+   -attackReason                                       0x3047794
+   -setAttackReason:                                   0x304779c
+   -attackConfirmed                                    0x30477a4
+   -setAttackConfirmed:                                0x30477ac
+   -attackExpired                                      0x30477b4
+   -setAttackExpired:                                  0x30477bc
+   -pickupCount                                        0x30477c4
+   -setPickupCount:                                    0x30477cc
+   -attackDown                                         0x30477d4
+   -setAttackDown:                                     0x30477e0
+   -comboMode246                                       0x30477e8
+   -setComboMode246:                                   0x30477f0
+   -modeSince246                                       0x30477fc
+   -setModeSince246:                                   0x3047804
+   -seenC2246                                          0x304780c
+   -setSeenC2246:                                      0x3047814
+   -farmHoldC1235                                      0x304781c
+   -setFarmHoldC1235:                                  0x3047828
+   -farmUsefulFlowers235                               0x3047830
+   -setFarmUsefulFlowers235:                           0x3047838
+   -comboTitle262                                      0x3047840
+   -setComboTitle262:                                  0x3047848
+   -continuationSwitch271                              0x3047854
+   -setContinuationSwitch271:                          0x304785c
+   -continuationEnabled271                             0x3047868
+   -setContinuationEnabled271:                         0x3047874
+   -.cxx_destruct                                      0x304787c
+   -.cxx_construct                                     0x3047a3c
+
+## MERFlorentinoRay361   (ro=0x3de9bd8, super=0x0)
+   ivars: _enabled:B, _selected:I, _owner:Q, _base:Q, _next:d, _sampled:d, _range:d, _snapshot:@"NSDictionary", _farmSnapshot:@"NSDictionary", _view:@"UIView", _glow:@"CAShapeLayer", _line:@"CAShapeLayer"
+   props: enabled, selected, owner, base, next, sampled, range, snapshot, farmSnapshot, view, glow, line
+   -hide                                               0x2ff13b0
+   -tick                                               0x2ff1554
+   -enabled                                            0x2ff68c0
+   -setEnabled:                                        0x2ff68c8
+   -selected                                           0x2ff68d0
+   -setSelected:                                       0x2ff68d8
+   -owner                                              0x2ff68e0
+   -setOwner:                                          0x2ff68e8
+   -base                                               0x2ff68f0
+   -setBase:                                           0x2ff68f8
+   -next                                               0x2ff6900
+   -setNext:                                           0x2ff6908
+   -sampled                                            0x2ff6910
+   -setSampled:                                        0x2ff6918
+   -range                                              0x2ff6920
+   -setRange:                                          0x2ff6928
+   -snapshot                                           0x2ff6930
+   -setSnapshot:                                       0x2ff6938
+   -farmSnapshot                                       0x2ff6944
+   -setFarmSnapshot:                                   0x2ff694c
+   -view                                               0x2ff6958
+   -setView:                                           0x2ff6960
+   -glow                                               0x2ff696c
+   -setGlow:                                           0x2ff6974
+   -line                                               0x2ff6980
+   -setLine:                                           0x2ff6988
+   -arrow                                              0x2ff6994
+   -setArrow:                                          0x2ff699c
+   -tip                                                0x2ff69a8
+   -setTip:                                            0x2ff69b0
+   -.cxx_destruct                                      0x2ff69bc
+
+## MERFlorentinoTargetPicker276   (ro=0x3de9f18, super=0x0)
+   ivars: _compact:B, _hasCenter:B, _navigate334:B, _requested:I, _actual:I, _bar:@"UIView", _fold:@"UIButton", _buttons:@"NSMutableArray", _rows:@"NSArray", _owner:Q, _base:Q, _captured:d
+   props: bar, fold, buttons, rows, requested, actual, owner, base, compact, hasCenter, navigate334, savedCenter
+   -init                                               0x2ff6a24
+   -reset                                              0x2ff6d20
+   -place:width:                                       0x2ff6df8
+   -drag:                                              0x2ff7188
+   -foldTapped                                         0x2ff7634
+   -tap:                                               0x2ff771c
+   -capture:range:owner:base:at:                       0x2ff79a0
+   -requestedTarget:at:                                0x2ff8680
+   -paintActual:enabled:at:                            0x2ff8910
+   -bar                                                0x2ffa184
+   -setBar:                                            0x2ffa18c
+   -fold                                               0x2ffa198
+   -setFold:                                           0x2ffa1a0
+   -buttons                                            0x2ffa1ac
+   -setButtons:                                        0x2ffa1b4
+   -rows                                               0x2ffa1c0
+   -setRows:                                           0x2ffa1c8
+   -requested                                          0x2ffa1d4
+   -setRequested:                                      0x2ffa1dc
+   -actual                                             0x2ffa1e4
+   -setActual:                                         0x2ffa1ec
+   -owner                                              0x2ffa1f4
+   -setOwner:                                          0x2ffa1fc
+   -base                                               0x2ffa204
+   -setBase:                                           0x2ffa20c
+   -compact                                            0x2ffa214
+   -setCompact:                                        0x2ffa21c
+   -hasCenter                                          0x2ffa224
+   -setHasCenter:                                      0x2ffa22c
+   -navigate334                                        0x2ffa234
+   -setNavigate334:                                    0x2ffa23c
+   -savedCenter                                        0x2ffa244
+   -setSavedCenter:                                    0x2ffa24c
+   -captured                                           0x2ffa258
+   -setCaptured:                                       0x2ffa260
+   -nextPaint                                          0x2ffa268
+   -setNextPaint:                                      0x2ffa270
+   -.cxx_destruct                                      0x2ffa278
+
+## MERMenuSettings85   (ro=0x3de9188, super=0x0)
+   +controls                                           0x2fe86fc
+   +changed:                                           0x2fe88dc
+   +saveNow                                            0x2fe9048
+   +bind                                               0x2fe918c
+
+## MERVoiceCard   (ro=0x3de71f8, super=0x0)
+
+## MERVoiceController   (ro=0x3de7f30, super=0x0)
+   ivars: _worker:@"NSObject<OS_dispatch_queue>", _engine:^{ov_context=}, _reference:{vector<int, std::allocator<int>>="__begin_"^i"__end_"^i"__end_cap_"{__compressed_pair<int *, std::allocator<int>>="__value_"^i}}, _referenceFrames:i, _scopedFolder:@"NSURL", _modelFolder:@"NSURL", _bundledFolder:@"NSURL", _storedFolder:@"NSURL", _scopeGranted:B, _referenceText:@"NSString", _profiles:@"NSArray", _voiceName:@"NSString"
+   props: card, status, transcript, folderButton, enableButton, talkButton, voiceButton, previewButton, monitorButton, speedButton, floatingToggle, floatingButton
+   -button:action:                                     0x2dd7bb8
+   -init                                               0x2dd7e70
+   -updateControls                                     0x2dda68c
+   -updateFloating                                     0x2ddb298
+   -moveFloating:                                      0x2ddc19c
+   -toggleFloating                                     0x2ddc778
+   -toggleRecording:                                   0x2ddc800
+   -stopMonitor                                        0x2ddc8dc
+   -toggleSpeed                                        0x2ddc988
+   -toggleMonitor                                      0x2ddca38
+   -monitorPlayback                                    0x2ddcae0
+   -stopPreview                                        0x2ddd018
+   -previewVoice                                       0x2ddd130
+   -audioPlayerDidFinishPlaying:successfully:          0x2ddd6d8
+   -audioPlayerDecodeErrorDidOccur:error:              0x2ddd800
+   -cancelRecognition                                  0x2ddd9e4
+   -fail:                                              0x2ddda30
+   -stop                                               0x2dddba8
+   -suspended:                                         0x2dddcc4
+   -chooseModelFiles                                   0x2dde170
+   -importModelFiles:                                  0x2dde498
+   -chooseFolder                                       0x2ddfdc8
+   -documentPickerWasCancelled:                        0x2de00f0
+   -documentPicker:didPickDocumentsAtURLs:             0x2de01cc
+   -clearModel                                         0x2de0370
+   -loadModelFolder:                                   0x2de03e0
+   -chooseVoice                                        0x2de2e40
+   -selectVoice:                                       0x2de337c
+   -toggleVoice                                        0x2de3bb4
+   -startCapture                                       0x2de4368
+   -recognizedText                                     0x2de45e0
+   -beginRecognition                                   0x2de47fc
+   -drainCapture                                       0x2de5818
+   -finishCapture                                      0x2de5a94
+   -synthesize:token:                                  0x2de5c78
+   -tick                                               0x2de6520
+   -card                                               0x2de6914
+   -setCard:                                           0x2de691c
+   -status                                             0x2de6928
+   -setStatus:                                         0x2de6930
+   -transcript                                         0x2de693c
+   -setTranscript:                                     0x2de6944
+   -folderButton                                       0x2de6950
+   -setFolderButton:                                   0x2de6958
+   -enableButton                                       0x2de6964
+   -setEnableButton:                                   0x2de696c
+   -talkButton                                         0x2de6978
+   -setTalkButton:                                     0x2de6980
+   -voiceButton                                        0x2de698c
+   -setVoiceButton:                                    0x2de6994
+   -previewButton                                      0x2de69a0
+   -setPreviewButton:                                  0x2de69a8
+   -monitorButton                                      0x2de69b4
+   -setMonitorButton:                                  0x2de69bc
+   -speedButton                                        0x2de69c8
+   -setSpeedButton:                                    0x2de69d0
+   -floatingToggle                                     0x2de69dc
+   -setFloatingToggle:                                 0x2de69e4
+   -floatingButton                                     0x2de69f0
+   -setFloatingButton:                                 0x2de69f8
+   -floatingPan                                        0x2de6a04
+   -setFloatingPan:                                    0x2de6a0c
+   -monitorPlayer                                      0x2de6a18
+   -setMonitorPlayer:                                  0x2de6a20
+   -previewPlayer                                      0x2de6a2c
+   -setPreviewPlayer:                                  0x2de6a34
+   -folderPicker                                       0x2de6a40
+   -setFolderPicker:                                   0x2de6a48
+   -.cxx_destruct                                      0x2de6a54
+   -.cxx_construct                                     0x2de6bfc
+
+## MenuInteraction   (ro=0x3ded668, super=0x0)
+   -touchesBegan:withEvent:                            0x3082854
+   -touchesMoved:withEvent:                            0x30828dc
+   -touchesCancelled:withEvent:                        0x3082964
+   -touchesEnded:withEvent:                            0x30829ec
+   -pointInside:withEvent:                             0x3082a74
+
+## MenuLoad   (ro=0x3ded7d8, super=0x0)
+   ivars: interactionTimer:@"NSTimer", imgOriginal:@"UIImage", imgSecond:@"UIImage", isUsingSecondImage:B, longPressTimer:@"NSTimer", _vna:@"ImGuiDrawView"
+   props: vna
+   +load                                               0x3082cd0
+   +createInstance                                     0x3082e04
+   -_updateGlassBlur                                   0x3082aa0
+   -GetImGuiView                                       0x3082cc8
+   -hideOverlay                                        0x3082de8
+   -showOverlay                                        0x3082df8
+   -G6L1S5D9F3H7K2M8                                   0x3082e14
+   -setupButtons:x:y:                                  0x3084274
+   -handleLongPress:                                   0x3084938
+   -triggerToggleImage                                 0x3084b98
+   -applyImageChange:size:                             0x3084cf8
+   -downloadAndApplySecondImage                        0x3084ee8
+   -Exit:                                              0x3085208
+   -hidemenuBtn                                        0x308572c
+   -buttonDragged:withEvent:                           0x3085810
+   -resizeFadeAndMoveButtonImage                       0x30859b8
+   -resetInteractionTimer                              0x30859f4
+   -vna                                                0x3085a60
+   -setVna:                                            0x3085a68
+   -.cxx_destruct                                      0x3085a74
+
+## MetalBuffer   (ro=0x3deda30, super=0x0)
+   ivars: _buffer:@"<MTLBuffer>", _lastReuseTime:d
+   props: buffer, lastReuseTime
+   -initWithBuffer:                                    0x30f899c
+   -buffer                                             0x30f8a50
+   -setBuffer:                                         0x30f8a58
+   -lastReuseTime                                      0x30f8a64
+   -setLastReuseTime:                                  0x30f8a6c
+   -.cxx_destruct                                      0x30f8a74
+
+## MetalContext   (ro=0x3deddc0, super=0x0)
+   ivars: _device:@"<MTLDevice>", _depthStencilState:@"<MTLDepthStencilState>", _framebufferDescriptor:@"FramebufferDescriptor", _renderPipelineStateCache:@"NSMutableDictionary", _fontTexture:@"<MTLTexture>", _bufferCache:@"NSMutableArray", _lastBufferCachePurge:d
+   props: device, depthStencilState, framebufferDescriptor, renderPipelineStateCache, fontTexture, bufferCache, lastBufferCachePurge
+   -init                                               0x30f8fc0
+   -dequeueReusableBufferOfLength:device:              0x30f90e0
+   -renderPipelineStateForFramebufferDescriptor:device: 0x30f961c
+   -device                                             0x30fa170
+   -setDevice:                                         0x30fa178
+   -depthStencilState                                  0x30fa184
+   -setDepthStencilState:                              0x30fa18c
+   -framebufferDescriptor                              0x30fa198
+   -setFramebufferDescriptor:                          0x30fa1a0
+   -renderPipelineStateCache                           0x30fa1ac
+   -setRenderPipelineStateCache:                       0x30fa1b4
+   -fontTexture                                        0x30fa1c0
+   -setFontTexture:                                    0x30fa1c8
+   -bufferCache                                        0x30fa1d4
+   -setBufferCache:                                    0x30fa1dc
+   -lastBufferCachePurge                               0x30fa1e8
+   -setLastBufferCachePurge:                           0x30fa1f0
+   -.cxx_destruct                                      0x30fa1f8
+
+## ModSkinDSGM   (ro=0x3de7048, super=0x0)
+   +ActiveModDSGM                                      0x2db8910
+   +ActiveModBackgroud                                 0x2dbba34
+   +RemoveModDSGM                                      0x2dbe890
+
+## MusicManager   (ro=0x3deed78, super=0x0)
+   ivars: _shuffle:B, _repeatOne:B, _backgroundPlay:B, _playlistLoading:B, _volume:f, _player:@"AVPlayer", _item:@"AVPlayerItem", _endObs:@, _tracks:@"NSMutableArray", _curIndex:q, _lastError:@"NSString"
+   props: player, item, endObs, tracks, curIndex, volume, shuffle, repeatOne, backgroundPlay, playlistLoading, lastError
+   +shared                                             0x310731c
+   -init                                               0x3107394
+   -setup                                              0x3107430
+   -onEnterBackground                                  0x310754c
+   -onStreamFailed:                                    0x3107620
+   -fetchPlaylist                                      0x3107634
+   -playIndex:                                         0x3107fe4
+   -startStream:                                       0x3108180
+   -handleEnded                                        0x31084e0
+   -togglePlay                                         0x31085b4
+   -next                                               0x3108710
+   -prev                                               0x31087c0
+   -player                                             0x3108850
+   -setPlayer:                                         0x3108858
+   -item                                               0x3108864
+   -setItem:                                           0x310886c
+   -endObs                                             0x3108878
+   -setEndObs:                                         0x3108880
+   -tracks                                             0x310888c
+   -setTracks:                                         0x3108894
+   -curIndex                                           0x31088a0
+   -setCurIndex:                                       0x31088a8
+   -volume                                             0x31088b0
+   -setVolume:                                         0x31088b8
+   -shuffle                                            0x31088c0
+   -setShuffle:                                        0x31088c8
+   -repeatOne                                          0x31088d0
+   -setRepeatOne:                                      0x31088d8
+   -backgroundPlay                                     0x31088e0
+   -setBackgroundPlay:                                 0x31088e8
+   -playlistLoading                                    0x31088f0
+   -setPlaylistLoading:                                0x31088f8
+   -lastError                                          0x3108900
+   -setLastError:                                      0x3108908
+   -.cxx_destruct                                      0x3108910
+
+## NetTool   (ro=0x3de5338, super=0x0)
+   +Post_AppendURL:myparameters:mysuccess:myfailure:   0x20d00d8
+
+## RSA   (ro=0x3de1240, super=0x0)
+   +stripPublicKeyHeader:                              0x5c248
+   +stripPrivateKeyHeader:                             0x80408
+   +addPublicKey:                                      0x94590
+   +addPrivateKey:                                     0xba30c
+   +encryptData:withKeyRef:isSign:                     0xbc7a8
+   +encryptString:privateKey:                          0xd08c4
+   +encryptData:privateKey:                            0xd4388
+   +decryptData:withKeyRef:                            0xdab44
+   +decryptString:privateKey:                          0xefa70
+   +decryptData:privateKey:                            0xf1d60
+   +encryptString:publicKey:                           0xf8e3c
+   +encryptData:publicKey:                             0xfb08c
+   +decryptString:publicKey:                           0x1016bc
+   +decryptData:publicKey:                             0x103b0c
+
+## SSZipArchive   (ro=0x3de7168, super=0x0)
+   ivars: _path:@"NSString", _filename:@"NSString", _zip:^v
+   props: open, close
+   +isFilePasswordProtectedAtPath:                     0x2dbf504
+   +unzipFileAtPath:toDestination:                     0x2dbf6c4
+   +unzipFileAtPath:toDestination:overwrite:password:error: 0x2dbf788
+   +unzipFileAtPath:toDestination:delegate:            0x2dbf8c0
+   +unzipFileAtPath:toDestination:overwrite:password:error:delegate: 0x2dbf9dc
+   +unzipFileAtPath:toDestination:overwrite:password:progressHandler:completionHandler: 0x2dbfb44
+   +unzipFileAtPath:toDestination:progressHandler:completionHandler: 0x2dbfcd4
+   +unzipFileAtPath:toDestination:preserveAttributes:overwrite:password:error:delegate: 0x2dbfe20
+   +unzipFileAtPath:toDestination:preserveAttributes:overwrite:password:error:delegate:progressHandler:completionHandler: 0x2dbff9c
+   +createZipFileAtPath:withFilesAtPaths:              0x2dc1d34
+   +createZipFileAtPath:withContentsOfDirectory:       0x2dc1e00
+   +createZipFileAtPath:withContentsOfDirectory:keepParentDirectory: 0x2dc1ecc
+   +createZipFileAtPath:withFilesAtPaths:withPassword: 0x2dc1fbc
+   +createZipFileAtPath:withContentsOfDirectory:withPassword: 0x2dc225c
+   +createZipFileAtPath:withContentsOfDirectory:keepParentDirectory:withPassword: 0x2dc2360
+   +_temporaryPathForDiscardableFile                   0x2dc39d4
+   +_dateWithMSDOSFormat:                              0x2dc3cf4
+   -initWithPath:                                      0x2dc27e0
+   -open                                               0x2dc2900
+   -zipInfo:setDate:                                   0x2dc2a00
+   -writeFolderAtPath:withFolderName:withPassword:     0x2dc2bb4
+   -writeFile:withPassword:                            0x2dc3010
+   -writeFileAtPath:withFileName:withPassword:         0x2dc30d4
+   -writeData:filename:withPassword:                   0x2dc3644
+   -close                                              0x2dc38fc
+   -.cxx_destruct                                      0x2dc3f88
+
+## __PXSysGate   (ro=0x3defd98, super=0x0)
+   ivars: _window:@"UIWindow", _dlBuffer:@"NSMutableData", _dlExpected:q, _dlReceived:q, _dlAlert:@"UIAlertController", _dlSemaphore:@"NSObject<OS_dispatch_semaphore>"
+   props: window, dlBuffer, dlExpected, dlReceived, dlAlert, dlSemaphore, hash, superclass, description, debugDescription
+   -application:didFinishLaunchingWithOptions:         0x3122c8c
+   -URLSession:dataTask:didReceiveResponse:completionHandler: 0x31240bc
+   -URLSession:dataTask:didReceiveData:                0x31241b4
+   -URLSession:task:didCompleteWithError:              0x312436c
+   -window                                             0x312445c
+   -setWindow:                                         0x312446c
+   -dlBuffer                                           0x3124480
+   -setDlBuffer:                                       0x3124490
+   -dlExpected                                         0x31244a4
+   -setDlExpected:                                     0x31244b4
+   -dlReceived                                         0x31244c4
+   -setDlReceived:                                     0x31244d4
+   -dlAlert                                            0x31244e4
+   -setDlAlert:                                        0x3124500
+   -dlSemaphore                                        0x3124514
+   -setDlSemaphore:                                    0x3124524
+   -.cxx_destruct                                      0x3124538
+
+## maintool   (ro=0x3deeac8, super=0x0)
+   ivars: _documentPicker:@"UIDocumentPickerViewController", _documentPicker2:@"UIDocumentPickerViewController", _isAlertVisible:B, _tripleTapGesture:@"UITapGestureRecognizer", _selectedVideoPath:@"NSString", _displayLabel:@"UILabel", _bottomLabel:@"UILabel", _previousJsonContent:@"NSString", _centerLabel:@"UILabel", _crashAlert:@"UIAlertController", _tripleTapAlert:@"UIAlertController", _modButton:@"UIButton"
+   props: displayLabel, bottomLabel, previousJsonContent, centerLabel, crashAlert, tripleTapAlert, isAlertVisible, modButton, moddingAlert, cachedPassword, hideLabelTimer, urlTextField
+   +sharemain                                          0x30fa254
+   +load                                               0x30fa2c4
+   -activehack                                         0x30fa338
+   -nvdia:                                             0x30fb0d4
+   -nvdiagreen:                                        0x30fbe0c
+   -nvdiared:                                          0x30fcaf4
+   -nvdialong:                                         0x30fd82c
+   -showVideoPicker                                    0x30fe560
+   -LogOutAccount                                      0x30fe718
+   -LogOutAccountWithoutNoti                           0x30fec70
+   -showLobbyMoviePicker                               0x30fefe0
+   -showAlertWithMessage:                              0x30ff408
+   -openFilePicker                                     0x30ff550
+   -documentPicker:didPickDocumentsAtURLs:             0x30ff6c8
+   -pasteurl:                                          0x30ff790
+   -pastesuccess                                       0x30ffa20
+   -documentPickerWasCancelled:                        0x30ffbec
+   -handleZipFileAtURL:                                0x30ffc28
+   -checkBackupExists                                  0x31008f4
+   -performBackupIfNeeded                              0x31009c8
+   -modbackup                                          0x3100be8
+   -modsuccess                                         0x3100dcc
+   -xoamod                                             0x3100f78
+   -clearmodsuccess                                    0x31011fc
+   -inputLinkMod                                       0x3101328
+   -downloadZipFromLink:                               0x310163c
+   -handleZipFile:withProgressAlert:andProgressView:   0x3101a98
+   -modsanhless                                        0x3102048
+   -imagePickerController:didFinishPickingMediaWithInfo: 0x3102200
+   -modsanhfull                                        0x3102320
+   -picker:didFinishPicking:                           0x3102488
+   -copyVideoToDocumentsDirectory:                     0x3102758
+   -processAndDuplicateVideo:                          0x310296c
+   -deleteOriginalVideo:                               0x3102dd8
+   -demsanh                                            0x3102f04
+   -deleteSanhFile                                     0x3103228
+   -openGoc                                            0x310360c
+   -resetsanh                                          0x3103938
+   -createPushNotification                             0x3103a9c
+   -createPushNotification15                           0x3103db8
+   -pushnonsongsong:                                   0x31040d4
+   -createPushNotification2                            0x31042f8
+   -createPushNotification3                            0x3104614
+   -DownLoadFile:                                      0x3104930
+   -HandleZip:                                         0x3104ae4
+   -ReMod                                              0x3104ccc
+   -tripleTapGesture                                   0x3104f24
+   -setTripleTapGesture:                               0x3104f2c
+   -selectedVideoPath                                  0x3104f38
+   -setSelectedVideoPath:                              0x3104f40
+   -displayLabel                                       0x3104f48
+   -setDisplayLabel:                                   0x3104f50
+   -bottomLabel                                        0x3104f5c
+   -setBottomLabel:                                    0x3104f64
+   -previousJsonContent                                0x3104f70
+   -setPreviousJsonContent:                            0x3104f78
+   -centerLabel                                        0x3104f84
+   -setCenterLabel:                                    0x3104f8c
+   -crashAlert                                         0x3104f98
+   -setCrashAlert:                                     0x3104fa0
+   -tripleTapAlert                                     0x3104fac
+   -setTripleTapAlert:                                 0x3104fb4
+   -isAlertVisible                                     0x3104fc0
+   -setIsAlertVisible:                                 0x3104fc8
+   -modButton                                          0x3104fd0
+   -setModButton:                                      0x3104fd8
+   -moddingAlert                                       0x3104fe4
+   -setModdingAlert:                                   0x3104fec
+   -cachedPassword                                     0x3104ff8
+   -setCachedPassword:                                 0x3105000
+   -hideLabelTimer                                     0x310500c
+   -setHideLabelTimer:                                 0x3105014
+   -urlTextField                                       0x3105020
+   -setUrlTextField:                                   0x3105028
+   -generateButton                                     0x3105034
+   -setGenerateButton:                                 0x310503c
+   -documentPicker                                     0x3105048
+   -setDocumentPicker:                                 0x3105050
+   -window                                             0x310505c
+   -setWindow:                                         0x3105064
+   -toggleSwitch                                       0x3105070
+   -setToggleSwitch:                                   0x3105078
+   -profileDirectory                                   0x3105084
+   -setProfileDirectory:                               0x310508c
+   -profileNames                                       0x3105098
+   -setProfileNames:                                   0x31050a0
+   -statusLabel                                        0x31050ac
+   -setStatusLabel:                                    0x31050b4
+   -.cxx_destruct                                      0x31050c0
