@@ -13,6 +13,14 @@
 //      UDID in PPUDIDAlertView, and reports state through getDeviceKey /
 //      getKeyExpire / getKeyAmount.
 //
+//   C. Frameworks/Utilityii6.framework/Utilityii6 — added by the same build,
+//      loaded by kgvn and again by UnityFramework. It is the author's telemetry
+//      channel: a WebSocket to /live/events, analytics.* event names, keychain
+//      items named com.apple.*, and the OS build in the payload. Its one class,
+//      _CANMtJHaXlauLMaHUX, is a view controller carrying a server-supplied
+//      title/message pair — the "your version is dead" screen. It is not a key
+//      gate, but it can cover the game, so its content is suppressed.
+//
 // This dylib neutralises both: the blocking views stop taking touches, the
 // dialogs stop appearing, the key getters answer with a permanently valid
 // value, and the aovnet "activated" bit is pinned to 1.
@@ -308,13 +316,46 @@ static void PCInstallFinnHooks(void) {
     }
 }
 
+#pragma mark - layer C: Utilityii6 (author telemetry + server popup)
+
+static IMP orig_u6ViewDidLoad = NULL;
+static IMP orig_u6ViewWillAppear = NULL;
+
+// The controller's only job is to show bTitle/bMsg. Skipping viewDidLoad leaves
+// it empty; hiding the view on appear keeps it from covering the game even if
+// something already built the hierarchy before this hook landed.
+static void pc_u6ViewDidLoad(id self, SEL _cmd) {
+    PCLog(@"blocked -[_CANMtJHaXlauLMaHUX viewDidLoad]");
+}
+
+static void pc_u6ViewWillAppear(id self, SEL _cmd, BOOL animated) {
+    PCLog(@"blocked -[_CANMtJHaXlauLMaHUX viewWillAppear:]");
+    UIView *view = [self view];
+    if (view) [view setHidden:YES];
+}
+
+static void PCInstallUtilityHooks(void) {
+    Class popup = objc_getClass("_CANMtJHaXlauLMaHUX");
+    if (!popup) {
+        PCLog(@"miss  _CANMtJHaXlauLMaHUX (Utilityii6 not loaded)");
+        return;
+    }
+    orig_u6ViewDidLoad = PCHook(popup, @selector(viewDidLoad), (IMP)pc_u6ViewDidLoad);
+    orig_u6ViewWillAppear = PCHook(popup, @selector(viewWillAppear:), (IMP)pc_u6ViewWillAppear);
+}
+
 #pragma mark - loader
 
 // Both entry points funnel here so a hook set can never be installed twice —
 // a second install would point an "original" at our own replacement and
 // recurse on the first call.
 static void PCMaybeInstall(void) {
-    static BOOL aovnetDone = NO, finnDone = NO;
+    static BOOL aovnetDone = NO, finnDone = NO, utilityDone = NO;
+
+    if (!utilityDone && PCImageBase("Utilityii6.framework")) {
+        utilityDone = YES;
+        PCInstallUtilityHooks();
+    }
 
     if (!aovnetDone && PCImageBase("aovnet.framework")) {
         aovnetDone = YES;

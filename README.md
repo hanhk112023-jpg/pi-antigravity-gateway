@@ -1,12 +1,15 @@
 # PrimeCrack — mở khoá menu "Prime Antiban 5.0" (Liên Quân Mobile)
 
-Dylib chèn vào app để bỏ qua hai lớp khoá bản quyền của bản mod. Không đụng vào
+Dylib chèn vào app để bỏ qua ba lớp chặn của bản mod. Không đụng vào
 mã máy của aovnet (đã bị làm phẳng luồng điều khiển, vá byte không thực tế) —
 toàn bộ can thiệp nằm ở tầng Objective-C.
 
 Bản đồ đầy đủ của menu: **[MENU-MAP.md](MENU-MAP.md)**
 
-## Hai lớp khoá
+Kiến trúc đo được của bản mod — bốn file bị sửa, ba lớp chặn, đường nạp:
+[`MOD-TOPOLOGY.md`](MOD-TOPOLOGY.md)
+
+## Ba lớp chặn
 
 **Lớp 1 — `Frameworks/aovnet.framework/aovnet`** (bản mod, 73 MB)
 
@@ -23,6 +26,10 @@ một byte trong vùng BSS của `__DATA` tại VA `0x449b71a`, được ghi `1`
 
 Hiện `PPEnterKeyView`, in UDID qua `PPUDIDAlertView`, và giữ lớp phủ chặn chạm
 `PPGuardView` / `PPHideScreenShowView` / `PPPassWindow`.
+
+**Lớp 3 — `Frameworks/Utilityii6.framework/Utilityii6`** (telemetry của tác giả mod)
+Một class `_CANMtJHaXlauLMaHUX` hiện `bTitle`/`bMsg` do server gửi; phần còn lại
+báo về `/live/events`. Không phải cổng key, nhưng che được màn hình game.
 
 ## Dylib làm gì
 
@@ -45,6 +52,8 @@ Hiện `PPEnterKeyView`, in UDID qua `PPUDIDAlertView`, và giữ lớp phủ ch
 | finn | `-[PPAPIKey getKeyAmount]` | trả `999999` |
 | finn | `-[PPGuardView hitTest:withEvent:]` | trả `nil` |
 | finn | `-[PPGuardView setHidden:]` | luôn ép `YES` |
+| Utilityii6 | `-[_CANMtJHaXlauLMaHUX viewDidLoad]` | không dựng nội dung |
+| Utilityii6 | `-[_CANMtJHaXlauLMaHUX viewWillAppear:]` | ẩn view |
 | finn | `-[PPHideScreenShowView hitTest:withEvent:]` | trả `nil` |
 | finn | `-[PPPassWindow hitTest:withEvent:]` | trả `nil` |
 
