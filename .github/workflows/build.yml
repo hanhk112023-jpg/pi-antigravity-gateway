@@ -1,0 +1,77 @@
+name: build
+
+on:
+  workflow_dispatch:
+    inputs:
+      ipa_url:
+        description: "URL tải IPA gốc (bỏ trống nếu đã có asset base.ipa trong Release)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "tools/**"
+      - "Makefile"
+      - ".github/workflows/build.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Toolchain
+        run: |
+          xcrun --sdk iphoneos --show-sdk-path
+          clang --version | head -1
+          python3 --version
+
+      - name: Build dylib
+        run: make dylib
+
+      - name: Self-test injector
+        run: make selftest
+
+      - name: Upload dylib
+        uses: actions/upload-artifact@v4
+        with:
+          name: PrimeCrack-dylib
+          path: build/PrimeCrack.dylib
+          if-no-files-found: error
+
+      - name: Fetch base IPA
+        id: fetch
+        env:
+          IPA_URL: ${{ inputs.ipa_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          if [ -n "${IPA_URL}" ]; then
+            echo "downloading from url"
+            curl -fL --retry 3 --retry-delay 5 -o build/base.ipa "${IPA_URL}"
+          elif gh release download --repo "$GITHUB_REPOSITORY" --pattern '*.ipa' --dir build 2>/dev/null; then
+            mv build/*.ipa build/base.ipa
+          else
+            echo "::notice::Không có IPA nguồn — chỉ xuất dylib."
+            echo "have_ipa=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          ls -l build/base.ipa
+          echo "have_ipa=1" >> "$GITHUB_OUTPUT"
+
+      - name: Package IPA
+        if: steps.fetch.outputs.have_ipa == '1'
+        run: python3 tools/inject.py --ipa build/base.ipa --dylib build/PrimeCrack.dylib --out build/PrimeCrack.ipa
+
+      - name: Upload IPA
+        if: steps.fetch.outputs.have_ipa == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: PrimeCrack-ipa
+          path: build/PrimeCrack.ipa
+          if-no-files-found: error
