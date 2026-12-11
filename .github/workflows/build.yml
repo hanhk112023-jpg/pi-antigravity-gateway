@@ -1,16 +1,21 @@
 name: build
 
+# Runs on Linux on purpose: macOS runners are cancelled instantly on this
+# account (no macOS minutes), and the dylib does not need an Apple SDK anyway —
+# sdk/ carries the ABI declarations and everything links with dynamic_lookup.
+
 on:
   workflow_dispatch:
     inputs:
       ipa_url:
-        description: "URL tải IPA gốc (bỏ trống nếu đã có asset base.ipa trong Release)"
+        description: "URL tải IPA gốc (bỏ trống nếu đã có asset .ipa trong Release)"
         required: false
         default: ""
   push:
     branches: [main]
     paths:
       - "src/**"
+      - "sdk/**"
       - "tools/**"
       - "Makefile"
       - ".github/workflows/build.yml"
@@ -20,18 +25,22 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
       - name: Toolchain
         run: |
-          xcrun --sdk iphoneos --show-sdk-path
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq clang lld
           clang --version | head -1
-          python3 --version
+          ls "$(clang -print-resource-dir)/include" | head -3
 
       - name: Build dylib
         run: make dylib
+
+      - name: Verify dylib
+        run: make check
 
       - name: Self-test injector
         run: make selftest
@@ -52,7 +61,6 @@ jobs:
           set -euo pipefail
           mkdir -p build
           if [ -n "${IPA_URL}" ]; then
-            echo "downloading from url"
             curl -fL --retry 3 --retry-delay 5 -o build/base.ipa "${IPA_URL}"
           elif gh release download --repo "$GITHUB_REPOSITORY" --pattern '*.ipa' --dir build 2>/dev/null; then
             mv build/*.ipa build/base.ipa

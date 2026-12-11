@@ -1,31 +1,39 @@
-SDK    ?= $(shell xcrun --sdk iphoneos --show-sdk-path)
-CLANG  ?= xcrun --sdk iphoneos clang
-ARCH   ?= arm64
-MINIOS ?= 13.0
+# Cross-builds PrimeCrack.dylib (arm64 iOS) on Linux or macOS.
+#
+# No Apple SDK is needed: sdk/ carries the ABI declarations, and everything is
+# linked with -undefined dynamic_lookup so Foundation/UIKit resolve from the
+# device at load time. On macOS, override LLD= to use the system linker.
 
-BUILD  := build
-DYLIB  := $(BUILD)/PrimeCrack.dylib
+ifeq ($(origin CC),default)
+CC := clang
+endif
+TARGET  ?= arm64-apple-ios13.0
+BUILD   := build
+DYLIB   := $(BUILD)/PrimeCrack.dylib
+LLD     ?= -fuse-ld=lld
+CLANG_INC ?= $(shell $(CC) -print-resource-dir)/include
 
-CFLAGS := -arch $(ARCH) \
-          -miphoneos-version-min=$(MINIOS) \
-          -isysroot $(SDK) \
-          -O2 -fobjc-arc -fmodules \
+CFLAGS := -target $(TARGET) \
+          -ffreestanding -nostdinc \
+          -isystem sdk -isystem $(CLANG_INC) \
+          -fobjc-arc -fblocks -O2 \
           -Wall -Wextra -Wno-unused-parameter -Wno-deprecated-declarations \
-          -dynamiclib \
-          -framework Foundation -framework UIKit \
+          -dynamiclib -nostdlib -undefined dynamic_lookup $(LLD) \
           -install_name @executable_path/Frameworks/PrimeCrack.dylib
 
-.PHONY: all dylib selftest package clean
+.PHONY: all dylib selftest package clean check
 
 all: dylib
 
 dylib: $(DYLIB)
 
-$(DYLIB): src/PrimeCrack.m
+$(DYLIB): src/PrimeCrack.m $(wildcard sdk/*/*.h sdk/*.h)
 	@mkdir -p $(BUILD)
-	$(CLANG) $(CFLAGS) -o $@ $<
-	@codesign -f -s - $@ 2>/dev/null || ldid -S $@ 2>/dev/null || echo "warn: unsigned dylib"
+	$(CC) $(CFLAGS) -o $@ $<
 	@echo "built $@"
+
+check: $(DYLIB)
+	python3 tools/check_dylib.py $(DYLIB)
 
 selftest: $(DYLIB)
 	python3 tools/selftest.py --dylib $(DYLIB)

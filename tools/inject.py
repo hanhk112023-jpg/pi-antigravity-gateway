@@ -130,15 +130,22 @@ def verify(binary, load_path):
 
 def main(argv):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--ipa", required=True)
+    ap.add_argument("--ipa", help="source .ipa")
+    ap.add_argument("--appdir", help="extracted tree containing Payload/<App>.app (alternative to --ipa)")
     ap.add_argument("--dylib", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--load-path", default=DYLIB_LOAD_PATH)
     args = ap.parse_args(argv[1:])
 
+    if bool(args.ipa) == bool(args.appdir):
+        raise MachOError("give exactly one of --ipa or --appdir")
+
     dylib_bytes = open(args.dylib, "rb").read()
     if dylib_bytes[:4] != struct.pack("<I", MH_MAGIC_64):
         raise MachOError("%s is not an arm64 Mach-O dylib" % args.dylib)
+
+    if args.appdir:
+        return pack_from_dir(args, dylib_bytes)
 
     with zipfile.ZipFile(args.ipa) as zin:
         names = zin.namelist()
@@ -187,6 +194,59 @@ def main(argv):
                                                  hdr["ncmds"], len(build_load_command(args.load_path))))
     print("dylib      : %s (%d bytes)" % (dylib_dest, len(dylib_bytes)))
     print("injected   : %s" % args.load_path)
+    print("output     : %s (%d bytes)" % (args.out, os.path.getsize(args.out)))
+    return 0
+
+
+def pack_from_dir(args, dylib_bytes):
+    """Build the IPA from an already-extracted Payload tree, injecting in one pass.
+
+    Skips the intermediate .ipa entirely, which matters when the source app is
+    ~700 MB and disk is tight.
+    """
+    payload = os.path.join(args.appdir, "Payload")
+    if not os.path.isdir(payload):
+        raise MachOError("%s has no Payload/ directory" % args.appdir)
+    apps = [d for d in os.listdir(payload) if d.endswith(".app")]
+    if len(apps) != 1:
+        raise MachOError("expected exactly one .app, found %s" % apps)
+    app = apps[0]
+    appdir = os.path.join(payload, app)
+
+    info = _read_plist(open(os.path.join(appdir, "Info.plist"), "rb").read())
+    exe = info.get("CFBundleExecutable")
+    if not exe:
+        raise MachOError("Info.plist has no CFBundleExecutable")
+
+    exe_rel = "Payload/%s/%s" % (app, exe)
+    binary = open(os.path.join(appdir, exe), "rb").read()
+    patched, _changed = inject(binary, args.load_path)
+    hdr, _libs = verify(patched, args.load_path)
+
+    dylib_rel = "Payload/%s/Frameworks/PrimeCrack.dylib" % app
+    count = 0
+    with zipfile.ZipFile(args.out, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as zout:
+        for root, _dirs, files in os.walk(args.appdir):
+            for name in files:
+                full = os.path.join(root, name)
+                rel = os.path.relpath(full, args.appdir).replace(os.sep, "/")
+                if "/_CodeSignature/" in "/" + rel or rel == exe_rel:
+                    continue
+                zout.write(full, rel)
+                count += 1
+        zi = zipfile.ZipInfo(exe_rel, date_time=(1980, 1, 1, 0, 0, 0))
+        zi.compress_type = zipfile.ZIP_DEFLATED
+        zi.external_attr = 0o755 << 16
+        zout.writestr(zi, patched)
+        zi = zipfile.ZipInfo(dylib_rel, date_time=(1980, 1, 1, 0, 0, 0))
+        zi.compress_type = zipfile.ZIP_DEFLATED
+        zi.external_attr = 0o755 << 16
+        zout.writestr(zi, dylib_bytes)
+
+    print("app        : %s" % app)
+    print("executable : %s (load cmds -> %d)" % (exe, hdr["ncmds"]))
+    print("dylib      : %s (%d bytes)" % (dylib_rel, len(dylib_bytes)))
+    print("entries    : %d + executable + dylib" % count)
     print("output     : %s (%d bytes)" % (args.out, os.path.getsize(args.out)))
     return 0
 
