@@ -2,4 +2,3 @@ build/
 *.ipa
 *.dylib
 .DS_Store
-__pycache__/

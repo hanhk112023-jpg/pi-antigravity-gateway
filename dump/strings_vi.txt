@@ -1,0 +1,439 @@
+Link Tải Mod WtHaxVN    
+Dán link ...
+Link Tải Mod Data
+chiquián ancash quechua
+copainalá zoque
+filomena mata-coahuitlán totonac
+ghomálá'
+güilá zapotec
+itzá
+mazatlán mazatec
+mazatlán mixe
+southeastern nochixtlán mixtec
+tidaá mixtec
+zacatlán-ahuacatlán-tepetzintla nahuatl
+Triệu Vân
+Điêu Thuyền
+Ngộ không
+Ngất Ngư
+Suy Nhược
+Bộc Phá
+Tốc Hành
+Tụ Bảo Tồn
+Lá Chắn
+Dao Găm
+Găng Tay
+Chuỳ Máu
+Sách Phép
+Dây Chuyền Ma Thuật
+Sách Cổ
+Nhẫn Ma Pháp
+Giáp Nhẹ
+Găng Giác Đấu
+Bùa Sức Mạnh
+Dây Chuyền Hồng Ngọc
+Giày Thép
+Rựa Thợ Săn
+Nguyên Tố Bảo Thạch
+Kiếm Dài
+Song Đao
+Thương Đấu Sĩ
+Phi Tiêu
+Huyết Ảnh Đao
+Gươm Uriel
+Đao Truy Hồn
+Liềm Đoạt Mệnh
+Cung Tà Ma
+Thương Khung Kiếm
+Xạ Nhật Cung
+Gươm Nguyên Tố
+Mặt Nạ Ma Quái
+Phượng Hoàng Lệ
+Vòng Đức Hạnh
+Huyết Trượng
+Trượng Hỗn Mang
+Dây Chuyền Lục Bảo
+Cầu Chiêm Tinh
+Xuyên Tâm Lệnh
+Sách Truy Hồn
+Thệ Ước Carano
+Giáp Thống Khổ
+Đai Kháng Phép
+Găng Bạch Kim
+Giáp Hiệp Sĩ
+Giáp Chân
+Giáp Cuồng Nộ
+Giày Hộ Vệ
+Giày Kiên Cường
+Giày Thuật Sĩ
+Giày Phù Thuỷ
+Giày Du Mục
+Giày Hermes
+Gươm Hiến Tế
+Đao Truy Kích
+Thổ Hệ Bảo Thạch
+Hoả Hệ Bảo Thạch
+Thương Longinus
+Thánh Kiếm
+Song Đao Bão Táp
+Gươm Sấm Sét
+Vuốt Hung Tàn
+Thương Xuyên Phá
+Chuỳ Băng Sương
+Trượng Bùng Nổ
+Vương Miện Hecate
+Ngọc Đại Pháp Sư
+Quyền Trượng Rhea
+Trượng Băng
+Mặt Nạ Berith
+Gươm Tận Thế
+Gươm Hiền Triết
+Sách Thánh
+Quả Cầu Băng Sương
+Băng Nhẫn Skadi
+Ma Pháp Trường Bào
+Áo Choàng Thần Ra
+Khiên Thất Truyền
+Khiên Huyền Thoại
+Giáp Gaia
+Huân Chương Troy
+Giáp Hộ Mệnh
+Áo Choàng Băng Giá
+Phù Chú Trường Sinh
+Gươm Loki
+Cung Bão Tố
+Đại Địa Thần Khiên
+Đại Địa Ma Nhãn
+Đại Địa Thần Tốc
+Đại Địa Mở Trói
+Đại Địa Hồi Huyết
+Liệt Hoả Thần Khiên
+Liệt Hoả Ma Nhãn
+Liệt Hoả Thần Tốc
+Liệt Hoả Mở Trói
+Liệt Hoả Hồi Huyết
+Giáp Hồi sinh
+Cầu Băng Sương
+Thuẫn Nham Thạch
+Chọn 1 món đồ để bán khi HP thấp:
+Hướng dẫn
+Cách Dùng Nhanh, Cần Bật kèm Auto bán đồ
+- Chọn 1 món để bán khi máu ngưỡng
+- Sau khi bán sẽ mua món ưu tiên trong auto bán đồ
+- Sau khi Trigger done sẽ tự huỷ chọn
+Danh Sách Đồ Đang Trang Bị - Chọn ( Xanh ) để không bán 
+Cách Dùng Nhanh, Cần Bật kèm Auto bán đồ
+Trong danh sách đồ bên dưới chọn giữ lại
+Khi chuyển xanh sẽ không bán món đó
+
+Trigger này sẽ hoạt động khi:
+- Auto bán đồ không đủ tiền mua món kế
+- Sẽ ưu tiên giá tiền thấp > cao
+HP thấp - Đã bán đồ
+HP - Đã mua đồ mới
+Tiếp Theo : Giáp Hồi Sinh
+Tiếp Theo : Cầu Băng Sương
+Tiếp Theo : Liềm Đoạt Mệnh
+Tiếp Theo : Thương Khung Kiếm
+Tiếp Theo : Thuẫn Nham Thạch
+Tiếp Theo : Cung Tà Ma
+Tiếp Theo : Xạ Nhật Cung
+Tiếp Theo : Thệ Ước Carano
+Tiếp Theo : Phù Chú Trường Sinh
+Tiếp Theo : Trang bị không xác định
+Đã Mua Giáp Hồi Sinh
+Đã Mua Cầu Băng Sương
+Đã Mua Liềm Đoạt Mệnh
+Đã Mua Thương Khung Kiếm
+Đã Mua Thuẫn Nham Thạch
+Đã Mua Hercules Thịnh Nộ
+Đã Mua Cung Tà Ma
+Đã Mua Xạ Nhật Cung
+Đã Mua Thệ Ước Carano
+Đã Mua Phù Chú Trường Sinh
+Đã Mua Giày Kiên Cường
+Điểm dừng · %.1f m
+KHÔNG ĐỦ NỘI NĂNG %d/160
+Đang tải dưới nền
+Có thể bắt đầu chơi
+Đang tải tài nguyên quan trọng
+Fix Hiện Skin Trong LSĐ
+Không lộ skin mod trong lịch sử đấu
+An Toàn Khi Địch Check Lịch Sử Đấu
+Xoá Dữ Liệu Mod Skin
+Vòng Tròn Chiêu 2
+Dùng Đồ Active Khi Sấy
+Cảnh Báo Nội Năng
+Đánh Thường
+Chiêu 2
+Chiêu 1
+Lưu Tài Khoản
+Lưu Danh Sách
+Macro Tướng
+Auto Bán Đồ
+Bán Đồ
+Thoát
+Thông Báo
+Đi Đến Tab ESP
+Quản Lý Vẽ ESP
+Thêm
+Chức năng cơ bản
+Tên Mặc Định
+Tên Gốc
+Tên Hồi Chiêu Style 1
+Tên Hồi Chiêu Style 2
+Tên Theo Tướng
+Tên Tùy Chọn
+Chỉ Đổi Tên Bản Thân
+Không thay đổi tên
+Hiển thị tên gốc bản thân
+Đặt tên theo tướng đang chơi
+Tự nhập tên tùy ý
+Chỉ thay đổi tên của mình
+Chống tố ổn định dùng ESP
+Đang dùng ESP MODE
+Bật Fix Mod Lịch Sử Đấu
+Nhấn vào để mở UnlockSkin
+Tự động
+Mod Nút / Hạ
+Cho phép vẽ lên màn hình
+Kích Hoạt ESP
+Người chơi
+Tên
+Cảnh báo
+Bản đồ
+Hồi chiêu
+Khoảng cách
+Quái / Lính
+Vẽ Quái
+Máu
+Lọc Quái
+Cảnh Báo
+Ẩn Địch
+Ẩn Quái
+TOẠ ĐỘ
+   TRỞ LẠI TRANG ESP
+      Trở lại trang điều chỉnh esp
+Vẽ vòng đo tầm chiêu của tướng
+Đo tầm chiêu thực
+đo thêm khoảng cách khi kết hợp tốc biến
+Đo tốc biến
+Auto chiêu cuối
+Tự dùng chiêu
+Dự đoán chiêu 2
+Tự động nạp đạn
+Tự động combo bay
+Tự động múa - Cần Di Chuyển
+Đường Lăn Zip
+Vẽ đường lăn ult
+Căn vành nội tại vào địch
+Căn vành C2 vào địch
+C3 khi có thương + ĐT vào địch
+Tự lái (né tường)
+MÁU
+Nút Rồng / Tà
+Bùa Xanh / Đỏ
+Rồng / Tà Thần
+Auto Bán
+Tự động mua bán đồ
+Chỉ bán khi đủ 6 món
+Đổi Đồ Active
+Tự động đổi đồ khi dùng
+Nút Bán
+Đổi GKC
+Đổi giày kiên cường
+Nâng Cấp Bán Đồ
+Trigger Bán Đồ V2
+Tự động bán khi không đủ tiền
+Xanh: Không Bán - Bỏ Qua
+Vàng: Chưa Active Bộ Lọc ( Không Bán)
+Đỏ: Bán
+HÃY BẬT AUTO BÁN ĐỒ ĐỂ TRIGGER V2 HOẠT ĐỘNG
+   Trigger Bán Đồ HP
+      Bán đồ khi máu bản thân dưới ngưỡng
+Trigger Bán Đồ HP
+Bán đồ khi máu thấp
+NGƯỠNG
+Đỏ: Sẽ bán khi HP thấp
+   Xám: Không bán
+HÃY BẬT AUTO BÁN ĐỒ ĐỂ TRIGGER HP HOẠT ĐỘNG
+   Trở Lại Trang Auto V2
+      Quay lại cài đặt Auto Bán Đồ V2
+Nguy hiểm | Nên Hạn Chế Sử Dụng
+Aim Ver.2 - Đè Memory
+Gốc, chính xác tuyệt đối, dễ bị phát hiện, aim được nhiều tướng
+Khó phát hiện, nhưng giảm tỉ lệ trúng ( Nên Dùng )
+Máu Thấp Nhất
+% Máu Thấp Nhất
+Tự chọn mục tiêu
+Ưu tiên mục tiêu ít máu nhất
+Ưu tiên mục tiêu % máu thấp
+Ưu tiên mục tiêu gần nhất
+Lia chiêu để chọn mục tiêu
+  Không
+  Luôn Bật
+  Khi Dùng Chiêu
+Luôn hiển thị chỉ thị
+Chỉ hiển thị khi dùng chiêu
+DANH SÁCH TƯỚNG HỖ TRỢ AIM
+MOD HẠ
+Mở khoá phụ kiện skin
+XOÁ MOD | RESET DATA
+Xoá Mod / Xoá Cập Nhật ( Resources )
+XOÁ MOD SKIN ?
+XOÁ MOD SKIN
+XOÁ CACHE APP
+Dọn Dẹp Bộ Nhớ Đệm Ứng Dụng
+Thử Full Hiệu Ứng Skin ( Chỉ Đấu Luyện )
+Test full hiệu ứng skin bị trận ảo ( không đa với người)
+Ẩn Skin Mod LSĐ - Văng Sảnh ( Ổn Định Hơn)
+Phiên Bản Ổn Định Ẩn Hoàn Toàn
+Ẩn Skin Mod LSĐ - Không Văng Sảnh
+Tính Năng Beta Sẽ Có 1 Số Acc Không Ẩn Được
+Làm mờ nền game phía sau menu
+Xem Lịch Sử Đấu
+Xem Tố Cáo Người Chơi Khác
+Nổ Trụ Nhanh Khi Chơi Với Bot
+Skip Tân Thủ
+Chặn Tải TN
+Chặn Tải Tài Nguyên
+Bán Đồ Balo
+Bán Đồ Giá 1 Vàng / 1
+Ẩn Quảng Cáo Sự Kiện
+Lưu Ý Khi Dùng !
+Không Hồi Chiêu
+CHỈ CHƠI VỚI BOT
+Dame Vô Hạn
+HẾT HẠN
+      Quản Lý Tài Khoản và Lưu Đến 1000+ Tài Khoản
+ĐĂNG XUẤT ACCOUNT HIỆN TẠI
+Ẩn Icon Trên MH
+Chạm 3 Ngón 3 Lần Để Hiện Nếu Ẩn
+Không Hiển Thị Menu Khi Quay/Chụp
+Thêm Acc Hiện Tại
+Nhập tên acc
+Chuyển Acc Khác
+Xoá Tất Cả
+Xác Nhận Xoá Tất Cả Account
+Xác Nhận
+Tìm kiếm theo tên tài khoản
+Nhập Tên Account
+Xoá
+Ngày Ban
+ Xoá
+Đồng Ý Chuyển Sang Acc
+Đồng Ý Xoá Acc 
+Thêm tài khoản
+Xoá tất cả
+Không phân biệt hoa/thường và dấu
+XOÁ
+Đã Copy Account
+Đồng Ý Xoá 
+Không có thông báo nào.
+Xem Thêm
+Đóng
+Hồi Chiêu
+Hiện LSĐ
+Hiện Tên
+Tên BanPick
+HƯỚNG DẪN MACRO TƯỚNG
+Đo Tầm Chiêu Thực
+Vẽ vòng biểu thị tầm chiêu tối đa của chiêu ( có thể xa hơn thực tế mà chiêu biểu thị )
+Đo Tốc Biến
+Cộng thêm tầm của tốc biến khi tốc biến đã hồi
+Tự động dùng chiêu 3 để kết liễu đối thủ yếu máu ( Có sai số nhưng rất nhỏ)
+Tự động dùng chiêu 1 và 2 khi địch vào tầm chiêu
+Dự đoán hướng trả Chiêu 2 thông minh để tối ưu hóa góc tiếp cận và né kỹ năng
+Tự chọn đạn cho combo rồi bật nút - khi nhấn nút sẽ nạp màu đạn tương ứng
+Tự động combo khi nhấn chiêu cuối - điều hướng để không bị lệch.
+Tự động combo 1/2/đánh thường nhanh sau khi nhảy ulti - combo 1 dùng chiêu 1 khi đang bay / combo 2 đáp mới combo
+Tự động Ngất Ngư/Thanh Tẩy + Thương Khung / Thuẫn khi ulti có địch và cảnh báo nội năng đủ để chiêu 2 + 3
+Tự động đánh thường và chiêu 2 khi nhặt bông - chỉ cần di chuyển nhặt bông và tung chiêu 1 3 hợp lý
+Tự động combo 2 - 3 - 1 - 1 khi địch tiến vào ngưỡng máu tử combo Veera
+--- DANH SÁCH TƯỚNG VẼ TẦM CHIÊU ---
+Chiêu 1, Chiêu 2, Nội tại
+Chiêu 1, Chiêu 2
+Chiêu 3
+Chiêu 1, Chiêu 2, Chiêu 3
+Chiêu 1, Chiêu 3
+Chiêu 2, Chiêu 3
+Chiêu 3 (Ulti)
+HƯỚNG DẪN BUG TẦM CHIÊU
+CHỌN LOẠI MOD BẠN CẦN
+MOD VIDEO SẢNH
+Mod Sảnh LQM
+Rồng / Tà
+Trung tâm tài khoản
+Nhạc
+Đã khóa — chỉ dùng ESP MODE
+   TRỞ LẠI
+      Quay lại tab Bổ Trợ
+   MACRO TƯỚNG
+      Danh sách macro theo từng tướng
+Tự Động Mua/Roll
+Tự động mua tướng đã chọn & roll shop
+Vàng
+[ Tướng 6 Vàng ]
+[ Tướng 5 Vàng ]
+[ Tướng 4 Vàng ]
+[ Tướng 3 Vàng ]
+[ Tướng 2 Vàng ]
+[ Tướng 1 Vàng ]
+Bug Tầm Chiêu
+Ván Lướt
+Luôn hiện nút ván lướt
+Cờ Liên Quân
+Nhạc Của Tôi
+Chưa chọn bài
+Chạm 1 bài để phát
+Đang tải danh sách…
+Chưa có nhạc — kiểm tra server.
+đang tải…
+Mặc Định
+Mặc định
+mặc định
+Ngộ Không
+Chưa có
+ h trước
+CHỜ KÍCH HOẠT
+Đang khởi tạo bộ giám sát tố cáo...
+TẠM DỪNG
+Đang chờ game chuyển màn hình...
+Không tìm thấy LuaInteraction::DoString hoặc LuaRoot::HasEnv
+Đang chờ sảnh khởi tạo Lua...
+ĐANG KHỞI TẠO
+Đang chờ game đăng nhập xong...
+Đang kết nối môi trường Lua... (
+LỖI CÀI ĐẶT
+Không thể cài script
+ĐÃ KÍCH HOẠT
+Đã cài đặt bộ giám sát tố cáo
+CÀI ĐẶT LẠI
+Đang nạp lại script giám sát vào Lua VM...
+CHỜ TÀI KHOẢN
+Đang đợi thông tin UID tài khoản tại sảnh...
+ĐỔI TÀI KHOẢN
+Đã chuyển sang UID: 
+Đang đồng bộ lịch sử người chơi trong trận
+CHỜ VÀO TRẬN
+Vào trận đấu để tự động thu thập danh sách người chơi
+ĐANG GIÁM SÁT (
+Đã đồng bộ dữ liệu gốc, đang theo dõi tố cáo mới
+Đang theo dõi 
+ người chơi trong phiên
+ĐANG QUÉT (
+ĐỒNG BỘ (
+Đang kiểm tra người chơi UID: 
+PHÁT HIỆN TỐ CÁO!
+ĐỊCH
+ĐỒNG ĐỘI
+Elo đồng đội
+Đủ %d/9 • Gói: %d/%d%s
+Chọn tướng (%zu/%zu) • %d/%d%s
+Đã hủy
+Đang xử lý...
+!  Xác nhận hủy?
+!  Xác nhận thoát?
+×  Thoát chọn tướng
+Đang chờ...
+bạn

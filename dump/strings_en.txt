@@ -1,0 +1,5189 @@
+connected
+Vui Lòng Nhập Link Mod Skin
+Hủy
+file/d/
+uc?export=download&id=
+Warring
+Creating
+Error
+Loading
+Mod Skin.zip
+Successfully
+failed to open zip file
+failed to open first file in zip file
+path
+modDate
+zip
+crc check failed for file
+Attempting open an archive which is already open
+Attempting to write to an archive which was never opened
+open
+close
+UNKNOWN
+NONE
+audio
+com.mer.voice.inference
+Voice-Models
+MER.Voice.Monitor766
+MER.Voice.ShowButton766
+MER.Voice.Fast766
+mic.fill
+MER.Voice.Position767
+name
+reference
+NSSpeechRecognitionUsageDescription
+NSMicrophoneUsageDescription
+vi-VN
+giao tranh
+Caesar
+backend:
+current
+MerVoiceModels
+transcript
+SGVsbG8uIEVtIGtow7RuZyBiaeG6v3QgbsOzaSBnw6wgxJHDonUu
+VGjhu51pIGdpYW4gxJHhuq9uZyBuZ2hlIGzhuq9uZyDEkcO0bmcuCg==
+voices
+ov_set_error: vsnprintf failed
+unknown (unknown)
+ov_init: params or model_path is NULL
+[OmniVoice] ov_init requires a model_path
+ov_synthesize: ov / params is NULL
+ov_synthesize: out is NULL in buffered mode
+ov_synthesize: codec not loaded (pass codec_path to ov_init)
+[OmniVoice] ov_synthesize requires a codec-loaded handle
+male
+female
+child
+teenager
+young adult
+middle-aged
+elderly
+very low pitch
+low pitch
+moderate pitch
+high pitch
+very high pitch
+whisper
+american accent
+british accent
+australian accent
+chinese accent
+canadian accent
+indian accent
+korean accent
+portuguese accent
+russian accent
+japanese accent
+not found. Available:
+<|endoftext|>
+[RefPrep] silence-trim %zu -> %zu samples
+codes_in
+OMNIVOICE_DUMP_STAGES
+audio_out
+acoustic
+semantic
+encode_pre_fc
+encode_embed
+dst->ne[0] == IC && dst->ne[1] == KOC
+audio_in
+sem_in
+text_ids
+shifted_ids
+inv_mask
+positions
+attn_mask
+lm_inputs_embeds
+lm_last_hidden
+audio_logits
+OMNIVOICE_LOOP_FORWARD
+ov_synthesize : cancelled by ov_cancel_cb
+ov_synthesize : malloc failed for %zu bytes of output audio
+omnivoice-lm.embedding_length
+omnivoice-lm.feed_forward_length
+omnivoice-lm.attention.head_count
+omnivoice-lm.attention.head_count_kv
+omnivoice-lm.attention.key_length
+omnivoice-lm.block_count
+omnivoice-lm.rope.freq_base
+q_src->ne[0] == k_src->ne[0] && k_src->ne[0] == v_src->ne[0]
+] first4:
+cond_audio_logits
+uncond_audio_logits
+<|denoise|>
+<|lang_start|>
+<|lang_end|>
+<|instruct_start|>
+<|instruct_end|>
+<|text_start|>
+<|text_end|>
+abadi
+kbt
+abkhazian
+abron
+abr
+abua
+abn
+adamawa fulfulde
+fub
+adyghe
+ady
+aal
+afrikaans
+agwagwune
+yay
+aja (benin)
+ajg
+akebu
+keu
+alago
+ala
+albanian
+algerian arabic
+arq
+algerian saharan arabic
+aao
+ambo-pasco quechua
+qva
+ambonese malay
+abs
+amdo tibetan
+amharic
+anaang
+anw
+angika
+anp
+antankarana malagasy
+xmv
+aragonese
+arbëreshë albanian
+arequipa-la unión quechua
+qxu
+armenian
+ashe
+ahs
+ashéninka perené
+prq
+askopan
+eiv
+assamese
+asturian
+ast
+atayal
+tay
+awak
+awo
+ayacucho quechua
+quy
+azerbaijani
+baatonum
+bacama
+bcy
+bafia
+ksf
+bafut
+bagirmi fulfulde
+fui
+bago-kusuntu
+bqg
+baharna arabic
+abv
+bakoko
+bkh
+balanta-ganja
+bjt
+balti
+bft
+bamenyam
+bamun
+bangwinji
+bsj
+banjar
+bjn
+bankon
+baoulé
+bci
+bara malagasy
+bhr
+barok
+bjk
+basa (cameroon)
+bas
+basa (nigeria)
+bzw
+bashkir
+basque
+batak mandailing
+btm
+batanga
+bnm
+bateri
+btv
+bats
+bbl
+bayot
+bebele
+belarusian
+bengali
+betawi
+bew
+bhili
+bhb
+bhojpuri
+bho
+bilur
+bima
+bhp
+bodo
+brx
+boghom
+bux
+bokyi
+bky
+bomu
+bmq
+bondei
+bou
+borgu fulfulde
+fue
+bosnian
+brahui
+brh
+braj
+bra
+breton
+buduma
+bdm
+buginese
+bug
+bukharic
+bhh
+bulgarian
+bulu (cameroon)
+bum
+bundeli
+bns
+bunun
+bnn
+bura-pabir
+bwr
+burak
+bys
+burmese
+burushaski
+bsk
+cacaloxtepec mixtec
+miu
+cajatambo north lima quechua
+qvl
+cakfem-mushere
+cky
+cameroon pidgin
+wes
+campidanese sardinian
+sro
+cantonese
+catalan
+cebuano
+cen
+central kurdish
+ckb
+central nahuatl
+nhn
+central pame
+pbs
+central pashto
+pst
+central puebla nahuatl
+ncx
+central tarahumara
+tar
+central yupik
+esu
+central-eastern niger fulfulde
+fuq
+chadian arabic
+shu
+chichewa
+chichicapan zapotec
+zpv
+chiga
+cgg
+chimalapa zoque
+zoh
+chimborazo highland quichua
+qug
+chinese
+qxa
+chitwania tharu
+the
+chokwe
+cjk
+chuvash
+cibak
+ckl
+coastal konjo
+kjc
+zoc
+cornish
+corongo ancash quechua
+qwa
+croatian
+cross river mbembe
+mfn
+cuyamecalco mixtec
+xtu
+czech
+dadiya
+dagbani
+dag
+dameli
+dml
+danish
+dargwa
+dar
+dazaga
+dzg
+deccan
+degema
+deg
+dera (nigeria)
+kna
+dghwede
+dgh
+dhatki
+mki
+dhivehi
+dhofari arabic
+dijim-bwilim
+dogri
+dgo
+domaaki
+dmk
+dotyali
+dty
+duala
+dua
+dutch
+dũya
+ldb
+dyula
+dyu
+eastern balochi
+bgp
+eastern bolivian guaraní
+gui
+eastern egyptian bedawi arabic
+avl
+eastern krahn
+kqo
+eastern mari
+mhr
+eastern yiddish
+ydd
+ebrié
+ebr
+eggon
+ego
+egyptian arabic
+arz
+ejagham
+etu
+eleme
+elm
+eloyi
+afo
+embu
+ebu
+english
+erzya
+myv
+esan
+ish
+esperanto
+estonian
+eton (cameroon)
+eto
+ewondo
+ewo
+extremaduran
+ext
+fang (equatorial guinea)
+fan
+fanti
+fat
+farefare
+gur
+fe'fe'
+fmp
+filipino
+fil
+tlp
+finnish
+fipa
+fip
+french
+fulah
+galician
+gambian wolof
+wof
+ganda
+garhwali
+gbm
+gawar-bati
+gwt
+gawri
+gwc
+gbagyi
+gbr
+gbari
+gby
+geji
+gyz
+gen
+gej
+georgian
+german
+geser-gorom
+ges
+gheg albanian
+aln
+bbj
+gidar
+gid
+glavda
+glw
+goan konkani
+gom
+goaria
+gig
+goemai
+ank
+gola
+gol
+greek
+guarani
+guduf-gava
+gdf
+guerrero amuzgo
+amu
+gujarati
+gujari
+gju
+gulf arabic
+gurgula
+ggg
+gusii
+guz
+gusilay
+gsl
+gweno
+gwe
+ztu
+hadothi
+hoj
+hahon
+hah
+haitian
+hakha chin
+cnh
+hakö
+hao
+halia
+hla
+hausa
+hawaiian
+haw
+hazaragi
+haz
+hebrew
+hemba
+hem
+herero
+highland konjo
+kjk
+hijazi arabic
+acw
+hindi
+huarijio
+var
+huautla mazatec
+mau
+huaxcaleca nahuatl
+nhq
+huba
+hbb
+huitepec mixtec
+mxs
+hula
+hul
+hungarian
+hunjara-kaina ke
+hkk
+hwana
+hwo
+ibibio
+ibb
+icelandic
+idakho-isukha-tiriki
+ida
+idoma
+idu
+igbo
+igo
+ahl
+ikposo
+kpo
+ikwere
+ikw
+imbabura highland quichua
+qvi
+indonesian
+indus kohistani
+mvy
+interlingua (international auxiliary language association)
+inupiaq
+irish
+iron ossetic
+isekiri
+its
+isoko
+italian
+ito
+itw
+itz
+ixtayutla mixtec
+vmj
+izon
+ijc
+jambi malay
+jax
+japanese
+jaqaru
+jqr
+jauja wanca quechua
+qxw
+jaunsari
+jns
+javanese
+jiba
+juo
+jju
+kaj
+judeo-moroccan arabic
+aju
+juxtlahuaca mixtec
+vmc
+kabardian
+kbd
+kabras
+lkb
+kabuverdianu
+kea
+kabyle
+kab
+kachi koli
+gjk
+kairak
+ckr
+kalabari
+ijn
+kalasha
+kls
+kalenjin
+kln
+kalkoti
+xka
+kamba
+kam
+kamo
+kcq
+kanauji
+bjj
+kanembu
+kbl
+kannada
+karekare
+kai
+kashmiri
+kathoriya tharu
+tkt
+kati
+bsh
+kazakh
+keiyo
+eyo
+khams tibetan
+khg
+khana
+ogo
+khetrani
+xhe
+khmer
+khowar
+khw
+kinga
+zga
+kinnauri
+kfk
+kinyarwanda
+kirghiz
+kirya-konzəl
+fkk
+kochila tharu
+thq
+kohistani shina
+plk
+kohumono
+bcs
+kok borok
+trp
+kol (papua new guinea)
+kol
+kom (cameroon)
+bkm
+koma
+kmy
+konkani
+knn
+konzo
+koo
+korean
+korwa
+kfp
+kota (india)
+kfe
+koti
+eko
+kuanua
+ksd
+kuanyama
+kui (india)
+uki
+kulung (nigeria)
+bbu
+kuot
+kto
+kushi
+kuh
+kwambi
+kwm
+kwasio
+nmg
+lala-roba
+lla
+lamang
+hia
+lao
+larike-wakasihu
+alo
+lasi
+lss
+latgalian
+ltg
+latvian
+levantine arabic
+apc
+liana-seti
+ste
+liberia kpelle
+xpe
+liberian english
+lir
+libyan arabic
+ayl
+ligurian
+lij
+lijili
+mgi
+lingala
+lithuanian
+loarki
+lrk
+logooli
+rag
+logudorese sardinian
+src
+loja highland quichua
+qvj
+loloda
+loa
+longuda
+lnu
+loxicha zapotec
+ztp
+luba-lulua
+lua
+luo
+lushai
+lus
+luxembourgish
+maasina fulfulde
+ffm
+maba (chad)
+mde
+macedo-romanian
+rup
+macedonian
+mada (cameroon)
+mxu
+mafa
+maf
+maithili
+mai
+malay
+malayalam
+mali
+gcc
+malinaltepec me'phaa
+tcf
+maltese
+mandara
+tbf
+mandjak
+mfv
+manggarai
+mqy
+manipuri
+mni
+mansoanka
+msw
+manx
+maori
+marathi
+marghi central
+mrt
+marghi south
+mfm
+maria (india)
+mrr
+marwari (pakistan)
+mve
+masana
+mcn
+masikoro malagasy
+msh
+matsés
+mcf
+mazaltepec zapotec
+zpy
+vmz
+mzl
+mbe
+mfo
+mbo (cameroon)
+mbo
+mbum
+mdd
+medumba
+byv
+mekeo
+mek
+meru
+mer
+mesopotamian arabic
+acm
+mewari
+mtr
+min nan chinese
+nan
+mingrelian
+xmf
+mitlatongo mixtec
+vmm
+miya
+mkf
+mokpwe
+bri
+moksha
+mdf
+mom jango
+ver
+mongolian
+moroccan arabic
+ary
+motu
+meu
+mpiemo
+mcx
+mpumpong
+mgg
+mundang
+mua
+mungaka
+mhk
+musey
+mse
+musgu
+mug
+musi
+mui
+naba
+mne
+najdi arabic
+ars
+nalik
+nal
+nawdm
+nmz
+ndonga
+neapolitan
+nap
+nepali
+npi
+ngamo
+nbh
+ngas
+anc
+ngiemboon
+nnh
+ngizim
+ngi
+ngomba
+jgo
+ngombale
+nla
+nigerian fulfulde
+fuv
+nigerian pidgin
+pcm
+nimadi
+noe
+nobiin
+fia
+north mesopotamian arabic
+ayp
+north moluccan malay
+northern betsimisaraka malagasy
+bmm
+northern hindko
+hno
+northern kurdish
+kmr
+northern pame
+pmq
+northern pashto
+pbu
+northern uzbek
+uzn
+northwest gbaya
+gya
+norwegian
+norwegian bokmål
+norwegian nynorsk
+notsi
+ncf
+nyankpa
+nyungwe
+nyu
+nzanyi
+nja
+nüpode huitoto
+hux
+occitan
+odk
+odia
+ory
+odual
+odu
+omani arabic
+orizaba nahuatl
+nlv
+orma
+orc
+ormuri
+oru
+oromo
+pahari-potwari
+phr
+paiwan
+pwn
+panjabi
+papuan malay
+pmy
+parkari koli
+kvx
+pedi
+nso
+pero
+pip
+persian
+petats
+pex
+phalura
+phl
+piemontese
+pms
+piya-kwonci
+piy
+plateau malagasy
+plt
+polish
+poqomam
+poc
+portuguese
+pulaar
+fuc
+pular
+fuf
+puno quechua
+qxp
+pushto
+pökoot
+pko
+qaqet
+byx
+quiotepec chinantec
+chq
+rana tharu
+thr
+rangi
+lag
+rapoisi
+kyx
+ratahan
+rth
+rayón zoque
+zor
+romanian
+romansh
+rombo
+rof
+rotokas
+roo
+rukai
+dru
+russian
+sacapulteco
+quv
+saidi arabic
+sakalava malagasy
+skg
+sakizaya
+szy
+saleman
+sau
+samba daka
+ccg
+samba leko
+ndi
+san felipe otlaltepec popoloca
+pow
+san francisco del mar huave
+san juan atzingo popoloca
+poe
+san martín itunyoso triqui
+trq
+san miguel el grande mixtec
+mig
+sansi
+ssi
+sanskrit
+santa ana de tusi pasco quechua
+qxt
+santa catarina albarradas zapotec
+ztn
+santali
+sat
+santiago del estero quichua
+qus
+saposa
+sps
+saraiki
+skr
+sardinian
+saya
+say
+sediq
+trv
+serbian
+seri
+sei
+shina
+scl
+shona
+siar-lak
+sjr
+sibe
+nco
+sicilian
+scn
+sihuas ancash quechua
+qws
+sikkimese
+sip
+sinaugoro
+snc
+sindhi
+sindhi bhil
+sbn
+sinhala
+sinicahua mixtec
+xti
+sipacapense
+qum
+siwai
+siw
+slovak
+slovenian
+solos
+sol
+somali
+soninke
+snk
+south giziga
+giz
+south ucayali ashéninka
+cpy
+mxy
+southern betsimisaraka malagasy
+bzc
+southern pashto
+pbt
+southern pastaza quechua
+qup
+soyaltepec mazatec
+vmp
+spanish
+standard arabic
+arb
+standard moroccan tamazight
+zgh
+sudanese arabic
+apd
+sulka
+sua
+svan
+sva
+swahili
+swedish
+tae'
+rob
+tahaggart tamahaq
+thv
+taita
+dav
+tajik
+tamil
+tandroy-mahafaly malagasy
+tdx
+tangale
+tan
+tanosy malagasy
+txy
+tarok
+yer
+tatar
+tedaga
+tuq
+telugu
+tem
+kdh
+teop
+tio
+tepeuxila cuicatec
+cux
+tepinapa chinantec
+cte
+tera
+ttr
+terei
+buo
+termanu
+twu
+tesaka malagasy
+tkg
+tetelcingo nahuatl
+nhg
+teutila cuicatec
+cut
+thai
+tibetan
+mtx
+tidore
+tvo
+tigak
+tgc
+tigre
+tig
+tigrinya
+tilquiapan zapotec
+zts
+tinputz
+tpz
+tlacoapa me'phaa
+tpl
+tlacoatzintepec chinantec
+ctl
+tlingit
+tli
+toki pona
+tok
+tomoip
+tqp
+tondano
+tdn
+tonsea
+txs
+tooro
+ttj
+torau
+ttu
+torwali
+trw
+tsimihety malagasy
+xmw
+tsotso
+lto
+tswana
+tugen
+tuy
+tuki
+bag
+tula
+tul
+tulu
+tcy
+tunen
+tvu
+tungag
+lcm
+tunisian arabic
+tupuri
+tui
+turkana
+tuv
+turkish
+turkmen
+tututepec mixtec
+mtu
+twi
+ubaghara
+byc
+uighur
+ukrainian
+umbundu
+umb
+upper sorbian
+hsb
+urdu
+ushojo
+ush
+uzbek
+vai
+vietnamese
+votic
+vot
+võro
+vro
+waci gbe
+wci
+wadiyara koli
+kxp
+waja
+wja
+wakhi
+wbl
+wanga
+lwg
+wapan
+juk
+warji
+wji
+welsh
+wemale
+weo
+western frisian
+western highland purepecha
+pua
+western juxtlahuaca mixtec
+jmx
+western maninkakan
+mlq
+western mari
+mrj
+western niger fulfulde
+fuh
+western panjabi
+pnb
+wolof
+wuzlam
+udl
+xanaguía zapotec
+ztg
+xhosa
+yace
+ekr
+yakut
+sah
+yalahatan
+jal
+yanahuanca pasco quechua
+qur
+yangben
+yav
+yaqui
+yaq
+yauyos quechua
+qux
+yekhee
+ets
+yiddish
+yidgha
+ydg
+yoruba
+yutanduchi mixtec
+mab
+nhi
+zarma
+dje
+zaza
+zza
+zulu
+ömie
+aom
+[laughter]
+[sigh]
+[confirmation-en]
+[question-en]
+[question-ah]
+[question-oh]
+[question-ei]
+[question-yi]
+[surprise-ah]
+[surprise-oh]
+[surprise-wa]
+[surprise-yo]
+[dissatisfaction-hnn]
+mg-pred-tokens-step0
+mg-scores-step0
+mg-log-probs-step0
+Unsupported instruct items found in
+' -> '
+' (unsupported
+; did you mean '
+Valid English items:
+Valid Chinese items:
+Conflicting instruct items within the same category:
+mg-tokens
+output-audio
+Nice to meet you.
+Mr.
+Mrs.
+Ms.
+Dr.
+Prof.
+Sr.
+Jr.
+Rev.
+Fr.
+Hon.
+Pres.
+Gov.
+Capt.
+Gen.
+Sen.
+Rep.
+Col.
+Maj.
+Lt.
+Cmdr.
+Sgt.
+Cpl.
+Co.
+Corp.
+Inc.
+Ltd.
+Est.
+Dept.
+St.
+Ave.
+Blvd.
+Rd.
+Mt.
+Ft.
+Jan.
+Mar.
+Apr.
+Aug.
+Sep.
+Sept.
+Oct.
+Nov.
+i.e.
+e.g.
+vs.
+Vs.
+Etc.
+approx.
+fig.
+blas
+zendnn
+cann
+cuda
+hip
+metal
+rpc
+sycl
+vulkan
+virtgpu
+opencl
+hexagon
+musa
+openvino
+load_backend
+node->src[0]->ne[3] == 1
+node->src[1]->ne[2] == 1
+node->src[1]->ne[3] == 1
+cplan
+cplan->n_threads > 0
+cplan->work_size == 0 || cplan->work_data != NULL
+rc == 0
+t == 0 || t == 1
+params->wsize >= (size_t)((char *) wdata_cur - (char *) params->wdata)
+index == 0
+machdep.cpu.brand_string
+SSE3
+SSSE3
+AVX
+AVX_VNNI
+AVX2
+FMA
+BMI2
+AVX512
+AVX512_VBMI
+AVX512_VNNI
+AVX512_BF16
+AMX_INT8
+NEON
+ARM_FMA
+FP16_VA
+MATMUL_INT8
+SVE
+DOTPROD
+SVE_CNT
+SME
+SME2
+RISCV_V
+RVV_VLEN
+VSX
+VXE
+WASM_SIMD
+ACCELERATE
+REPACK
+interleave_block == 4 || interleave_block == 8
+data_size == nrow * nblocks * sizeof(block_q4_0)
+interleave_block == 8 || interleave_block == 4
+data_size == nrow * nblocks * sizeof(block_q4_K)
+data_size == nrow * nblocks * sizeof(block_q2_K)
+data_size == nrow * nblocks * sizeof(block_q5_K)
+data_size == nrow * nblocks * sizeof(block_q6_K)
+data_size == nrow * nblocks * sizeof(block_iq4_nl)
+data_size == nrow * nblocks * sizeof(block_mxfp4)
+data_size == nrow * nblocks * sizeof(block_q8_0)
+CPU_REPACK
+ne0 == ne01
+ne1 == ne11
+ne2 == ne12
+ne3 == ne13
+nb0 == sizeof(float)
+nb0 <= nb1
+nb1 <= nb2
+nb2 <= nb3
+ne03 == 1
+ne13 == 1
+ne3 == 1
+ne03 == 1 && ne13 == 1
+ne12 % ne02 == 0
+i02 >= 0 && i02 < n_as
+repack
+OK == 0
+binary_op
+unary_op
+nb0 == sizeof(dst_t)
+nb00 == sizeof(src0_t)
+unary_op_functor
+dst_mul != nullptr
+dst_mul->src[0] == dst_rms_norm || dst_mul->src[1] == dst_rms_norm
+kernel->ne[3] == p.channels
+dst->ne[3] == p.batch
+kernel->nb[0] >= kernel->nb[2] && kernel->nb[1] >= kernel->nb[0]
+non-contiguous memory layout not supported
+params->ith == 0
+src0->type == dst->type
+nb10 == sizeof(float)
+src0->nb[0] == sizeof(float)
+src1->nb[0] == sizeof(float)
+i11 >= 0 && i11 < ne11
+nb00 == sizeof(float)
+dst->type == src0->type
+dst->nb[0] == sizeof(float)
+ne0 == ne00
+ne1 == ne01
+ne2 == ne02
+ne3 == ne03
+ne0 == 1
+dim >= 0 && dim < 4
+invalid tri type
+eps >= 0.0f
+ne02 == ne12
+ne03 == ne13
+ne1 == ne10
+ne2 % ne02 == 0
+ne3 % ne03 == 0
+nb10 == sizeof(int32_t)
+i01 >= 0 && i01 < ne01
+dst->ne[0] == nc
+ne00 == ne0
+ne00 == ne1
+ne01 == 1
+ne02 == ne2
+ne03 == ne3
+n_past >= 0
+kernel->type == kernel_type
+c_in == kernel->ne[2]
+patches_per_batch > 0 && batch_size >= 1
+gemm_output + patch_n * c_out <= (float*)tmp + params->wsize
+unsupported upscale mode
+invalid sort order
+ne0 == DV
+ne2 == N
+neq0 == DK
+( q_to_vec_dot) && "fattn: unsupported K-type"
+k->type == v->type
+tile_rows > 0
+P >= 0
+nbq0 == sizeof(float)
+nbk0 == sizeof(float)
+nbv0 == sizeof(float)
+nek0 == D
+nev1 == D
+ned0 == D
+ned1 == N
+dst->ne[0] == nr
+src0->nb[1] == src0->ne[0]*sizeof(float)
+src2->nb[0] == sizeof(float)
+src3->nb[0] == sizeof(float)
+src4->nb[0] == sizeof(float)
+src5->nb[0] == sizeof(float)
+src6->nb[0] == sizeof(int32_t)
+nh % ng == 0
+src3->ne[0] == 1 || K == 1
+src0->type == src1->type
+C % HEADS == 0
+ne00 == ne01
+ne0 == ne10
+ne02 == ne12 && ne12 == ne2
+ne03 == ne13 && ne13 == ne3
+src_g->ne[0] == 1 || src_g->ne[0] == S_v
+src_beta->ne[0] == 1
+mixes->ne[0] == hc_mix_dim
+dst->ne[0] == hc
+dst->ne[1] == hc
+dst->ne[2] == n_tokens
+dst->ne[0] == n_embd
+dst->ne[1] == n_tokens
+params->wsize >= sizeof(float) * (nth + nth * nc)
+(n & (n - 1)) == 0
+i1 >= 0 && i1 < ne1
+nb0 == nb00
+nb0 == sizeof(T)
+n_dims <= ne0
+n_dims % 2 == 0
+n_offs % 2 == 0
+n_offs + n_dims <= ne0
+sections[0] > 0 || sections[1] > 0 || sections[2] > 0
+n_dims == ne0/2
+n_offs == 0
+src2->ne[0] >= n_dims / 2
+rope type not supported
+sect_dims <= ne0
+AGX_RELAX_CDM_CTXSTORE_TIMEOUT
+_Private
+_Mapped
+index < ctx->devices.size()
+EMBED_LIBRARY
+@"NSString"20@?0i8^@12
+embedded data
+size % 16 == 0
+[rsets->data count] == 0
+dummy_kernel
+dev->rsets
+buf_src
+buf_dst
+mul_mv
+mul_mm
+quantize
+softmax
+norm
+unary
+binbcast
+reduce
+tri
+ssm
+wkv
+gated_delta_net
+solve_tri
+rope
+conv
+upscale
+argsort
+pool
+misc
+M1 Pro
+M1 Max
+M1 Ultra
+M2 Pro
+M2 Max
+M2 Ultra
+M3 Pro
+M3 Max
+M3 Ultra
+M4 Pro
+M4 Max
+M5 Pro
+M5 Max
+M5 Ultra
+add_id
+avg
+false && "not implemented"
+reglu
+geglu
+swiglu
+swiglu_oai
+geglu_erf
+geglu_quick
+swiglu_clamp
+kernel_dsv4_hc_comb_f32
+kernel_dsv4_hc_pre_f32
+kernel_dsv4_hc_post_f32
+_tail
+C % H == 0
+C / H == 64
+op->ne[0] == ne20 * ne21
+ne20 % 32 == 0
+ne12 <= INT16_MAX && r2 <= INT16_MAX && r3 <= INT16_MAX
+op->src[1]->ne[2] <= INT16_MAX && op->src[1]->ne[3] <= INT16_MAX
+_short
+not implemented
+ne12 <= INT16_MAX && ne13 <= INT16_MAX
+asc
+desc
+flash_attn_ext_pad
+flash_attn_ext_blk
+flash_attn_ext
+flash_attn_ext_vec
+kernel_flash_attn_ext_vec_reduce
+kernel_group_norm_f32
+op->src[1]->ne[0]*4 >= op->src[0]->ne[2]
+_tiled
+op->src[0]->type == op->src[1]->type
+!tensor->view_src
+dst
+ne00 <= nth*nth
+q->ne[0] == OP_LIGHTNING_INDEXER_DK
+q->ne[1] == OP_LIGHTNING_INDEXER_NH
+mixes->ne[0] == 24
+op->ne[0] == 4 && op->ne[1] == 4
+x->ne[1] == 4
+residual->ne[1] == 4
+src3
+src4
+src5
+src6
+ne00 == ne10
+ne13 % ne03 == 0
+unsupported ne11
+smem <= props_dev->max_theadgroup_memory_size
+ne00 >= nsg*nr0
+ne00 % 4 == 0
+op->src[1]->type == op->src[2]->type
+ne11 == ne21
+ne12 == ne22
+ne01 < 65536
+nblocks1_64 <= INT32_MAX
+nblocks2_64 <= INT32_MAX
+nqptg <= 32
+nqptg == 1 || nqptg == 2 || nqptg == 4
+ne10 >= ne20
+ne01*ne02*ne03 == ne1*ne2*ne3
+(uint64_t)ne1*ne2*ne3 <= (1u << 31)
+ne10 % ne02 == 0
+ne10 >= ne02
+(noop)
+unsupported op
+(concurrent)
+gdb
+set style enabled on
+bt -frame-info source-and-location
+detach
+quit
+unknown allocation error
+invalid alignment value
+insufficient memory
+ctx->mem_buffer != NULL
+a->ne[0] <= INT32_MAX
+a->type == b->type
+a->ne[d] == b->ne[d]
+b->ne[3] == 1
+axis0 != axis1
+axis0 != axis2
+axis0 != axis3
+axis1 != axis2
+axis1 != axis3
+axis2 != axis3
+a->ne[2] == b->ne[1]
+a->ne[3] == b->ne[2]
+a->ne[2] == b->ne[2]
+n_offs >= 0
+b->ne[1] == a->ne[1]
+(!is_2D || OH > 0) && "b too small compared to a"
+(OW > 0) && "b too small compared to a"
+s0 > 0
+oc > 0
+p0 >= 0
+K_OC == K * oc
+K > 0 && T_out > 0
+q->ne[3] == k->ne[3]
+q->ne[3] == v->ne[3]
+q->ne[2] % mask->ne[2] == 0
+q->ne[3] % mask->ne[3] == 0
+K >= 1
+n_iter > 0
+scale->ne[0] >= 3
+base->ne[0] == hc_mix_dim
+residual->ne[0] == n_embd
+residual->ne[2] == n_tokens
+post->ne[0] == hc
+post->ne[1] == n_tokens
+comb->ne[0] == hc
+comb->ne[1] == hc
+comb->ne[2] == n_tokens
+cgraph->n_nodes + i >= 0
+i < cgraph->n_nodes
+q4_0
+q4_1
+DEPRECATED
+q5_0
+q5_1
+q8_0
+q8_1
+q2_K
+q3_K
+q4_K
+q5_K
+q6_K
+q8_K
+iq2_xxs
+iq2_xs
+iq3_xxs
+iq1_s
+iq4_nl
+iq3_s
+iq2_s
+iq4_xs
+i16
+i32
+i64
+iq1_m
+TYPE_Q4_0_4_4 REMOVED, use Q4_0 with runtime repacking
+TYPE_Q4_0_4_8 REMOVED, use Q4_0 with runtime repacking
+TYPE_Q4_0_8_8 REMOVED, use Q4_0 with runtime repacking
+tq1_0
+tq2_0
+TYPE_IQ4_NL_4_4 REMOVED, use IQ4_NL with runtime repacking
+TYPE_IQ4_NL_4_8 REMOVED, use IQ4_NL with runtime repacking
+TYPE_IQ4_NL_8_8 REMOVED, use IQ4_NL with runtime repacking
+mxfp4
+nvfp4
+q1_0
+q2_0
+DUP
+ADD_ID
+SUB
+MUL
+DIV
+SQR
+SQRT
+SIN
+COS
+SUM
+SUM_ROWS
+CUMSUM
+MEAN
+ARGMAX
+COUNT_EQUAL
+REPEAT
+REPEAT_BACK
+CONCAT
+SILU_BACK
+NORM
+RMS_NORM
+RMS_NORM_BACK
+GROUP_NORM
+L2_NORM
+MUL_MAT
+MUL_MAT_ID
+OUT_PROD
+SCALE
+SET
+CPY
+CONT
+RESHAPE
+VIEW
+PERMUTE
+TRANSPOSE
+GET_ROWS
+GET_ROWS_BACK
+SET_ROWS
+DIAG
+DIAG_MASK_INF
+DIAG_MASK_ZERO
+SOFT_MAX
+SOFT_MAX_BACK
+ROPE
+ROPE_BACK
+CLAMP
+CONV_TRANSPOSE_1D
+IM2COL
+IM2COL_BACK
+IM2COL_3D
+COL2IM_1D
+CONV_2D
+CONV_3D
+CONV_2D_DW
+CONV_TRANSPOSE_2D
+POOL_1D
+POOL_2D
+POOL_2D_BACK
+UPSCALE
+PAD
+PAD_REFLECT_1D
+ROLL
+ARANGE
+TIMESTEP_EMBEDDING
+ARGSORT
+TOP_K
+LEAKY_RELU
+TRI
+FILL
+FLASH_ATTN_EXT
+FLASH_ATTN_BACK
+SSM_CONV
+SSM_SCAN
+WIN_PART
+WIN_UNPART
+GET_REL_POS
+ADD_REL_POS
+RWKV_WKV6
+GATED_LINEAR_ATTN
+RWKV_WKV7
+SOLVE_TRI
+GATED_DELTA_NET
+LIGHTNING_INDEXER
+DSV4_HC_COMB
+DSV4_HC_PRE
+DSV4_HC_POST
+UNARY
+MAP_CUSTOM1
+MAP_CUSTOM2
+MAP_CUSTOM3
+CUSTOM
+CROSS_ENTROPY_LOSS
+CROSS_ENTROPY_LOSS_BACK
+OPT_STEP_ADAMW
+OPT_STEP_SGD
+GLU
+ABS
+SGN
+NEG
+STEP
+TANH
+ELU
+RELU
+SIGMOID
+GELU
+GELU_QUICK
+SILU
+HARDSWISH
+HARDSIGMOID
+EXP
+EXPM1
+SOFTPLUS
+GELU_ERF
+XIELU
+FLOOR
+CEIL
+ROUND
+TRUNC
+REGLU
+GEGLU
+SWIGLU
+SWIGLU_OAI
+GEGLU_ERF
+GEGLU_QUICK
+SWIGLU_CLAMP
+obj_new
+tensor != NULL
+mask->ne[0] == a->ne[0]
+mask->ne[1] >= a->ne[1]
+a->ne[2]%mask->ne[2] == 0
+a->ne[3]%mask->ne[3] == 0
+(mode & 1) == 0 && "mode & 1 == 1 is no longer supported"
+a->ne[2] * 4 == b->ne[0]
+a->ne[2] == b->ne[0]
+c->ne[0] >= n_dims / 2
+cgraph->nodes[cgraph->n_nodes - 1] == tensor
+cgraph->n_leafs < cgraph->size
+cgraph->n_nodes < cgraph->size
+not enough space in the buffer
+galloc != NULL
+galloc->bufts != NULL
+galloc->buffers != NULL
+galloc->buf_tallocs != NULL
+galloc->hash_set.keys != NULL
+galloc->hash_values != NULL
+galloc->node_allocs != NULL
+galloc->leaf_allocs != NULL
+buffer_id >= 0
+parent_size >= node_size
+chunk->n_free_blocks < MAX_FREE_BLOCKS && "out of free blocks"
+graph allocation: failed to reserve memory
+!buffers
+alloc_tensor_range
+buft
+buffer
+base != NULL && "backend buffer base cannot be NULL"
+backend
+tensor
+tensor->data != NULL && "tensor not allocated"
+buf != NULL && "tensor buffer not set"
+backend->iface.event_record != NULL
+event->device->iface.event_synchronize
+backend->iface.event_wait != NULL
+device
+reg
+ctx->buffers != NULL
+*cur_backend_id != -1
+node_backend_id != -1
+sched->splits != NULL
+src_backend_id != -1
+sched->graph.nodes != NULL
+sched->graph.leafs != NULL
+n_dep_nodes_added == n_dep_nodes
+n_backends > 0
+sched
+(int)sched->hash_set.size >= graph->n_nodes + graph->n_leafs
+!sched->is_alloc
+tensor->buffer == NULL
+tensor->view_src != NULL
+tensor->view_src->buffer != NULL
+tensor->view_src->data != NULL
+tensor->data == NULL
+tensor->view_src == NULL
+failed to grow graph inputs container
+failed to grow split inputs container
+%zuM
+%zuK
+id >= 0 && id < n_expert
+CPU_Mapped
+MIRRORED
+PARTIAL
+meta_buf_ctx->bufs[i]
+split_state.nr[0] != 0
+tensor->ne[3] == 1
+tensor->ne[2] == 1
+offset % row_stride == 0
+size % row_stride == 0
+row_start + row_count <= tensor->ne[1]
+row_start + row_count <= tensor->ne[2]
+offset % chunk_size_full == 0
+size % chunk_size_full == 0
+value == 0
+split_state.n_segments == 1
+, {
+ne_sum == tensor->ne[ret.axis]
+ret.n_segments == 1
+ret.nr[0] == 1
+!first_src_split_by_axis
+concat_axis != src_ss[1].axis
+concat_axis != src_ss[0].axis
+src_ss[0].n_segments == 1
+src_ss[0].nr[0] == 1
+view of permuted tensor not implemented
+src_ss[0].n_segments == 1 || src_ss[0].nr[0] == 1
+tensor->op_params[2*src_ss[0].axis + 0] == 0
+tensor->op_params[2*src_ss[0].axis + 1] == 0
+kv_split || kv_mirrored
+index < buf_ctx->bufs.size()
+offset_data*row_count == size
+offset_j == chunk_size_full
+offset % sizeof(float) == 0
+size % sizeof(float) == 0
+split_state.n_segments <= 16
+multi buffers are not supported by the meta backend
+tensor->ne[split_dim] != 0
+index < meta_buft_ctx->simple_bufts.size()
+offset == 0
+n_per_row%QK_K == 0
+k%QK4_NL == 0
+n%QK_K == 0
+scale >= 0
+num_neighbors > 0
+grid_index >= 0
+u16
+u32
+str
+arr
+u64
+ctx->kv[key_id].data.size() % type_size == 0
+ctx->kv[key_id].get_ne() == 1
+int64_t(ctx->kv.size()) == n_kv
+general.alignment
+int64_t(ctx->info.size()) == n_tensors
+total_nread <= nbytes_remain
+!key.empty()
+len > 0
+is_array || ne == 1
+data.size() % type_size == 0
+data.size() >= (i+1)*type_size
+unimplemented code!!!
+GenRelocateCodeAndBranchStatic
+b %p=>%p
+unreachable code!!!
+link_confused_instructions
+Toro
+Krixi
+Zephys
+Gildur
+Veera
+Kahlii
+Violet
+Yorn
+Chaugnar
+Omega
+Jinna
+Butterfly
+Ormarr
+Alice
+Mganga
+Mina
+Marja
+Maloch
+Ignis
+Arduin
+Azzen'ka
+Lữ Bố
+Airi
+Murad
+Hayate
+Valhein
+Skud
+Thane
+Ilumia
+Paine
+Kil'Groth
+SuperMan
+Lauriel
+Natalya
+Taara
+Zill
+Preyta
+Xeniel
+Nakroth
+Kaine
+Yena
+Aleister
+Raz
+Dolia
+Kriknak
+Ryoma
+Athur
+Lumburr
+Slimz
+Moren
+Cresh
+Fennik
+Stuart
+Grakk
+Lindis
+Max
+Helen
+Teemee
+Arum
+Krizzix
+Tulen
+Rouie
+Celica
+Amily
+Wiro
+Enzo
+Elsu
+Eland'orr
+Charlotte
+Tel'Annas
+Astrid
+Zuka
+Wonder Woman
+Baldum
+Omen
+The Flash
+Wisp
+Y'bneth
+Liliana
+Ata
+Rourke
+Zata
+Roxie
+Richter
+Quillen
+Annette
+Veres
+Florentino
+Errol
+D'Arcy
+Capheny
+Zip
+Ishar
+Sephera
+Volkath
+Dirak
+Keera
+Thorne
+Laville
+Dextra
+Sinestrea
+Aoi
+Allain
+Iggy
+Lorion
+Bright
+Bonnie
+Tachi
+Aya
+Yan
+Yue
+Terri
+Bijan
+Erin
+Ming
+Biron
+Bolt Baron
+Rối Athur
+Rối Tel'Annas
+Billow
+Cấp Cứu
+Trừng Trị
+Thanh Tẩy
+Gầm Thét
+Cấm Trụ
+Tốc Biến
+Heino
+Goverra
+Viện Binh
+Edras
+Dyadia
+Flowborn
+Tamyn
+Unknown Hero
+g_playerName
+g_prefixName
+Prime Antiban
+PRIME
+AimModeState
+CameraState
+DroneState
+CustomX
+CustomY
+ScaleBT
+AutoBPHpState
+AutoBSHpState
+AutoBanDoHPState
+AutoBanDoHP_Threshold
+MapHackState
+MapHack2State
+ShowSkillCDState
+UnlockskinState
+ChoikinState
+ESPModeState
+ESPModev2State
+DevModeState
+ESPEnableState
+StreamerModeState
+PlayerHpState
+PlayerDistanceState
+showMinimapState
+PlayerLineState
+PlayerBoxState
+PlayerTalentState
+RecallESPState
+DrawiconState
+hiencooldownsState
+PlayerNameState
+PlayerAlertState
+showMonsterHpState
+showMinimapMonState
+VipMonState
+AlertMonsState
+EspMonsterState
+CustomIconBTState
+IgnoreInvisibleState
+IgnoreInvisibleMonState
+SliderCameraState
+unlocknutState
+unlockthongbaoState
+unlockskinlinhState
+UnlockPKState
+lockcamState
+UnlockEVOState
+FixShowSkinState
+FixShowSkinV2State
+AutoClearCacheState
+ANICONState
+NutLogState
+HidePopupState
+FakeIOS26StateKey
+FakeIOSState
+VietnameseState
+EnglishState
+LangIndex
+kChangeNameState
+ChanTaiTaiNguyenState
+SidebarExpandedState
+BoQuaTanThu
+ShowHistoryState
+ShowBoTroState
+ShowRankState
+ShowNameState
+selectedValue
+selectedValue2
+selectedValue5
+NameMode
+heroid2
+skinid2
+KillMode
+MinionsID
+LegacySentinelRemapped
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+https://lienquan.garena.vn/wp-content/uploads/2024/07/QRCode.png
+AvenirNext-Bold
+title
+summary
+content
+date
+UnityFramework
+Kiếm Ngắn
+Shortsword
+Dagger
+Gloves
+Bloodied Club
+Chuỳ Xích
+Chainhammer
+Spellbook
+Nhẫn Lapis
+Lapis Ring
+Magic Necklace
+Ancient Tome
+Enchanted Ring
+Nhẫn Hồng Ngọc
+Light Armor
+Gladiator's Gauntlets
+Talisman of Strength
+Necklace of Vitality
+Boots
+Hunter's Crossbow
+Crystal of Virtue
+Longsword
+Chuỳ Cổ
+Ancient Club
+Shuriken
+Astrid's Spear
+Dart
+Bloodied Shuriken
+Huyết Cung
+Bloodied Bow
+Uriel's Brand
+Curse of Death
+Death's Sickle
+Bow of Slaughter
+Skywing
+Solar Bow
+Sớ Ma Thuật
+Spooky Mask
+Elemental Sword
+Phoenix Tear
+Virtue's Bracelet
+Bloodied Talisman
+Staff of Nuul
+Virtue's Necklace
+Astrolabe
+Evil Secrets
+Tome of the Reaper
+Carano Academy's Oath
+Mail of Pain
+Tim Incubus
+Incubus Heart
+Girdle of Ra
+Platinum Gauntlets
+Knight's Plate
+Greaves
+Hercules Thịnh Nộ
+Hercules' Madness
+Shield of the Lost
+Sonic Boots
+Gilded Greaves
+Enchanted Kicks
+Flashy Boots
+War Boots
+Hermes' Select
+Stalking Staff
+Rìu Gnoll
+Mr. Stabby
+Gnoll Cleaver
+Cung Gió Lốc
+Windwhisper
+Earth Crystal
+Fire Crystal
+Spear of Longinus
+Kiếm Fafnir
+Fafnir's Talon
+Claves Sancti
+Kiếm Muramasa
+Muramasa
+Quỷ Kiếm
+The Beast
+Phức Hợp Kiếm
+Omni Arms
+Slikk's Sting
+Nanh Fenrir
+Fenrir's Tooth
+Blitz Blade
+Devil's Handshake
+Rankbreaker
+Frostlock
+Diệt Thần Cung
+Dawnbreaker
+Hecate's Diadem
+Orb of the Magi
+Rhea's Blessing
+Thập Tự Kiếm
+Apocalypse
+Frosty's Revenge
+Berith's Agony
+Soaring Aura
+Holy of Holies
+Arctic Orb
+Diadem of Frost
+Mantle of Ra
+The Aegis
+Gaia's Standard
+Medallion of Troy
+Ancestral Glory
+Frost Cape
+Amulet of Longevity
+Nham Thuẫn
+Rock Shield
+Loki's Curse
+Rìu Leviathan
+Leviathan
+Kiếm Truy Hồn
+Soulreader
+Scorching Wind
+Earth: Shield
+Earth: Vision
+Earth: Speed
+Earth: Purify
+Earth: Heal
+Fire: Shield
+Fire: Vision
+Fire: Speed
+Fire: Purify
+Fire: Heal
+Blade of Eternity
+Death Sickle
+The Diminisher
+Hercules’ Madness
+Eclipsing Bow
+Carano’s Vow
+isEnabled
+selectedIndices
+Bổ Trợ
+EQUIP_SWAP
+##hitbox
+##d
+ItemSelectPopup
+Gỡ bỏ
+Select 1 item to sell on low HP:
+Guide
+Low HP - Item sold
+HP - Bought new item
+Tiếp Theo : Hercules Thịnh Nộ
+Project_d.dll
+Kyrios.Actor
+ValueLinkerComponent
+get_actorMgcDefPTTotal
+593_machao/skill/s1b2
+593_machao/skill/s2b1
+AccountManager
+Assets.Scripts.GameSystem
+CSettingsSys
+onConfirmLogout
+Init
+onOpenSetting
+UpdateNormalTextState
+OnEnterLobbyState
+CRoleInfo
+IsHaveHeroSkin
+Project.Plugins_d.dll
+NucleusDrive.Statistics
+BattleStatistic
+GenerateMultiGameOverMsg
+CreateReportData
+Frameworks/UnityFramework.framework/UnityFramework
+bell.fill
+ComboDataLoaderFetchFailed
+ComboDataLoaderFetchSuccess
+ComboDataLoaderProgress
+ComboDataLoaderImageLoaded
+Documents
+Extra
+Resources
+beetalk_session.db
+Library
+Preferences
+tmp
+titleTextColor
+checkmark
+pulsingTitleLabelAnimation
+opacity
+checkmark.circle.fill
+Loading in background
+Ready to play
+Downloading critical resources
+Mod Full Skin SSS
+Fix Match History Skin
+Unlock Full Skin
+Not Show Mod Skin In Match History
+Safe When Enemy Checks Match History
+Delete Mod Skin Data
+progress
+retryCount
+Err
+xmark.circle.fill
+type
+index
+value
+texture
+uiImage
+isSkinIcon
+skinIconTexture
+kill
+hero
+equip
+minion
+##btn
+Elandor S2 Indicator
+S2 Skill Indicator
+##elandorind
+Hayate Auto Macro
+Use Item While Ulting
+##hayateitem
+EP Warning
+##hayatemana
+Auto Bổ Trợ Khi Ulti
+Auto Talent Ulting
+##autohayate
+Zata Combo Selector
+Combo 3
+Combo 5
+Combo Truy Kích
+zataComboType
+Thorne Bullet Combo
+Combo ON
+Combo OFF
+Kriknak Combo
+COMBO 1
+NÚT COMBO 1
+COMBO 2
+NÚT COMBO 2
+Memory
+Document
+Advance
+Bonus
+Save Account
+Save List
+Spells
+Hero Macros
+Auto Buy Sell
+Sell
+##item
+MenuMain
+Close
+Notification
+Content
+##Exit
+##Notif
+PageContent
+Go to ESP Tab
+Manage ESP Drawing
+Map Hack
+Hiển Thị Tầm Nhìn
+Show Vision
+More
+Basic Features
+Default Name
+Original Name
+Name CoolDowns Style 1
+Name CoolDowns Style 2
+Name According to Hero
+Optional Name
+Just Change Yourself
+Ví dụ : Bổ Trợ | c1 | c2 | c3
+Ví dụ : Tốc biến | c1 | c2 | c3
+Keep default name
+Show original name
+Ví dụ : Bổ Trợ | S1 | S2 | S3
+Ví dụ : Tốc biến | S1 | S2 | S3
+Name based on hero
+Enter custom name
+Only change your own name
+##Ten hien thi
+ESP MODE
+No Dev Mode needed
+MAP MODE - BETA
+MAP MODE ANTI REPORT
+Chống tố bằng tầm nhìn minimap
+Vision-based anti-report
+Using ESP MODE
+##GameMode
+Setting
+Enable Fix Mod History
+Click to enanble UnlockSkin
+##ToggleSkin
+##cam
+CAMERA
+CAO
+HEIGHT
+AutoSkill
+Mod Button,Kill
+Mod
+Aim
+Aimbot
+Allow drawing on screen
+Enable ESP
+Settings
+Ẩn Chụp
+Hide Rec
+Player
+Name
+Line
+Hộp
+Box
+Alert
+Minimap
+Bổ trợ
+Talent
+Icon
+Cooldown V1
+Biến về
+Recall
+Số HP
+Distance
+Monster / Minion
+Draw Mons
+Sort Mons
+Khi có tầm nhìn
+Ignore Enem
+Ignore Mons
+Tùy Chỉnh Icon Bổ Trợ
+Custom Icon
+##CustomX
+POSITION
+NGANG
+HORIZONTAL
+##CustomY
+DỌC
+VERTICAL
+##ScaleBT
+SIZE
+ICON
+BACK TO ESP PAGE
+Return to ESP adjustment page
+Draw hero skill range indicator
+Skill Range Measure
+DrawRangeSkill
+Measure extra distance with Flicker
+Flicker Measure
+JustFlicker
+MacroGuideBtn
+Auto Tulen
+Auto Ult
+Auto Yue
+Auto Skill
+Auto Elandor
+Auto Elandorr
+Predict S2
+Auto Thorne
+Auto Load Bullets
+Auto Zata
+Auto Fly Combo
+Auto Kriknak
+Combo Sau Khi Ulti
+Combo after Ult
+Auto Hayate
+Dùng Bổ Trợ Khi Ulti
+Talent while Ulting
+Auto Flo
+Auto Play
+Auto Flo V2
+nhặt hoa + combo + C2 + farm
+flower + combo + C2 + farm
+Auto Veera
+Combo 2-3-1-1 dồn dame
+Combo 2-3-1-1
+Zip Roll Line
+Draw ult roll line
+Auto Veres
+Ring passive to enemy
+Auto Sephera
+Ring C2 to enemy
+Auto Tamyn
+C3 on ground spear + basic attack to enemy
+Auto Edras
+Combo Thần: C1/C2/C3
+God combo: C1/C2/C3
+Auto Bijan
+Auto-drive (wall-avoid)
+##heroMacroScroll
+Execute
+##AutoBSHP
+BỔ TRỢ
+SUPPORT
+Auto Trừng Trị
+Auto Punish
+Chuẩn 99%
+99% Accuracy
+##imgPlace
+Nút Bùa
+Buff Button
+Dragon / Slayer Button
+Blue / Red Buff
+Dragon / Slayer
+Auto Sell
+Auto sell/buy equipment
+Check 6 Slot
+Check Full Slots
+Sell only when 6 slots full
+Swap Active Item
+Auto-swap after active use
+EquipListContainer
+Sell Button
+Nút nổi
+button
+Swap to Gilded Greaves
+Auto V2
+Auto Sell V2
+Advanced Equipment Swap
+TRIGGER SELL V2
+Auto sell when insufficient gold
+Lv 1
+Lv 2
+Lv 3
+Chú thích:
+Green: Keep - Skip
+Yellow: Filter inactive (No sell)
+Red: Sell
+ENABLE AUTO-SELL FOR TRIGGER V2
+Auto Sell HP
+Sell items when self HP below threshold
+AUTO SELL HP
+Sell items on low HP
+##AutoBanDoHP_HP
+HP %
+THRESHOLD
+Red: Will sell on low HP
+Gray: Won't sell
+ENABLE AUTO-SELL FOR TRIGGER HP
+Back to Auto Sell V2
+Return to Auto Sell V2 settings
+Dangerous | Should Limit Usage
+Aim Ver.1 Hook
+Perfect accuracy, hook-based, high detection risk
+Hard to detect, memory write hybrid (Recommended)
+##AimModeSelect
+Nút
+Floating Button
+Bật nhanh
+Quick Toggle
+Gần Nhất
+Lowest HP
+Lowest HP %
+Nearest Target
+Self choose Target
+Prioritize lowest HP target
+Prioritize lowest HP % target
+Prioritize nearest target
+Aim by flicking skill
+##TargetAim
+Disable
+Always On
+On Skill Use
+Tắt hiển thị chỉ thị
+Disable indicator
+Always show indicator
+Show on skill use only
+##EnemyAim
+LISTAIM
+AIM SUPPORT HERO LIST
+MOD NÚT
+BUTTON
+##NUT
+KILL NOTI
+##HA
+MOD LÍNH
+MINIONS
+##MINIONS
+Unlock Skin Accessories
+btn_mod_file
+MOD QUA FILE | LINK
+MOD VIA FILE | LINK
+Mod Qua File / Link
+Mod via File or Link
+clear_mod_file
+CLEAR MOD | RESET DATA
+Clear Mod / Delete Update (Resources)
+CLEAR SKIN MOD?
+CLEAR SKIN MOD
+FORCE UPDATE
+Cancel
+clear_cache_button
+CLEAR APP CACHE
+Clean up app cache data
+Test Full Skin Effects (Training Only)
+Test skin effects (Training mode only, no real match)
+Hide Mod Skin History - Lobby Crash (More Stable)
+Stable Version, Fully Hidden
+Hide Mod Skin History - No Lobby Crash
+Beta: Some accounts can't be hidden
+Nền Kính Mờ
+Glass Blur
+Blur game behind menu
+View Match History
+Check reports of other players
+SliderCamera
+Camera Slider
+Camera Xa
+Extended Camera Distance
+Nổ Thắng
+Insta-Win
+Destroy base instantly in Bot mode
+Nổ Thua
+Insta-Lose
+Destroy own base in Bot mode
+Skip Tutorial
+Reg Acc 0 Game
+Fresh account with 0 matches
+Block Down
+Stop down game resources
+Sell Balo
+Sell items for 1 Gold each
+Ẩn Banner
+Hide Banner
+Hide event pop-up ads
+##KiemTraToBtn
+Kiểm Tra Tố
+Complaint Log
+Important Note!
+No Cooldown
+BOT MODE ONLY
+Infinite Damage
+key_card
+Tuỳ chọn Key
+Key Options
+Copy Key
+Huỷ
+doc.on.clipboard.fill
+Expired_card
+EXPIRED
+ACCOUNT CENTER
+Manage and Save Over 1000+ Accounts
+English
+Tiếng Việt
+##mode_combo
+##LogoutBtn
+LOG OUT CURRENT ACCOUNT
+Hide Menu Icon
+Triple-tap with 3 fingers to show
+Ẩn Khi Quay / Chụp
+Streamer Mode
+Hide menu during screen recording
+Add Current Acc
+Enter Acc Name
+Tiếp tục
+Continue
+Ghi chú
+Note
+Switch Account
+Clear All
+Confirm Delete All Accounts
+Confirm
+Tìm kiếm
+Search
+Search by Account Name
+Enter Account Name
+Tìm
+Find
+Clear
+AccountListTableWrap
+AccountListTable1
+STT
+No.
+Account
+Ban Date
+Ghi Chú
+Login
+Sửa
+Edit
+Chuyển
+Move
+Del
+Switch
+Switch to Acc
+Confirm Delete
+Delete All Account ?
+Tìm username
+Search Username
+Case-insensitive search
+Nhập từ khóa username
+Enter username keyword
+AccountScroll
+AccountTable
+ACCOUNT
+MẬT KHẨU
+PASSWORD
+GHI CHÚ
+NOTE
+SỬA
+EDIT
+COPY
+DEL
+Copy
+Copied Account
+NotifList
+No notifications.
+##cardClick
+See More
+NotifDetailOverlay
+closeBtn
+ContentScroll
+##TogGlobal
+##extra-popup-overlay
+Show CD
+Hiển Thị T.Gian Hồi
+Show Skill Cooldown
+Show History
+Hiển Thị Lịch Sử
+Hiện Bổ Trợ
+Show Buff
+Hiển Thị Bổ Trợ
+Show Bổ Trợ
+Hiện Rank
+Show Rank
+Hiển Thị Rank
+Show Name
+##macro-guide-popup-overlay
+HERO MACRO GUIDES
+Ẩn##closeMacroGuide
+##macro_guide_scroll
+Auto Eland'orr
+Auto Florentino
+Superman
+##bug-skill-guide-popup-overlay
+BUG SKILL RANGE GUIDE
+Ẩn##closeBugGuide
+##bug_skill_guide_scroll
++2.0m
++0.7m
++1.3m
++0.75m
++1.09m
++0.9m
++0.88m
++0.8m
++0.618m
++0.6m
++0.58m
++0.52m
++0.5m
++0.48m
++0.44m
++0.42m
+Cresht
++0.41m
++0.4m
++0.36m
+##overlay-input
+##overlay-dismiss
+OffsetCoBan Debug
+Antiban[9] - Antiban[20]
+##antiban_tbl
+Index
+Label
+VA (abs)
+RVA
+NULL
+ModSkin[30]
+[1]  IsCanUseSkin
+[2]  GetHeroWearSkinId
+[4]  OnClickSelectHeroSkin
+[15] GetSkin
+[16] GetHeroSkin
+[28] ConvertServerHeroInfo
+[29] GetActorSkinID
+ModSkin[14]
+##modskin_tbl
+SELECT MOD TYPE
+MOD SKIN QUA LINK
+MOD SKIN VIA LINK
+MOD SKIN QUA FILE
+MOD SKIN VIA FILE
+MOD LOBBY VIDEO
+LQM Lobby Mod
+Mod Ngay
+Mod Now
+Reset
+Kiểm tra
+Count
+LOG
+AIM
+MERBijanBarCenter
+person.crop.circle.fill
+person.crop.circle
+Bùa
+Buff
+Drag/Slay
+BUY
+Combo 1
+Combo 2
+Krik C1
+Krik C2
+Frameworks/UnityFramework.framework
+global-metadata
+dat
+Data/Managed/Metadata
+LActorRoot
+ActionManager
+520_veres/skill/
+527_sephera/skill/
+Action
+520_veres/skill/p5
+527_sephera/skill/s2b0
+note
+banTime
+lastLogin
+AccountList_V2
+Trang Chủ
+Vẽ ESP
+Tools
+Sửa ESP
+Chuyển ESP MODE ?
+Chuyển MAP MODE ?
+Delay
+BUFF
+__lang_labels__
+exclamationmark.triangle.fill
+strokeEnd
+edgeProgress
+_ModernUINotifyTapTarget
+v@:@
+Tim
+Vang
+Xanh
+Main Tab
+ESP Draw
+Account Center
+Setting ESP
+Music
+##mseek
+##mshuf
+##mprev
+##mplay
+##mnext
+##mrep
+##mvol
+My Music
+##mreload
+##mlistarea
+##dragscroll_vel
+Key License | Copy
+##card
+username
+password
+vi_VN
+@"UIButton"32@?0@"NSString"8@"UIColor"16@"UIColor"24
+Xong
+compact
+d16@?0@"<UISheetPresentationControllerDetentResolutionContext>"8
+dd/MM/yy HH:mm
+@"UIViewController"8@?0
+vd: user|pass
+http
+User-Agent
+image/png,image/jpeg,image/*;q=0.9,*/*;q=0.8
+Accept
+application/json
+killOptions
+killMode
+data
+skinIcon
+image
+heroOptions
+skinId
+url
+equipOptions
+equipId
+minionsOptions
+subtitle
+minionId
+excludedSkins
+heroId
+ComboDataLoader.imageQueue
+equip_
+[ComboDataLoader] All image downloads completed.
+[ComboDataLoader] All retries exhausted, giving up
+com.balabolocheats.combodata.sync
+ComboImageCacheV2
+png
+MER.EightHeroes438.Settings
+q24@?0@"UIControl"8@"UIControl"16
+switch
+segment
+MERBijanPickerCenter163
+aiming
+slot
+inCancelArea
+battle
+heroID
+alive
+ultimateReady
+targets
+actorID
+trackingAvailable
+originRaw
+positionRaw
+Transform
+originViewRaw
+ultimateID322
+dragRay322
+visible
+time
+lastCombo
+tail
+sampleIntervalSeconds
+SkillControlIndicator
+visibilityAgreesVisible
+inputYaw
+ownerActor361
+ownerBase361
+target
+MER.Florentino.PickerCompact276
+MER.Florentino.PickerCenter276
+farm208
+q24@?0@"NSDictionary"8@"NSDictionary"16
+chevron.right
+chevron.left
+MER.Florentino.FarmFocus380
+stale_target_owner
+native_c2_or_owner_unavailable
+target_pair_or_c2_range
+prepared
+native_down_accepted
+native_down_rejected
+c2_touch_geometry_unavailable395
+C2 Florentino
+down_not_dispatched395
+battle_ui_owner_changed395
+stop_casts_keep_release_debt395
+owner_changed_or_dead395
+mapProbe
+navmeshSnapshot
+status
+navmesh_snapshot_read
+tiles
+vertices
+triangles
+nodeFlags
+combo_disabled389
+aim_toggle_changed
+input_locked
+cooldownConfirmations
+target_changed
+reset_chase
+unavailable
+different_mode389
+Cancel 2
+Cancel Animation
+MER.Florentino.FarmFocusCenter380
+busy
+pendingC2
+FightForm
+OLDSYS_CUIFormScript
+farmActive208
+heroPriority264
+down_not_dispatched389
+CSkillButtonManager
+canRequest
+state
+disableCount
+forceDisableCount
+cdReadyRaw
+fresh_target_pair_unavailable378
+same_farm_target_native_range_valid378
+farm_target_or_native_range_changed378
+checking_retry_owner_and_input378
+farm_video2_retry_dispatched378
+inactive_or_not_florentino
+disabled389
+inactive_battle389
+c1Release389
+debt394
+c1TouchSerial394
+manualC1Touch394
+touchZoneKnown394
+movementYields394
+aimAgeMs394
+owned
+pairFinished
+attempts
+armed
+inputLockKnown
+inputLocked
+lockedWaits
+cancelUpPairs
+c1CancelUp389
+reason
+release371
+flow369
+beginCalls
+acceptedC2
+callbacksInC2Lease
+directionApplied
+c2Reason
+adaptive
+adaptive368
+video367
+active
+taps
+down
+pickedDuringTaps
+c2Observed372
+armReason373
+lateBound373
+flowerRestores373
+retryYields373
+freshPassive374
+nativeReadyHandoffs374
+returnUntil374
+returnExpired374
+nextNativeReach375
+routeCandidates375
+routeRejected375
+routeReason375
+recoveryUntil376
+recoveryActive376
+recoveryExpired376
+firstSteered377
+emptyCycles378
+farmRetryAccepted378
+farmRetryReason378
+firstSteerDelayMs377
+c2DirectionReason373
+steeredAt372
+pickedAt372
+progressAt372
+completed
+aborted
+flower
+castAt
+directions
+enabled
+waitingForHero
+battle_ui_owner_changed394
+auto_c1_debt394
+manual_movement389
+manual_or_dodge389
+source
+Flo Cancel
+owned_c2_release_recovery371
+battle_ui_owner_changed389
+physical_input_takeover389
+BulletWrapper
+validated_recent_flower373
+maxHP
+slotRead
+skillID
+native_attack_rejected
+no_live_flower375
+committed_flower375
+nearest_clear_next_native_passive_range375
+path_or_next_passive_range_rejected375
+attackCooldownMs
+c2SentAt246
+no_ground_flowers_resume_basic378
+next_native_a4_handoff374
+native_passive_ready_handoff374
+native_passive_ready_target_out_of_range374
+native_or_flower_progress_missing372
+different_mode
+kind
+florentino_flower185
+stability270
+targetDeferred
+flowerDeferred
+build
+ProfileEnemy438
+manualC1357
+latest
+samples
+comboHistory
+MER.Florentino.ComboMode246
+MER.Florentino.AimC1264
+MER.Florentino.Teamfight266
+MER.Florentino.Continuation271
+MER.Florentino.TargetPicker276
+MER.Florentino.AimRay361
+MER.Florentino.ShowFarmHero382
+MER.Florentino.EnableAll286
+MER.Florentino.Recommended438
+MER.EdrasPicker406.Position
+chevron.left.circle.fill
+distanceRaw
+MER.Edras.TargetPicker406
+MER.Edras.TargetPicker.Fold429
+q24@?0@"NSNumber"8@"NSNumber"16
+lock.fill
+off
+physical_c2_takeover
+unknown_touch_takeover
+begin
+end_or_cancel
+cancel
+burst
+family
+cdrRaw
+event
+sent
+confirmed
+pair404
+lastPrimary404
+decision404
+skills404
+skills
+phase407
+basicEdge407
+basicObserved407
+passiveReduced410
+passiveMask410
+passiveExtraMs410
+MER.Edras.Mode425.Position
+report_snapshot
+read
+rangeRaw
+disabled
+forced
+ProfileEnemy426
+trigger
+hold_basic_attack
+recentTouches401
+touchKindLegend401
+basic_attack
+manual_skill_or_unknown_geometry
+other
+rectsKnown
+rectRead
+rectSlotOrder
+basicTouches
+manualSkillTouches
+logicCDRRaw
+viewCDRRaw
+cdrThresholdRaw
+pending
+leaseActive
+releaseAttempts
+confirmedCooldownOrForm
+failures
+events
+bridge
+policy
+native_confirmed_god_rotation416
+godFamily
+autoC4
+lastPrimary
+pairMask
+observedInChain
+c3InChain
+decision
+pendingSlot
+pollMsWhileHeld
+cancel404
+shorter_guarded_c2_drag_candidate
+c2HoldMs
+firstMoveMs
+lastMoveMs
+leaseMs
+recoveryStartsMs
+previousHoldMs
+deviceValidated
+cooldownWrites
+timing414
+c2DragHoldMs
+postC3WindowMs
+postC3Until
+handoffArmed
+earlyRequests
+confirmedRequests
+unconfirmedRequests
+pendingEarly
+one_native_ui_request_after_c3_no_force_cd_or_action_change
+timing411
+observe_native_cooldown_step_after_basic_start_with_bounded_wait
+reductionObserved
+primed
+basicStartedAt
+impactWindowMs
+minimumExtraDropMs
+nativeReductions
+unconfirmedFallbacks
+mask
+maxExtraDropMs
+last
+hitConfirmed
+passive410
+auto_c2_debt_until_native_aim_and_charge_clear_or_physical_c2_takeover
+c2ManualEpoch
+rectAgeMs
+maxRecoveries
+retainedIssues
+release412
+c2Drag409
+superseded_by_rotation416
+gapC3Selections
+gapC3Confirmed
+pendingGapC3
+skipBasic
+selection413
+retain_post_pair_c3_until_a_native_ready_candidate_exists
+retainedC3Waits
+c3ReadyAfterWait
+readyFallbacks
+waitingC3
+noCooldownOverride
+selection408
+tap_train_or_hold_basic
+tapGapMs
+lastActivity
+activeUntil
+pendingBurst
+lastActiveGate
+input405
+god_c1_c2_c3_round_robin_native_available_skip_unavailable
+cursor
+selected
+selections
+unavailableSkips
+readyBasicHandoffs
+sourceModuleSHA256
+fullAPKTimingPort
+rotation416
+auto_lock_reacquire_visible_in_range_after750ms_manual_lock_preserved
+autoReacquired
+unavailableSince
+lastScan
+target415
+two_failures_backoff800_1600_3200_4000ms_live_guards_required
+until
+round
+recovered
+retry418
+required
+minimumRaw
+at_least30percent_and_native_ready_no_cooldown_writes
+cdrGate420
+nativeSelection420
+flash423
+nativeCooldownConfirmed
+flash422
+effective
+FARM_PRIORITY
+HERO_PRIORITY
+requested
+automaticCrossCategoryFallback
+preferred_category_eligible_visible_in_range_else_other_category
+routing426
+farm_native_combo_range_separate_from_hero_chase20000
+guardRejectsOutOfRangeFarm
+farm424
+native_basic_when_no_skill_available_preserve_rotation
+started
+observed
+confirmation
+native_basic_cooldown_restart_not_hit
+filler421
+running
+starts
+stops
+stop
+tap_locked_portrait
+nativeSelection
+precise_common_attack_actor_with_physical_basic_intent
+control420
+moving
+commands
+noProgressStopSeconds
+rangeLimitRaw
+chase420
+preferredHero
+effectiveTarget
+fallback419
+allowed
+heroes_minions_monsters
+selection
+retain_lock_then_nearest_visible_in_range
+farmBasic
+stock_game_target_selection
+targets417
+revision
+manual
+nativeRevision
+nativeStatus
+keepLockOnMissingOrRange
+upAborted
+confirmationPolicy
+normal_up_and_native_cooldown_not_hit_confirmation
+target406
+formula
+C1-basic-C2-basic-C3; ready C3 fills post-basic primary cooldown gaps
+expectedSlot
+phase
+skillCycles
+basicCycles
+cycles
+timeouts
+basicArmed
+basicEdge
+basicObserved
+basicAttempts
+basicDeadline
+basicCooldown
+basicNormalUp
+native_common_cooldown_restart_after_skill_up_not_damage
+sequence407
+autoedras_debug.json
+aliveRead
+pairRead
+farm
+limitRaw
+inRange
+lost_target_low_hp_reacquired429
+complete
+farmRangeRaw
+previous
+life
+maySwitch
+rows
+session_changed_drop
+manual_c2_preserved
+native_slot_changed_yield
+native_aim_and_charge_settled
+cancel_recovery_before
+cancel_recovery_callback_sent
+cancel_recovery_native_gate_failed
+recovery_limit_native_still_aiming
+basicRangeRaw
+flashRangeRaw
+spellRead
+spellID
+cooldownMs
+nativeUsable
+basicReady
+basicOwed
+c2GapReady
+followReady
+ready
+retry_throttle
+flash_button_rect_unavailable
+manual_joystick_or_unavailable
+flash_indicator_unavailable
+aim_hook_unavailable
+native_press_rejected
+unknown
+nativeReason
+native_flash_down_accepted
+flash_gap_down422
+ActorLinker
+visibleValidated
+physicalBasicIntent
+pressSerial
+native_precise_enemy_hero
+no_valid_visible_precise_hero
+native_precise_target_started420
+flash_native_cooldown422
+target_mode_changed425
+target_changed_abandon_confirmation406
+form_changed_abandon_confirmation404
+new_tap_train_abandon_confirmation405
+manual_takeover_abandon_confirmation404
+post_c3_up_rejected_return_to_native_wait411
+native_up_aborted_not_combo_credit406
+native_cooldown_observed_chain404
+post_c3_request_unconfirmed_native_wait411
+native_cast_unconfirmed
+bounded_retry_after_failures418
+post_c3_native_ui_request411
+cooldown_filler_armed421
+retain_c3_opportunity408
+c3_ready_after_retained_wait408
+nativeReductionObserved
+cooldownMask
+extraDropMs
+basicAgeMs
+outcome
+native_cooldown_reduction_after_basic_start
+native_ready_after_basic_start416
+bounded_wait_without_reduction_confirmation
+native_passive_reduction410
+native_ready_basic_handoff416
+passive_unconfirmed_bounded_fallback410
+cooldown_filler_native_basic421
+basic_wait_timeout407
+basic_down_accepted407
+bridge_pair_finished_readback
+auto_c2_down_debt_armed
+MER.Edras.Mode425
+Flo
+autoflo_v2_debug.json
+Edr
+MERMenuSettings85
+slider
+String
+<[^>]*>|\[[0-9a-fA-F]{6,8}\]|\[-\]
+stuart
+airi
+aleister
+alice
+allain
+amily
+annette
+aoi
+arduin
+arthur
+arum
+astrid
+ata
+aya
+azzenka
+baldum
+bijan
+biron
+bonnie
+bright
+butterfly
+capheny
+celica
+charlotter
+chaugnar
+cresht
+darcy
+dextra
+dieuthuyen
+dirak
+dolia
+elandorr
+elsu
+enzo
+erin
+errol
+fennik
+florentino
+gildur
+grakk
+hayate
+helen
+iggy
+ignis
+ilumia
+ishar
+jinna
+kahlii
+kaine
+kerra
+kilgroth
+kriknak
+krixi
+krizzix
+lauriel
+laville
+liliana
+lindis
+lorion
+lubo
+lumburr
+maloch
+marja
+max
+mganga
+mina
+ming
+moren
+murad
+nakroth
+natalya
+ngokhong
+omar
+omega
+omen
+pain
+preyta
+quilen
+raz
+richter
+rouie
+rouke
+roxie
+ryoma
+sephera
+sinestrea
+skud
+slimz
+superman
+tachi
+tara
+teemee
+telannas
+terri
+thane
+theflash
+thorne
+toro
+trieuvan
+tulen
+valhein
+veres
+verra
+violet
+volkat
+wips
+wiro
+wonderwoman
+xeniel
+yan
+ybneth
+yena
+yorn
+yue
+zata
+zephys
+zill
+zuka
+en_US_POSIX
+taara
+veera
+volkath
+wisp
+wukong
+zanis
+CameraSystem
+Moba_Camera_Requirements
+Camera
+farmActive
+farmTargetRead
+flowerPath
+flowers
+pickupEvents
+attackPending
+attackSent
+attackAttempts
+attackRetry
+nativeAttack
+attackExpired
+attackConfirmed
+actionBridgeBusy
+c2Confirmed
+comboComparison
+cancel2
+comboMode
+attackReason
+steering281
+targetTransition267
+continuation271
+recovery265
+opening356
+c3FlowerSpawnHold364
+heroFlowerHoldC1
+farmUsefulFlowers
+fight340
+enemyID
+nativeMovableRaw
+movementPaused
+castPending
+c1CooldownMs
+c2CooldownMs
+c1Sent
+c1Unconfirmed
+c2QueueYielded
+c1RangeRaw
+attackRangeRaw
+eligible
+flowerScanKnown
+attackDown
+specialMovingRaw
+nearFlowerID
+bridgeFlowerID
+pickupGapActive
+postHitFlowerDirection
+basicReachable366
+pickupHitOwed
+pickupFollowUp
+c3CooldownMs
+chase
+cancelTrial
+a4AgeMs
+nativeA4AgeMs
+c2AgeMs
+c2PhaseAgeMs
+nativePhase
+SkillComponent
+SkillSlot
+fogFireBlock
+int
+float
+aimRaw
+visibilityKnown
+renderVisibilityKnown
+renderVisible
+focusID
+acquireRangeRaw
+retainRangeRaw
+retained
+snapshot_unavailable
+focusFarm380
+heroNearby
+heroPriorityRangeRaw
+actionable_native_c1_or_basic_range267
+heroPriorityPolicy
+enemy_hero_priority
+farm_disabled
+rejections342
+camp_unavailable_or_allied
+health_unavailable
+focusHP
+config_unavailable
+invincible_or_unknown
+not_rendered_or_unknown
+not_team_visible_or_unknown
+position_unavailable
+focusDistanceRaw
+outside_farm_range_or_invalid
+native_not_attackable_or_unknown364
+none
+focusReject
+configID
+nativeAttackable364
+majorObjective
+farmDistance208
+scanned342
+lists342
+candidateCount
+completeLists396
+heroFallback396
+live_farm_targets
+no_farm_target_use_heroes396
+no_eligible_live_farm_target
+idle
+invalid_owner_or_expired_dispatch373
+same_dispatch_already_consumed373
+previous_cycle_still_active373
+armed_at_native_c2_down373
+armed_wait_flower_binding373
+replaced395
+armed_before_down395
+callback_done_suspended395
+callback_done_wait_native_clear395
+auto_down_release_debt395
+inactive_wait_foreground395
+owner_or_time_changed395
+manual_c2_or_unknown_touch395
+different_skill_takeover395
+native_aim_released395
+recovery_attempts_exhausted395
+cancel_up_sent_wait_native395
+cancel_failure_budget_exhausted395
+cancel_preflight_failed395
+logic_route_unavailable
+obstacleQueriesVerified
+battle_bridge_unavailable
+bridge_project_battle
+frameworkRoute
+astar_unavailable
+wallDetectionVerified
+AstarPath
+astar_data_unavailable
+AstarData
+rasterizer_unavailable
+GraphNodeRasterizer
+rasterizerRaw
+Edge[]
+edgeCount
+edgeSnapshotConsistent
+edgeGeometry
+stable
+rasterizer_candidate_read
+map_changed
+LHostPlayer
+LPlayer
+host_player_unavailable
+host_actor_unavailable
+actor_mismatch
+PlayerMovement
+movement_unavailable
+accelerationRaw
+rotateSpeedRaw
+directionX
+directionY
+directionZ
+realDirectionX
+realDirectionY
+realDirectionZ
+joystickDegreeRaw
+movement
+MPathfinding
+navigation_unavailable
+pathObject
+navigation
+navigation_candidate_read
+route_changed
+tiles_unavailable
+RecastGraph
+graph_class_mismatch
+tile_grid_invalid
+NavmeshTile
+tile_class_mismatch
+tile_arrays_missing
+mesh_limits_invalid
+vertex_bounds_invalid
+triangle_index_invalid
+node_triangle_count_mismatch
+TriangleMeshNode
+node_unreadable
+tile_changed
+graph_changed
+tileXCount
+tileZCount
+vertexCount
+triangleCount
+pointer
+resolved
+class
+CHeroSelectBaseSystem
+selectStateRead
+selectStateRaw
+historyFlagRead
+historyFlagRaw
+CHeroSelectBanPickSystem
+stepRead
+stepRaw
+retiring_wait_original_callback394
+callback_owner_or_lease373
+indicator_owner_or_ui_state373
+native_target_pair_or_skill_read373
+zero_or_invalid_yaw373
+applied373
+rayRangeRaw361
+native_fallback_aim_not_hit_confirmation
+meaning
+last_direction_callback_not_hit_confirmation
+closeNativeLeadEnabled370
+version
+overlap
+nativeOverlapAim
+coordinateSource
+fresh_native_pair
+fresh_view_pair
+targetCurrentRaw
+ownViewDeltaRaw
+targetViewDeltaRaw
+lungeGuard
+overlapGuardRaw
+directCloseAimRaw
+closeBlockerOffsetsDisabled
+freshCastSnapshot
+closeLeadLimited
+valid
+predicted
+reasonCode
+pointRaw
+leadRaw
+flightSeconds
+edgeOffsetRaw
+estimatedBlockers
+blockerDataComplete
+bodyCount
+speedRawPerSecond
+speedSamples
+speedSource
+observed_own_c1_median
+extracted_asset_default
+spawnDelaySeconds
+networkLatencyKnown
+collisionModel
+estimated_corridor_not_native_hit_confirmation
+invalid_c1_slot
+no_visible_target_in_range
+target_left_native_c1_range
+no_usable_ray_native_fallback
+no_usable_ray
+quick_tap_c1_redirected
+manualHold357
+applied363
+manual_direction_override_not_hit_confirmation
+invalid_owner_or_time
+cancel_area
+auto_owns_aim
+disabled_or_invalid
+manual_c1_held
+manual_c1_release
+not_c1_or_release_expired
+native_fallback_direction_not_hit_confirmation
+fallbackReason363
+replaced394
+armed_before_down394
+retired_pair_finished394
+callback_done_wait_native_clear394
+auto_down_release_debt394
+componentRead
+two_taps_released_still_wait_pickup372
+cancel_or_invalid_hold
+other_skill_held
+hold_ended
+inactiveDeferred395
+c2InactiveDeferred395
+owed395
+owedAt395
+finishedAt395
+confirmed395
+suspended395
+failures395
+cycleFailures395
+failuresTotal395
+dropReasons395
+manualC2Touch395
+c2TouchSerial395
+touchZoneKnown395
+movementYields395
+aimAgeMs395
+inputLockKnown387
+inputLocked387
+lockedWaits387
+cancelUp387
+uiSlot
+uiAiming
+sampledAt
+cleared
+manualYields
+physicalTouch
+touchSerial
+began
+orphanRelease393
+orphanSkipped393
+holdReleases393
+holdTouchWaits393
+holdSince393
+no_callback
+owner_changed394
+manual_c1_or_unknown_touch394
+different_skill_takeover394
+native_aim_released394
+movement_yield_debt_retained394
+cancel_up_sent_wait_ui394
+recovery_attempts_exhausted394
+movement_yield_debt_retained395
+nativeA4Seen
+attacks
+casts
+overlapRaw
+settleMs358
+lastDistance365
+movable365
+missedArrivals365
+noStarts365
+settledSince358
+ready_52103_lunge_settle180ms_or_immediate_normal_fallback365
+team438
+holds
+replacements
+approachStops
+blockedTarget
+blockedUntil
+unsafeApproachBlocks
+presetPending
+recent
+switches
+approachTicks
+stable_visible_target_reacquire_then_close_gap
+ccPriority338
+readKnown
+pressureBlocked
+recentEpisodes
+priority
+immunityVerified
+wall337
+noProgressFlower
+blocked
+boundaryEgress
+reachable_flowers_only_observed_progress_fallback
+attackStall336
+requests
+nudges
+since
+farm_no_hp_progress_no_native_start_close_500
+c2Chase334
+unconfirmed
+native_range_ready_without_actionable_c1_or_basic
+gapRecovery344
+flowerFallbacks
+detours
+failedAt
+blocked_gap_current_safe_flower_same_tick_bounded_route_probes
+lastC1Ray342
+c1Ready343
+headingMaxAgeMs
+removedFeatures341
+selected_target_travel
+post_combo_tower_utility
+session272
+epoch
+current_battle_ui_owner_150ms
+cooldownReductionRaw
+cdrLogicRaw
+cdrViewRaw
+cdrSource
+view_ntf_telemetry_only
+thresholdRaw
+cdrGateEnabled
+cyclePickups
+recastPending
+waitingThirdAttack
+c1Retried
+staleAimCancelled
+readyChains
+allSkillsCooling
+bridgeAfterDistanceRaw
+movementPolicy
+nearby_flower_before_opening_attack212
+chainPolicy
+ready_c1_bounded_basic_priority209
+readyC1Tracked
+readyC1Since
+readyC1Target
+nextCast
+autoC2AimTicks
+targetEscaping
+forwardFlowerPolicy
+flowerEnemyDistanceRaw
+openingAttackTried
+thirdGapActive
+thirdGapEnemy
+thirdGapMaxRaw
+thirdGapSeconds
+c1Confirmed
+c1SentAt
+c1FlowersSeen
+comboActiveUntil
+c3RangeRaw
+c3Sent
+c3Confirmed
+c3Unconfirmed
+pendingCastSlot
+thirdAttackSkipped
+aimApplied
+manualPauses
+manualResumes
+windows
+basicFallbacks
+pendingManual
+continuity324
+retiredUnconfirmed
+native_ready_no_flower_release_old_wait
+manualResume
+farmFocus380
+displayEnabled382
+buttonVisible
+farmEnabled
+goalRaw
+axis
+enemy
+route
+reversals
+routeChanges
+flowerChanges
+sent_axis_not_observed_motion
+farmBasicPolicy280
+native_ready_hit_without_usable_flower_no_posthit_wait
+defense269
+sampledHeroes
+lastDefender
+lastSwitch
+unstick268
+aimRecoveries
+ownedAimSlot
+farmWalk
+farmWalkTarget
+count
+currentFarm
+retire_old_target_work_preserve_native_release
+teamfight266
+visibleEnemies
+dataReady
+ownHealthRatio
+othersNearFlo
+unsafeFlowers
+saferSwitches
+visible_pressure_distance_health_hysteresis
+paused
+pauses
+resumes
+targetGraceUntil
+flash265
+relocation
+targetPicker276
+actual
+nearby
+aimC1
+rawCount
+temporarilySkipped
+edgeEntry
+edgeEntries
+groundForCancel
+farmGapRequested
+farmHoldC1
+combo
+sending
+ownBullets
+flowerActions
+pickupSignals
+lastRequest
+cancelPolicy
+buttonRetries
+retryInput
+ordinary_tap257_recover_flower260
+armedAt
+firstSentAt379
+keepFarmWindow379
+recoveryFlower
+recoveryReach388
+recoveryFlowerID
+recoveryWindows
+lastButtonRetry
+accepted
+notDispatched
+due
+expires
+attackDue
+attackExpires
+attackPolicy
+adaptive_c2_target_move_flower_native_a4_handoff368
+native_c2_double_input246
+experimental_native_a4_cache_edge245
+finished
+cancelled
+quiet
+token
+pulses
+rejected
+c2PhaseVariant
+damageConfirmed
+nativeA4
+nativeA4Action
+launchStarted
+pickupRadiusRaw
+pickupRadiusSamples
+edgeGoals
+edgeFallbacks
+logic_core_missing
+LGameActorMgr
+logic_actor_not_found
+ActorRootHandleMgr
+logic_actor_id_matched
+BulletSkill
+ResBulletCfgInfo
+skill_action
+actor_name
+meta_imprint_age
+config_prefab
+action
+actorName
+metaImprintAge
+configPrefab
+skillClass
+hasSkill
+skillClassAccepted
+bulletType
+position
+s1b
+521_florentino/skill/a4
+521_florentino/skill/a4.xml
+521_florentino/skill/u1
+521_florentino/skill/u1.xml
+casterID
+ownCaster
+groundID
+pickupEffectID
+stopped
+destroy
+elapsed
+521_florentino/skill/
+s21
+s22
+BuffHolderComponent
+List`1
+BuffSkill[]
+PoolObjHandle`1[]
+BuffSkill
+LSkillUseContext
+NtfPropertySet
+NtfValueData
+LBattleLogic
+LHeroWrapper
+LObjWrapper
+owner_unavailable
+hurt_list_unavailable
+hurt_array_unavailable
+hurt_entry_unavailable
+hurt_tick_unavailable
+future_hurt_tick
+hurt_snapshot_changed
+native_hurt_self_actor_ticks
+unknown_native_range
+manual_target
+finish_native_input
+reachable_replacement
+no_reachable_target
+keep_target
+commit_target
+safer_replacement
+finish_close_target
+actionable_replacement
+manual_or_duel
+nearby_attacker
+replace_missing_target
+no_visible_target
+commit_current_target
+ActorManager
+target_or_owner_changed
+c1_cooldown_confirmed
+bounded_wait_expired
+c1_not_confirmed
+c1_no_longer_ready
+native_lunge_not_observed_fallback
+lunge_finished_outside_overlap_fallback
+settling_after_native_lunge
+settled_overlap_cast_c1
+waiting_native_lunge_finish_and_overlap
+waiting_c1_confirmation
+waiting_native_a4_and_overlap
+flower_bound_after_c2_down373
+pickup_confirmed_wait_native_stab372
+picked_wait_native_stab372
+c2_observed_return_to_committed_flower372
+ownership_or_cycle_deadline372
+buffered_tap_during_flower_return372
+hookInstalled
+hookStatus
+overrides
+tapOverrides363
+sharedTarget363
+autoRelease
+manualEpoch
+windowPoint
+manualAtDown
+manualNow
+c2ManualAtDown
+c2ManualNow
+pairDone
+normalUpCallback
+activeSlot
+aimingRaw
+chargingRaw
+recoveries
+ageMs
+bridgeDrag
+edrasDrag409
+takeover
+recovery
+inBattle
+formGroup
+view_ntf_telemetry_only_not_combo_gate
+slot_pointer_unavailable
+slot_class_mismatch
+rawID398
+rawType398
+slot_owner_unavailable
+ownerMatches398
+slot_owner_mismatch
+slot_type_mismatch
+skill_family_unmapped
+readReason398
+level
+mixed_or_unmapped
+_partial
+formFamily398
+skillSetComplete398
+ValuePropertyComponent
+LPropertySet
+ValueDataInfo
+farmComplete417
+flash_disabled
+chase_disabled
+farm_target
+range_unknown
+flash_not_ready
+already_in_basic_range
+landing_outside_basic_range
+no_native_followup
+ready_c2_priority
+window_changed_takeover
+off_or_range_unknown
+in_combo_range
+manual_or_other_movement
+no_progress_stop
+camera_or_joystick_unavailable
+approaching_visible_target
+c2_drag_owner_or_target_changed409
+c2_drag_geometry_unknown409
+c2_drag_camera_missing409
+c2_drag_transform_ptr409
+c2_drag_transform_class409
+c2_drag_transform_native409
+c2_drag_visible_pair_missing409
+c2_drag_world_direction_invalid409
+c2_drag_projection_behind_camera409
+c2_drag_projection_or_stroke_invalid409
+center
+endpoint
+directionSource
+native_facing_at_overlap
+fresh_visible_pair_battle_camera
+coordinateSpace
+native_screen_bottom_left
+automaticButtons
+edrasPreflight402
+down_prepared
+moves
+normalUp
+plannedHoldMs
+isChargingAfterDown
+activeSlotAfterDown
+drag_rejected
+owner_guard_or_context_changed
+aim_slot_or_endpoint_unavailable
+drag_sent
+screen
+drag_release_cancelled
+nativeDrag
+moveFailed
+isChargingBeforeUp
+released_at_drag_endpoint
+actualHoldMs
+known
+edras_slot_identity_unavailable402
+god_form_only_no_c4_404
+edras_slot_ready_unknown402
+readyRaw
+isChargingBeforeDown
+chargingSlotBeforeDown
+isChargeSkill
+canRequestBeforeDown
+delegated_to_native_down
+chargeBranch403
+charge_branch_selected_inside_native_down403
+normal_down_uses_native_can_request402
+native_start_gate_rejected403
+mode
+runtime_ui_rect_center
+slots
+edrasRects401
+SkillButton
+CUIButtonRegion
+RectTransform
+button_center_unavailable
+button_region_unavailable
+region_transform_unavailable
+local_rect_invalid
+localRect
+camera_class_mismatch
+screen_size_invalid
+screenSize
+rawBounds
+clipped
+touchBounds
+resolution
+cameraOverlay
+empty_or_invalid_bounds
+oversized_native_region
+center_outside_region_or_screen
+skill_region_outside_screen
+no_visible_intersection
+basic_native_region_clipped_to_screen
+native_region_on_screen
+autoEnabled
+autoStatus
+marker
+joystickVisible
+attackEvents
+expiredWindows
+recentEvents
+coolingC2Released370
+queuedAt370
+deferredA4
+captured
+resumed
+comboMode246
+pulseLease246
+native_a4_c2_target_flower_movement_adaptive_handoff368
+early_native_a4_c2_double_input246
+native_a4_hit_tick167_cache267
+actionReadFresh
+nativeAgeMs
+sequence
+phaseArms
+nativeQueue
+scheduledDelayMs
+actorConfigRaw
+actorIDRaw
+actorLocationRaw
+actorForwardRaw
+battle_unavailable
+form_unavailable
+joystick_unavailable
+axis_read_failed
+axisOutsideOldFilter
+originScreenRaw
+targetScreenRaw
+currentScreenRaw
+radiusRaw
+radiusSecondaryRaw
+joystickRaw
+joystickStatus
+indicatorSlotRaw
+indicatorEnabledRaw
+aimDirectionRaw
+arrayIndex
+slotType
+cdRaw
+maxCDRaw
+hasAttack
+hasC2
+attackID
+attackReady
+c2ID
+c2Ready
+skillCount
+C2 down dispatched
+UserSelectedImageState
+MENU
+hidemenuBtnState
+transform.rotation.z
+rotationAnimation
+strokeAnimation
+pulseAnimation
+MTKView
+EAGLView
+GLKView
+UnityView
+SCNView
+Exit:
+(null)
+Clipper: Step(): inside frozen table row.
+Clipper: Step(): End.
+Calling PopStyleColor() too many times!
+Calling PushStyleVar() variant with wrong type!
+Calling PopStyleVar() too many times!
+Tab
+Unknown
+Window
+#MOVE
+Invalid flags for IsItemHovered()!
+##Background
+##Foreground
+Debug##Default
+##Child
+#RESIZE
+Calling End() too many times!
+Must call EndChild() and not End()!
+Calling PopFont() too many times!
+Calling PopItemFlag() too many times!
+Calling EndDisabled() too many times!
+Calling PopTextWrapPos() too many times!
+Invalid flags for IsWindowHovered()!
+Calling PopFocusScope() too many times!
+Calling PopID() too many times!
+None
+Ctrl+
+Shift+
+Alt+
+Super+
+Processed
+Remaining
+Missing EndTable()
+Missing EndChild()
+Missing End()
+Missing EndTabBar()
+Missing EndMultiSelect()
+Missing EndMenuBar()
+Missing TreePop()
+Missing EndGroup()
+Missing PopID()
+Missing EndDisabled()
+Missing PopStyleColor()
+Missing PopItemFlag()
+Missing PopStyleVar()
+Missing PopFont()
+Missing PopFocusScope()
+(and more errors)
+(Hold CTRL to: use
+Item Picker
+to break in item call-stack, or
+(Hold CTRL to
+Open FAQ->About ID Stack System
+(Hold CTRL to:
+Enable Asserts
+##Tooltip_Error
+Calling PopItemWidth() too many times!
+<NULL>
+[nav] NavMoveSubmitted but not led to a result!
+[dragdrop] ClearDragDrop()
+##Tooltip_Hidden
+#SourceExtern
+(EXTERN)
+%*s%.*s
+###
+%.*s
+(void*)0x%p
+Size column to fit###SizeOne
+Size all columns to fit###SizeAll
+Size all columns to default###SizeAll
+Reset order###ResetOrder
+(Main menu bar)
+(Popup)
+(Untitled)
+Copy Link###CopyLink
+#COLLAPSE
+#CLOSE
+LeftArrow
+RightArrow
+UpArrow
+DownArrow
+PageUp
+PageDown
+Home
+End
+Insert
+Delete
+Backspace
+Space
+Enter
+Escape
+LeftCtrl
+LeftShift
+LeftAlt
+LeftSuper
+RightCtrl
+RightShift
+RightAlt
+RightSuper
+Menu
+Apostrophe
+Comma
+Minus
+Period
+Slash
+Semicolon
+Equal
+LeftBracket
+Backslash
+RightBracket
+GraveAccent
+CapsLock
+ScrollLock
+NumLock
+PrintScreen
+Pause
+Keypad0
+Keypad1
+Keypad2
+Keypad3
+Keypad4
+Keypad5
+Keypad6
+Keypad7
+Keypad8
+Keypad9
+KeypadDecimal
+KeypadDivide
+KeypadMultiply
+KeypadSubtract
+KeypadAdd
+KeypadEnter
+KeypadEqual
+AppBack
+AppForward
+Oem102
+GamepadStart
+GamepadBack
+GamepadFaceLeft
+GamepadFaceRight
+GamepadFaceUp
+GamepadFaceDown
+GamepadDpadLeft
+GamepadDpadRight
+GamepadDpadUp
+GamepadDpadDown
+GamepadL1
+GamepadR1
+GamepadL2
+GamepadR2
+GamepadL3
+GamepadR3
+GamepadLStickLeft
+GamepadLStickRight
+GamepadLStickUp
+GamepadLStickDown
+GamepadRStickLeft
+GamepadRStickRight
+GamepadRStickUp
+GamepadRStickDown
+MouseLeft
+MouseRight
+MouseMiddle
+MouseX1
+MouseX2
+MouseWheelX
+MouseWheelY
+ModCtrl
+ModShift
+ModAlt
+ModSuper
+Down
+##NavUpdateWindowing
+[nav] NavUpdateCancelRequest()
+[nav] NavMoveRequest: clamp NavRectRel for gamepad move
+##NavWindowingOverlay
+##MainMenuBar
+*Missing Text*
+Pos=%i,%i
+Size=%i,%i
+IsChild=1
+Collapsed=1
+Mouse
+TouchScreen
+Pen
+Press ESC to abort picking.
+Left
+Right
+Middle
+Remap w/ Ctrl+Shift: click anywhere to select new mouse button.
+##Instances
+Mismatching PushID/PopID!
+Too many PopItemWidth!
+Call should only be done while in BeginTable() scope!
+Called TableSetupColumn() too many times!
+##ContextMenu
+<Unknown>
+Table
+RefScale=%g
+N/A
+#SCROLLX
+#SCROLLY
+##ComboPopup
+_COL3F
+_COL4F
+hue
+Color
+##preview
+[selection] EndMultiSelect: Reset RangeSrcItem.
+[selection] EndMultiSelect: Reset NavIdItem.
+EndMultiSelect
+true
+false
+Mismatched BeginTabBar()/EndTabBar()!
+bool
+SelectAll
+##v
+##<
+##>
+unknown image type
+outofmem
+bad req_comp
+bad SOS component count
+bad SOS len
+bad DC huff
+bad AC huff
+bad SOS
+bad huffman code
+expected marker
+progressive jpeg
+bad DRI len
+bad DQT type
+bad DQT table
+bad DHT header
+bad code lengths
+no SOI
+no SOF
+bad SOF len
+only 8-bit
+no header height
+0 width
+bad component count
+bad component ID
+bad H
+bad V
+bad TQ
+too large
+no preset dict
+bad compression
+read past buffer
+output buffer limit
+bad codelengths
+bad dist
+first not IHDR
+multiple IHDR
+bad IHDR len
+8bit only
+bad ctype
+bad comp method
+bad filter method
+bad interlace method
+0-pixel image
+invalid PLTE
+tRNS after IDAT
+tRNS before PLTE
+bad tRNS len
+tRNS with alpha
+no PLTE
+outofdata
+no IDAT
+bad png sig
+not enough pixels
+invalid filter
+not BMP
+unknown BMP
+bad BMP
+monochrome
+BMP RLE
+invalid
+bad bpp
+bad masks
+not PSD
+wrong version
+wrong channel count
+unsupported bit depth
+wrong color format
+not HDR
+unsupported format
+unsupported data layout
+invalid decoded scanline length
+vertex_main
+fragment_main
+LQMB HACK VIP
+WELCOME BACK
+balaboloCheats !
+LobbyMovie
+Extra/2029.V2/ISPDiff
+100%
+Resources.backup
+Exit Game
+CANCEL
+countOfBytesReceived
+No media selected
+Failed to copy video to documents directory
+Selected item is not a video
+Extra/2022.V2/ISPDiff/LobbyMovie
+length > 0
+LocalNotification
+ngame1137://
+__LINKEDIT
+__DATA
+__DATA_CONST
+__YONG38_TEXT
+__YONG38_DATA
+URL catalog sai
+Sai Key server
+collection
+stream
+artist
+Assets.LuaAdapter
+LuaInteraction
+DoString
+LuaRoot
+get_HasEnv
+set_GcloudEnableUnloadLua
+AovUISys.dll
+UISys
+get_CPlayerInfoSystems
+LỖI BRIDGE
+CHỜ LUA VM
+__ST_INJECT_OK__
+empty
+ptr=null
+HasEnv=false
+CreateMonoString=null
+DoString=null
+arrLen=
+strLen=
+readChars=fail
+ns=nil
+utf8=null
+return '__ST_INJECT_OK__'
+E:soito_missing
+LỖI LUA
+|new=
+|start=
+TRẬN MỚI
+#|soito|empty|
+#|soito|baseline_ready|
+|count=
+#|soito|cooldown|
+#|soito|q=
+|uid=
+|raw=
+CPlayerInfoSystems
+ShowPlayerDetailInfo
+CloseForm
+herosel
+confirm
+[CANCEL]
+[E01_LUA_ENV] Lua VM chua san sang
+[E02_BOOT]
+E:scout_missing
+STATE
+Soi Team
+LỖI SOI TEAM:
+Elo TB
+• LỖI
+×  Hủy ghép trận
+Tỷ lệ thắng
+Rank
+Elo
+% Thắng
+Thua liền
+AoVCheat.zip
+libdobby
+PatchNonJB
+frida
+CydiaSubstrate
+Yong38
+embedded.mobileprovision
+libAPIKey
+Bypass
+diag.log
+SignedByEsign
+bypass_
+MobileSubstrate
+Dobby
+debugserver
+cycript
+checkra
+Electra
+hw.machine
+amfi
+bootargs
+kern.uuid
+kern.bootsessionuuid
+security.mac
+kern.proc.pid
+Jailbroken
+jailbreak
+AppInstall
+DiskUsage
+CFBundleVersion
+DYLD_
+INSERT_LIBRARIES
+LIBRARY_PATH
+FRAMEWORK_PATH
+SHARED_REGION
+_MSSafeMode
+Cydia
+Substrate
+getsegmentdata
+mach_vm_region
+mach_vm_read
+facebook
+https://data.zerion.icu/dl/kgvn.zip
+fishhook
+sysctl
+uname
+TrollStore
+ellekit
+main
+dyld_shared_cache
+application-identifier
+com.apple.developer.team-identifier
+Entitlements
+TeamIdentifier
+keychain-access-groups
+get-task-allow
+com.apple.private.skip-library-validation
+com.apple.private.security.no-sandbox
+com.apple.private.amfi.can-load-cdhash
+platform-application
+dladdr
+mach_vm_region_recurse
+apfs
+com.apple.os.update
+hook
+hack
+cheat
+inject
+bypass
+substrate
+MenuLoad
+APIKey
+StoreKit/receipt
+HOME
+__TEXT
+__PAGEZERO
+task_info
+_dyld_image_count
+_dyld_get_image_name
+_dyld_get_image_header
+_dyld_get_image_vmaddr_slide
+_dyld_get_image_uuid
+getsectiondata
+mac_syscall
+DCAppAttestService
+@16@?0@8
+DCDevice
+UIApplicationMain
+sigaction
+access
+fopen
+lstat
+openat
+stat
+fstatat
+realpath
+realpath$DARWIN_EXTSN
+getcwd
+getwd
+readdir
+getdirentries
+fstat
+open$NOCANCEL
+fopen$UNIX2003
+posix_spawn
+posix_spawnp
+sandbox_check
+pthread_create
+mach_vm_read_overwrite
+vm_read
+vm_read_overwrite
+vm_write
+mach_vm_write
+csops_audittoken
+fcntl
+dlopen
+syscall
+task_threads
+thread_get_state
+backtrace
+proc_pidinfo
+proc_listpids
+proc_pidpath
+proc_regionfilename
+_NSGetExecutablePath
+getenv
+dl_iterate_phdr
+_dyld_register_func_for_add_image
+_availability_version_check
+csops
+CFBundleGetIdentifier
+CFBundleGetInfoDictionary
+CFBundleGetValueForInfoDictionaryKey
+CFBundleGetVersionNumber
+CFBundleCopyBundleURL
+CFBundleCopyResourcesDirectoryURL
+CFBundleCopyExecutableURL
+SecCodeCheckValidity
+SecStaticCodeCheckValidity
+SecStaticCodeCopySigningInformation
+SecCodeCopySigningInformation
+SecCodeCopyPath
+MISValidateSignatureAndCopyInfo
+MISValidateSignature
+SecTaskCreateFromSelf
+SecTaskCopyValueForEntitlement
+SecTaskCopyTeamIdentifier
+amfi_check_dyld_policy_self
+sysctlbyname
+MGCopyAnswer
+_NSGetMachExecuteHeader
+_NSGetEnviron
+_NSGetArgv
+_NSGetArgc
+SecCodeCopyGuestWithAttributes
+SecCodeCopySelf
+SecCodeCopyHost
+SecRequirementCopyString
+SecRequirementCreateWithString
+SecTrustEvaluate
+SecTrustEvaluateWithError
+SecTaskCopyValuesForEntitlements
+opendir
+fork
+getppid
+vfork
+execve
+system
+popen
+fread
+vm_region_64
+vm_region_recurse_64
+vm_remap
+mach_vm_remap
+readlink
+statfs
+getmntinfo
+mincore
+mprotect
+task_get_special_port
+pread
+pread$NOCANCEL
+lseek
+mmap
+vm_protect
+dlsym
+SecItemCopyMatching
+SecItemAdd
+SecItemDelete
+mach_vm_protect
+thread_info
+pthread_getname_np
+NSClassFromString
+proc_pidfdinfo
+method_getImplementation
+class_getMethodImplementation
+class_copyMethodList
+mach_port_kobject
+getattrlist
+fgetattrlist
+getattrlistbulk
+open_dprotected_np
+openat_dprotected_np
+vm_copy
+__syscall
+CFURLCopyAbsoluteURL
+CFURLGetFileSystemRepresentation
+SecStaticCodeCheckValidityWithErrors
+readlinkat
+fstatfs
+dup
+dup2
+memcpy
+memmove
+memcmp
+bcopy
+ptrace
+__dyld_image_count
+__dyld_get_image_header
+__dyld_get_image_name
+__dyld_get_image_vmaddr_slide
+__dyld_get_image_uuid
+getxattr
+listxattr
+UIView
+subviews
+PPHideScreenShowView
+UIHideScreenShowVew_
+FTNotificationIndicatorView
+@"NSArray"16@?0@8
+viewWithTag:
+@"UIView"24@?0@8q16
+hitTest:withEvent:
+@"UIView"40@?0@8{CGPoint=dd}16@"UIEvent"32
+Sileo
+Zebra
+AppSync
+Blackra1n
+blacksn0w
+redsn0w
+limera1n
+greenpois0n
+Absinthe
+FakeCarrier
+Icy.app
+IntelliScreen
+MxTube
+RockApp
+SBSettings
+SBSetttings
+WinterBoard
+dpkg
+sshd
+Data/
+Data
+_CodeSignature
+Info.plist
+PkgInfo
+CodeResources
+fmemopen
+CFBundleIdentifier
+CFBundleExecutable
+CFBundleName
+CFBundleDisplayName
+iPhone17,2
+_MSSafeMode=
+MallocStackLogging=
+NSZombieEnabled=
+PATH
+USER
+LOGNAME
+SHELL
+TMPDIR
+CFUserTextEncoding
+LANG
+LC_CTYPE
+LC_ALL
+SSH_AUTH_SOCK
+TERM
+TERM_PROGRAM
+XPC_SERVICE_NAME
+XPC_FLAGS
+COMMAND_MODE
+COMMAND_LINE
+TMP
+__CF_USER_TEXT_ENCODING
+CFFIXED_USER_HOME
+NSUnbufferedIO
+OS_ACTIVITY_DT_MODE
+OS_ACTIVITY_MODE
+SQLITE_ENABLE_THREAD_ASSERTIONS
+LIBDISPATCH_STRICT
+MallocStackLogging
+MallocStackLoggingNoCompact
+MallocScribble
+MallocPreScribble
+MallocGuardEdges
+MallocCheckHeapStart
+MallocCheckHeapEach
+ARC_DEBUG
+DYLD_PRINT_STATISTICS
+DYLD_PRINT_STATISTICS_DETAILS
+DYLD_PRINT_LIBRARIES
+DYLD_PRINT_APIS
+DYLD_PRINT_INITIALIZERS
+DYLD_PRINT_SEGMENTS
+DYLD_PRINT_BINDINGS
+DYLD_PRINT_DOFS
+DYLD_PRINT_CODE_SIGNATURES
+DYLD_IMAGE_SUFFIX
+injected
+dyld_stub_binder
+SC_Info
+libhooker
+libsubstrate
+libsubstitute
+flags
+cdhashes
+unique
+embedded
+libBypass
+ShadowHook
+BypassIPA
+AltStore
+lldb
+ElleKit
+Substitute
+cynject
+injected_range
+JGEnterKey
+JGProgressHUD
+SCLAlert
+SCLButton
+SCLText
+SCLSwitch
+SCLTimer
+MBProgressHUD
+MBBarProgress
+MBBackgroundView
+MBRoundProgress
+CSToast
+SRWebSocket
+SRProxy
+SRPinning
+SRIOConsumer
+SRDelegate
+SRRunLoop
+ImDraw
+MenuInteraction
+JHDragView
+JHPP
+JHUIViewControllerDecoupler
+FridaGadget
+libcheat
+libinject
+libhook
+Tsuki
+MGPAReporter
+MGPABeaconReport
+MGPAReport:params:
+asyncMGPAReport:params:
+reportDataToTDM:params:
+anogs
+anort
+self_bypass_dylib
+__AUTH_CONST
+__got
+__la_symbol_ptr
+__auth_got
+__auth_ptr
+Worker Thread
+write
+writev
+send
+sendto
+sendmsg
+pwrite
+connect
+socket
+__AUTH
+@"NSDictionary"16@?0@8
+@24@?0@8@"NSString"16
+SignerIdentity
+UIDevice
+@"NSString"16@?0@8
+iPhone
+iOS
+NSProcessInfo
+DYLD_INSERT_LIBRARIES
+DYLD_LIBRARY_PATH
+DYLD_FRAMEWORK_PATH
+DYLD_FALLBACK_LIBRARY_PATH
+DYLD_FALLBACK_FRAMEWORK_PATH
+DYLD_PRINT_OPTS
+DYLD_PRINT_ENV
+NSZombieEnabled
+CrashSight
+startWithAppId:developmentDevice:config:
+CSCrashSightManager
+CrashSightPlugin
+initWithAppId:
+kCFAllocatorNull
+CFDataCreateWithBytesNoCopy
+CFPropertyListCreateWithData
+CFPropertyListCreateFromXMLData
+CFStringCreateWithCStringNoCopy
+CFDictionaryGetValue
+CFGetTypeID
+CFStringGetTypeID
+CFStringGetCString
+CFRelease
+ProductVersion
