@@ -32,6 +32,49 @@ python3 tools/dump_strings.py Payload/kgvn.app/Frameworks/aovnet.framework/aovne
 
 Kết quả vào `dump/strings_vi.txt`, `dump/strings_en.txt`, `dump/lua/*.lua`.
 
+
+## Cái gì thật sự bị mã hoá
+
+File **không** bị mã hoá: `LC_ENCRYPTION_INFO_64` có `cryptid = 0`, không FairPlay.
+Toàn bộ 73 MB là Mach-O đọc được. Cái bị che chỉ có ba thứ:
+
+**1. Asset base64 trong `__cstring`** — 10.23 MB, gồm 129 PNG icon menu,
+4 WAV, 2 JPEG. Không mã hoá, chỉ là base64. Giải ra:
+
+```sh
+python3 tools/dump_assets.py Payload/kgvn.app/Frameworks/aovnet.framework/aovnet
+# 135 assets, 7.67 MB -> dump/assets/
+```
+
+**2. Một lớp XOR chuỗi** — mỗi chuỗi bị XOR tại chỗ bằng một hàm giải mã nhỏ:
+
+```asm
+ldr   q0, [x0]                      ; ciphertext trong buffer
+ldr   q1, [x8, #key_off]            ; key nằm trong __TEXT,__const
+eor   v0.16b, v0.16b, v1.16b
+str   q0, [x0]
+... rồi từng byte một: eor w8, w8, #imm ...
+strb  wzr, [x0, #len]
+```
+
+Đã giải được hai chuỗi từ `0x335cb00`:
+
+| Địa chỉ | Bản rõ |
+|---|---|
+| `0x335cb00` | `https://hn.yong38.com/mymusic` |
+| `0x335cb10` | `bbf3ab0647ce29d2` |
+
+Bố cục bản ghi: `[ct 16][ct 16][key 16][key 16][ct 8][key 8]` = 0x50 byte.
+Còn lại hàng trăm chuỗi cùng dạng — đếm được **3 285** lệnh `strb wzr, [xN, #imm]`
+kết thúc một hàm giải mã tại chỗ. Mỗi hàm phải được mô phỏng cùng với caller
+dựng buffer, nên không có "một cái khoá" để quét cả file.
+
+**3. Code bị làm phẳng luồng điều khiển (OLLVM)** — không phải mã hoá, không có
+khoá. `__text` có 231 286 lệnh `eor wN, wM, #imm` — phần lớn là vị từ giả của
+máy trạng thái, không phải giải mã. Muốn đọc logic phải devirtualize (khôi phục
+đồ thị luồng), không phải decrypt. Đây là lý do bản crack đi đường hook ObjC
+chứ không vá byte.
+
 ## Cấu trúc tab
 
 | Tab (VI) | Tab (EN) | Dựng UI bởi |

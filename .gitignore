@@ -2,3 +2,4 @@ build/
 *.ipa
 *.dylib
 .DS_Store
+dump/assets/
